@@ -1,55 +1,13 @@
 {
-  "batch_id": "batch_20261120_131509",
-  "created_at": "2026-11-20T13:15:09.211190",
+  "batch_id": "batch_20261128_024010",
+  "created_at": "2026-11-28T02:40:10.815527",
   "story_count": 3,
   "stories": [
     {
-      "id": "batch_20261120_073734__story_075",
-      "title": "Aspen Landscapers Let the Bots Do the Paperwork so the Crew Stays on the Lawn",
-      "summary": "Aspen landscaper Jeff Margulies deployed AI across a dozen parts of his business so his 60-to-70-person crew can stay on the lawn instead of buried in paperwork. Real-time job costing, progress photos, and automated scheduling have helped Good Earth grow sixfold.",
-      "extended_summary": "Jeff Margulies calls it \"tickling the bots.\" The Aspen landscaper has wired Claude-based AI into roughly a dozen parts of Good Earth Landscaping\u2014from field photos and clock-ins to real-time job costing checked against the budget on the spot. The goal isn't fewer workers; it's keeping his 60-to-70-person crew on the lawn instead of drowning in admin. Since he bought into the company in 2018, Good Earth has grown sixfold, and the paperwork now mostly handles itself.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://thecherrycreeknews.com/aspen-landscapers-let-the-bots-do-the-paperwork-so-the-crew-stays-on-the-lawn/",
-      "source_name": "The Cherry Creek News",
-      "published_ts": 1794683978000,
-      "image_url": "https://i0.wp.com/thecherrycreeknews.com/wp-content/uploads/2026/11/openai-business-hub-chatgpt-2026-11-10.jpg?fit=1200%2C675&ssl=1",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 4,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "ai_entrepreneurship",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 1,
-        "limelight": 2,
-        "ai_entrepreneurship": 5,
-        "impact_innovation": 3
-      },
-      "emoji_clue": "\ud83e\udd16\ud83c\udf31\ud83d\udccb\ud83d\ude9c",
-      "headline_split": "Aspen Landscapers Let the Bots Do the Paperwork so",
-      "fake_endings": [
-        "the Owners Can Finally Take Vacations",
-        "the Grass Gets Cut Twice as Fast"
-      ],
-      "fake_headline": "Vermont Dairy Farmers Hand the Night Shift to Robots and Sleep Through the Night",
-      "source_domain": "thecherrycreeknews.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261120_073734__story_076",
-      "title": "Fracking wastewater as source of critical minerals? North Dakota startup uses AI-engineered proteins to turn a liability into an asset",
-      "summary": "A North Dakota startup is using AI-designed proteins to pull critical minerals out of fracking wastewater\u2014turning a toxic liability into a national-security asset. HydroBIND's founder wants to give farmers and ranchers something positive from water that's long been their bane.",
-      "extended_summary": "Fracking wastewater has long been the bane of North Dakota farmers\u2014too salty, too toxic, too much of it. Steve Kemp wants to flip that. His Williston startup, HydroBIND, uses AI to precision-engineer proteins that bind to valuable minerals and only those minerals, pulling critical materials out of produced water that the country desperately needs for EV batteries and electronics. \"Boy, wouldn't it be nice if we could develop something positive for the landowners and the farmers and the ranchers,\" Kemp says. It's a liability-to-asset play sitting right in the heart of the Bakken.",
+      "id": "batch_20261128_072740__story_034",
+      "title": "Could the right AI tool teach students to write better? This Wisconsin high schooler thinks so",
+      "summary": "A Wisconsin high schooler built an AI tool called Tutor Copilot that helps refugee students improve their writing by giving feedback instead of answers. Since launching, it's attracted over 4,000 users from more than 60 countries, proving that AI can be a force for good in education.",
+      "extended_summary": "Taha Nazir, a 17-year-old from Milwaukee, watched the refugee students he tutored struggle with writing\u2014and realized that AI could either do the work for them or teach them how to do it better. So he built Tutor Copilot, a free tool that gives assignment-specific, rubric-based feedback and encourages students to revise their own drafts. Since its public launch in January, it's drawn over 4,000 visitors from more than 60 countries. In a time when many teachers fear AI will make students lazy, Taha's creation is proving the opposite: with the right guidance, technology can actually deepen learning.",
       "category": "Discovery",
       "categories": [
         "Discovery"
@@ -57,62 +15,109 @@
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://technical.ly/entrepreneurship/hydrobind-extracts-critical-minerals-oilfield-proteins/",
-      "source_name": "Technical.ly",
-      "published_ts": 1795018500000,
-      "image_url": "https://technically-wpengine.s3.us-east-1.amazonaws.com/technically/wp-content/uploads/2026/11/hydrobind-startup-profile-header-scaled.jpg",
+      "source_url": "https://wausaupilotandreview.com/2026/11/27/could-the-right-ai-tool-teach-students-to-write-better-this-wisconsin-high-schooler-thinks-so/",
+      "source_name": "Wausau Pilot & Review",
+      "published_ts": 1795813200000,
+      "image_url": "https://cdn.wausaupilotandreview.com/wp-content/uploads/2026/11/asse20261117KY-TahaNazir-014-scaled-1.webp",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 2,
+      "visual_affinity": 3,
       "headline_pull": 4,
       "read_time_min": 6,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
         "limelight",
-        "ai_entrepreneurship"
+        "young_achievers",
+        "ai_entrepreneurship",
+        "impact_innovation"
       ],
       "section_scores": {
-        "young_achievers": 2,
+        "young_achievers": 5,
+        "limelight": 5,
         "ai_entrepreneurship": 5,
-        "impact_innovation": 2,
-        "limelight": 3
+        "impact_innovation": 4
       },
-      "emoji_clue": "\ud83d\udee2\ufe0f\ud83e\uddec\u26cf\ufe0f\ud83e\udd16",
-      "headline_split": "Fracking wastewater as source of critical minerals? North Dakota startup uses AI-engineered proteins to",
+      "emoji_clue": "\ud83e\udd16\u270d\ufe0f\ud83c\udf92\ud83c\udfeb",
+      "headline_split": "Could the right AI tool teach students to write better? ",
       "fake_endings": [
-        "clean the water for local farms",
-        "cut drilling costs in half"
+        "A Madison Librarian Says Yes, With One Catch",
+        "Teachers in Green Bay Are Already Testing It"
       ],
-      "fake_headline": "Montana Teens Turn Old Mine Tailings Into Paint Pigments Sold in 40 States",
-      "source_domain": "technical.ly",
-      "author": "Ben Sailer",
+      "fake_headline": "Could a School Garden Teach Kids to Love Math? This Milwaukee Teacher Thinks So",
+      "source_domain": "wausaupilotandreview.com",
+      "author": "Shereen Siewert",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261120_073734__story_050",
-      "title": "From payphone to playtime: Grocer\u2019s Daughter gives old technology new life",
-      "summary": "A Michigan chocolate shop turned an eBay payphone into an AI-powered mystery: pick up the receiver and interrogate nine characters\u2014including Mr. Sprinkles the Cat\u2014to solve who destroyed a chocolate cake.",
-      "extended_summary": "Pick up the payphone outside Grocer's Daughter Chocolate in Empire, Michigan, and an AI operator answers\u2014begging for your help solving a crime: someone destroyed a chocolate cake. Dial 1 through 9 to interrogate nine suspects, each with a different attitude and alibi, including the Chef and Mr. Sprinkles the Cat. Co-owner DC Hayden bought the phone on eBay and built the whole thing with a tech-savvy friend, using Google Studio characters that respond so naturally you forget you're talking to a robot. Kids figured it out instantly; Hayden had to tweak it to be more intuitive for everyone else. It's a relic of the past rewired into pure neighborhood play.",
+      "id": "batch_20261128_072740__story_076",
+      "title": "Meet the Woman Using AI to Uplift Birmingham Entrepreneurs",
+      "summary": "Naila Jackson has helped more than 1,000 Birmingham entrepreneurs through Network Navigator, a one-stop shop that uses AI to match small business owners with the funding, mentors, and resources they need to grow.",
+      "extended_summary": "More than 1,000 Birmingham entrepreneurs have gotten a lift from Naila Jackson's Network Navigator in just three years. The model is simple: owners create a profile outlining their business stage and top priority \u2014 funding, a mentor, growing customers \u2014 and the platform uses AI to curate tailored options, saving them from sifting through generic search results. Jackson then works alongside them to navigate the choices. Her background in workforce development taught her how one opportunity can change a family's trajectory. Now she's applying that lesson to small business owners, turning big ideas into bigger opportunities \u2014 and making time to be mentored herself along the way.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://styleblueprint.com/everyday/naila-jackson-birmingham-entrepreneurs/",
+      "source_name": "StyleBlueprint",
+      "published_ts": 1795302000000,
+      "image_url": "https://styleblueprint.com/wp-content/uploads/2026/11/SB-FACES-Bham-NailaJackson-Feature-1200x800.jpeg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 3,
+      "headline_pull": 4,
+      "read_time_min": 8,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "young_achievers",
+        "ai_entrepreneurship",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "ai_entrepreneurship": 5,
+        "impact_innovation": 3,
+        "young_achievers": 4
+      },
+      "emoji_clue": "\ud83e\udd16\ud83d\udcbc\ud83c\udf06\ud83d\udc69\ud83c\udffe\u200d\ud83d\udcbb",
+      "headline_split": "Meet the Woman Using AI to Uplift ",
+      "fake_endings": [
+        "Retired Librarians in Rural Alabama",
+        "Local Beehives Through Smart Hive Sensors"
+      ],
+      "fake_headline": "Meet the Teen Using Drone Photography to Map Flood Risks in His Louisiana Parish",
+      "city": "Nashville",
+      "source_domain": "styleblueprint.com",
+      "author": "Erin Slay Wilson",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261128_072740__story_093",
+      "title": "Seattle skier vibe-codes \u2018Pow Pow,\u2019 a new snow report app that doesn\u2019t sugarcoat the conditions",
+      "summary": "A Seattle dad got tired of ski resorts inflating their snow reports, so he vibe-coded his own app. Pow Pow rates 200+ resorts on a 1\u20135 'Pow Rating' with brutally honest one-liners about whether it actually dumped \u2014 or your powder day is about to turn to rain.",
+      "extended_summary": "Jeremy Sanford doesn't trust the resorts' snow numbers \u2014 'I feel like they inflate them a little bit' \u2014 so the Microsoft designer built Pow Pow on nights and weekends using vibe coding and Claude. The free app pulls forecasts and mountain sensor data for 200+ resorts from Snoqualmie Pass to Niseko, Japan, then slaps each with a 1\u20135 Pow Rating and a blunt verdict. A 5 means call in sick. For a dad hauling two kids and all the gear up the mountain, that honesty is the whole point.",
       "category": "Discovery",
       "categories": [
         "Discovery"
       ],
       "tones": [
-        "Humor",
-        "Surprise"
+        "Humor"
       ],
-      "source_url": "https://glenarborsun.com/from-payphone-to-playtime-grocers-daughter-gives-old-technology-new-life/",
-      "source_name": "Glen Arbor Sun",
-      "published_ts": 1794989696000,
-      "image_url": "https://glenarborsun.com/wp-content/uploads/2026/11/DCHayden-GrocersDaughterPayphone-e1794971681218.jpeg",
+      "source_url": "https://www.geekwire.com/2026/seattle-skier-vibe-codes-pow-pow-a-new-snow-report-app-that-doesnt-sugarcoat-the-conditions/",
+      "source_name": "GeekWire",
+      "published_ts": 1795815012000,
+      "image_url": "https://cdn.geekwire.com/wp-content/uploads/2026/11/PowPow-app-screens.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 3,
+      "visual_affinity": 3,
+      "headline_pull": 5,
+      "read_time_min": 5,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
@@ -121,20 +126,20 @@
         "ai_entrepreneurship"
       ],
       "section_scores": {
+        "ai_entrepreneurship": 4,
         "young_achievers": 3,
-        "limelight": 5,
         "impact_innovation": 2,
-        "ai_entrepreneurship": 4
+        "limelight": 5
       },
-      "emoji_clue": "\ud83d\udcde\ud83c\udfa0\ud83d\udee0\ufe0f\ud83d\udc67",
-      "headline_split": "From payphone to playtime: Grocer's Daughter gives old technology ",
+      "emoji_clue": "\ud83c\udfbf\u2744\ufe0f\ud83d\udcf1\ud83e\udd16",
+      "headline_split": "Seattle skier vibe-codes \u2018Pow Pow,\u2019 a new snow report app that ",
       "fake_endings": [
-        "a fresh coat of paint and a new home",
-        "to local schools for hands-on learning"
+        "tracks the best coffee stops on every run",
+        "lets you rate each snowflake out of ten"
       ],
-      "fake_headline": "From Typewriter to Toy: Retired Teacher Turns Vintage Office Equipment Into Playground Sculptures",
-      "city": "Glen Arbor",
-      "source_domain": "glenarborsun.com",
+      "fake_headline": "Portland Cyclist Builds 'Puddle Patrol,' an App That Maps Every Dry Route Through the City After Rain",
+      "source_domain": "geekwire.com",
+      "author": "Kurt Schlosser",
       "attribution_checked": true
     }
   ]
