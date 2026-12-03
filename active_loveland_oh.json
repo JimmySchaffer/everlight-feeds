@@ -1,39 +1,12 @@
 {
-  "batch_id": "loveland_oh_20261030_001",
-  "created_at": "2026-10-30T17:11:16Z",
-  "story_count": 2,
+  "batch_id": "loveland_oh_20261202_001",
+  "created_at": "2026-12-03T00:16:42Z",
+  "story_count": 1,
   "display_mode_counts": {
-    "image": 2,
+    "image": 1,
     "text": 0
   },
   "stories": [
-    {
-      "id": "loveland_oh_20261030_001__story_001",
-      "title": "Loveland families, businesses and staff raise $100,000 to build students an outdoor classroom",
-      "summary": "The Loveland Schools Foundation raised $100,000 in about six months from local businesses, families and district staff to turn a muddy picnic area into an outdoor classroom for more than 1,200 fifth- through eighth-graders.",
-      "extended_summary": "Starting in January 2026, the Loveland Schools Foundation set out to fix a campus space that had picnic tables but was often too muddy to use because of drainage problems. Donations from local businesses, families and district staff reached the $100,000 goal within about six months, and construction began in June. Before the 2026-27 school year, crews repaired a collapsed drain and added concrete, shade, tables and chairs at the Lebanon Road campus, which serves more than 1,200 students at Loveland Intermediate and Middle School. Principal Dr. Amanda Robinson said the space \"just becomes an extension of the classroom,\" and Foundation board member Lynn Mangan called it \"a community gathering space after school.\" Money raised beyond the project cost will go toward upkeep and future improvements.",
-      "category": "Community",
-      "categories": [
-        "Community"
-      ],
-      "source_url": "https://local12.com/news/good-morning-cincinnati/community-funded-outdoor-classroom-opens-loveland-middle-school-cincinnati-funded-students",
-      "source_name": "Local 12 (WKRC)",
-      "published_ts": 1787844060000,
-      "image_url": "https://local12.com/resources/media2/16x9/1920/800/center/80/6db4ea39-668e-41fd-8fd3-b1c5e493a22a-0_11LLOVELANDOUTDOORCLASSROOM10827_5AMGMC.png",
-      "display_mode": "image",
-      "image_confidence": "high",
-      "read_time_min": 2,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "city": "Loveland",
-      "provenance": "evelyn_curated",
-      "sections": [
-        "loveland_oh"
-      ],
-      "source_domain": "local12.com",
-      "author": "Katie Amrhein",
-      "attribution_checked": true
-    },
     {
       "id": "loveland_oh_20261030_001__story_002",
       "title": "Empty Bowls lunch raises more than $21,000 for Loveland's LIFE Food Pantry",

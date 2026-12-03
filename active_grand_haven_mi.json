@@ -1,6 +1,6 @@
 {
-  "batch_id": "grand_haven_mi_20261030_001",
-  "created_at": "2026-10-30T17:11:16Z",
+  "batch_id": "grand_haven_mi_20261202_001",
+  "created_at": "2026-12-03T00:16:42Z",
   "story_count": 1,
   "display_mode_counts": {
     "image": 1,
@@ -8,30 +8,30 @@
   },
   "stories": [
     {
-      "id": "grand_haven_mi_20261030_001__story_001",
-      "title": "Grand Haven and Spring Lake renew a 37-year-old football rivalry to fund cancer retreats for local families",
-      "summary": "For their first varsity meeting in 37 years, Grand Haven and Spring Lake turned the game into a fundraiser for Bluebird Cancer Retreats, selling yard signs toward a $20,000 goal for free family camps. Spring Lake mom Krista Brennfoerder shares how Bluebird and her neighbors carried her family through breast cancer.",
-      "extended_summary": "The Spring Lake Lakers and Grand Haven Buccaneers met on August 27, 2026, the first varsity matchup between the neighboring towns in 37 years. Grand Haven's annual BUCS Pride game raised money through community yard sign sales and direct gifts for Bluebird Cancer Retreats of West Michigan, which offers free retreats, support groups, family camps and care bags to people facing cancer. Days before kickoff, about $6,000 of the $20,000 goal had been raised. Krista Brennfoerder, a mother of three Spring Lake students, was diagnosed with breast cancer at 40 in 2023. Friends sat with her through chemotherapy and arranged childcare, the Jeffers Parent Organization raked her lawn, and other parents delivered meals and care baskets. Bluebird hosted her at an individual retreat and then her whole family at Family Camp. \"The whole family feels cancer,\" she said.",
+      "id": "grand_haven_mi_20261202_001__story_001",
+      "title": "Grand Haven nonprofit keeps families housed by paying the one bill that put their home at risk",
+      "summary": "Homeless Prevention Partners, led by president Stacey Ruwe, pays rent or utility bills directly, about $1,000 per family, when one unexpected expense puts a Grand Haven-area household at risk of losing housing. It has helped more than 60 families this year. Its largest fundraiser is a community soup lunch now in its 23rd year.",
+      "extended_summary": "Homeless Prevention Partners grew out of Soup for All, a Grand Haven fundraiser now in its 23rd year, and became its own nonprofit in 2020 so it could help families year-round. President Stacey Ruwe said requests usually start small: \"It's our car broke down, and we need $500 to get that fixed. We can't get to work if we don't get that fixed.\" The group does not hand out cash. It pays bills such as rent and utilities directly, averaging about $1,000 per family and rarely more than $2,000, and connects families with budget counseling and food assistance. It has no office and reports about 3% overhead. It typically helps 40 to 50 families a year and had passed 60 by mid-November 2026, with more than $10,000 paid out in three weeks. Sarah Elliott, who supports homeless students at Grand Haven Area Public Schools, said the district now identifies more than 300 such students at a time, up from about 94 nine years ago. For the November 19 lunch at St. Patrick Parish, 18 local restaurants donated soup toward a $50,000 goal.",
       "category": "Community",
       "categories": [
         "Community"
       ],
-      "source_url": "https://www.springlakeschools.org/p/~board/district-news/post/beyond-football-how-our-rivalry-is-a-mission-of-hope-and-care-for-families-facing-cancer",
-      "source_name": "Spring Lake Public Schools",
-      "published_ts": 1787760000000,
-      "image_url": "https://static.wixstatic.com/media/f5f012_9937cb17c163468bb1d6be1c4a836fb7~mv2.jpg/v1/fill/w_980,h_530,al_c,q_85,enc_jpg/bucs.jpg",
+      "source_url": "https://www.fox17online.com/news/local-news/holland-zeeland-grand-haven/soup-for-all-fundraiser-aims-to-help-west-michigan-families-avoid-homelessness",
+      "source_name": "FOX 17 (WXMI)",
+      "published_ts": 1795061119000,
+      "image_url": "https://ewscripps.brightspotcdn.com/dims4/default/7ce8401/2147483647/strip/true/crop/1920x1008+0+72/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F05%2F17%2Fc4393e9a4a17885c60e6021f384b%2Fsoup-for-all-fundraiser.jpg",
       "display_mode": "image",
-      "read_time_min": 3,
+      "read_time_min": 4,
       "city": "Grand Haven",
       "provenance": "evelyn_curated",
       "sections": [
         "grand_haven_mi"
       ],
-      "image_confidence": "medium",
+      "image_confidence": "high",
       "image_position": "center",
       "image_scale": 1.0,
-      "display_reason": "BUCS Pride photo self-hosted by Bluebird Cancer Retreats (the beneficiary); school post has no image",
-      "source_domain": "springlakeschools.org",
+      "source_domain": "fox17online.com",
+      "author": "Alina Hauter",
       "attribution_checked": true
     }
   ]

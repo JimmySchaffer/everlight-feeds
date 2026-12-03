@@ -1,0 +1,38 @@
+{
+  "batch_id": "grand_haven_mi_20261030_001",
+  "created_at": "2026-10-30T17:11:16Z",
+  "story_count": 1,
+  "display_mode_counts": {
+    "image": 1,
+    "text": 0
+  },
+  "stories": [
+    {
+      "id": "grand_haven_mi_20261030_001__story_001",
+      "title": "Grand Haven and Spring Lake renew a 37-year-old football rivalry to fund cancer retreats for local families",
+      "summary": "For their first varsity meeting in 37 years, Grand Haven and Spring Lake turned the game into a fundraiser for Bluebird Cancer Retreats, selling yard signs toward a $20,000 goal for free family camps. Spring Lake mom Krista Brennfoerder shares how Bluebird and her neighbors carried her family through breast cancer.",
+      "extended_summary": "The Spring Lake Lakers and Grand Haven Buccaneers met on August 27, 2026, the first varsity matchup between the neighboring towns in 37 years. Grand Haven's annual BUCS Pride game raised money through community yard sign sales and direct gifts for Bluebird Cancer Retreats of West Michigan, which offers free retreats, support groups, family camps and care bags to people facing cancer. Days before kickoff, about $6,000 of the $20,000 goal had been raised. Krista Brennfoerder, a mother of three Spring Lake students, was diagnosed with breast cancer at 40 in 2023. Friends sat with her through chemotherapy and arranged childcare, the Jeffers Parent Organization raked her lawn, and other parents delivered meals and care baskets. Bluebird hosted her at an individual retreat and then her whole family at Family Camp. \"The whole family feels cancer,\" she said.",
+      "category": "Community",
+      "categories": [
+        "Community"
+      ],
+      "source_url": "https://www.springlakeschools.org/p/~board/district-news/post/beyond-football-how-our-rivalry-is-a-mission-of-hope-and-care-for-families-facing-cancer",
+      "source_name": "Spring Lake Public Schools",
+      "published_ts": 1787760000000,
+      "image_url": "https://static.wixstatic.com/media/f5f012_9937cb17c163468bb1d6be1c4a836fb7~mv2.jpg/v1/fill/w_980,h_530,al_c,q_85,enc_jpg/bucs.jpg",
+      "display_mode": "image",
+      "read_time_min": 3,
+      "city": "Grand Haven",
+      "provenance": "evelyn_curated",
+      "sections": [
+        "grand_haven_mi"
+      ],
+      "image_confidence": "medium",
+      "image_position": "center",
+      "image_scale": 1.0,
+      "display_reason": "BUCS Pride photo self-hosted by Bluebird Cancer Retreats (the beneficiary); school post has no image",
+      "source_domain": "springlakeschools.org",
+      "attribution_checked": true
+    }
+  ]
+}
