@@ -1,73 +1,26 @@
 {
-  "batch_id": "batch_20261128_024010",
-  "created_at": "2026-11-28T02:40:10.768495",
-  "story_count": 20,
+  "batch_id": "batch_20261206_034906",
+  "created_at": "2026-12-06T03:49:06.272580",
+  "story_count": 7,
   "stories": [
     {
-      "id": "batch_20261128_072740__story_051",
-      "title": "Beading His Own Legacy",
-      "summary": "At just 16, Aydrian Day has already been beadworking for 13 years, and now two of his pieces are on display at one of the world's most prestigious Native art showcases. He credits his mom for everything he's learned and hopes to inspire others to connect with their culture.",
-      "extended_summary": "Aydrian Day beaded his first barrette for his mom at age three. By seven, he was showing his work at major art markets. Now 16, the Grand Traverse Band of Ottawa and Chippewa Indians teen has two pieces exhibited at the Santa Fe Indian Market's Best of Show\u2014one of the most prestigious Native art showcases in the world. 'It's never too late to learn,' Day says, crediting his mother for his growth. 'I want to know everything there is to know about my culture and help bring more perspective to the people of this land.' His work will be on display through March 2027.",
+      "id": "batch_20261206_080714__story_053",
+      "title": "Helping Hands Project: A legacy of service",
+      "summary": "Morgan Bisel learned to knit a hat in sixth grade. Eight years and half a million donated items later, the Helping Hands Project she started has grown from a school assignment into a communitywide mission \u2014 with her brother Hayden now helping lead the charge.",
+      "extended_summary": "Half a million donated items of clothing \u2014 all from a sixth-grade knitting project. Morgan Bisel noticed a homeless camp a few miles from her home in 2018 and realized she'd never known homelessness existed in small towns like hers. She used an independent study class to learn knitting hats for people living outside, then invited friends, then her whole school, then the community. That first year she collected 700 to 800 items. Eight years later, the Helping Hands Project runs winter clothing and summer food drives, and Morgan's younger brother Hayden is right there with her, rolling up sleeves whenever someone needs help.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
-      "tones": [
-        "Spiritual"
-      ],
-      "source_url": "https://northernexpress.com/news/feature/beading-his-own-legacy-aydrian-day/",
-      "source_name": "northernexpress.com",
-      "published_ts": 1795255200000,
-      "image_url": "https://eyesonly.nyc3.cdn.digitaloceanspaces.com/images/792556281_1688836696098559_8741186881875663263_n.jpg",
+      "tones": [],
+      "source_url": "https://bitterrootstar.com/2026/12/helping-hands-project-a-legacy-of-service/?utm_source=rss&utm_medium=rss&utm_campaign=helping-hands-project-a-legacy-of-service",
+      "source_name": "Bitterroot Star",
+      "published_ts": 1796261355000,
+      "image_url": "https://bitterrootstar.com/wp-content/uploads/2026/12/helping-hands-1-e1796243243785.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 5,
-      "headline_pull": 3,
-      "read_time_min": 7,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 5,
-        "impact_innovation": 1,
-        "limelight": 3
-      },
-      "emoji_clue": "\ud83d\udcff\ud83e\uddf5\ud83d\udc75\ud83c\udfc6",
-      "headline_split": "Beading His Own ",
-      "fake_endings": [
-        "Way to a National Art Scholarship",
-        "Path Out of Poverty One Bracelet at a Time"
-      ],
-      "fake_headline": "Retired Mailman Knits 400 Tiny Hats for Newborns at Local Hospital",
-      "city": "Traverse City",
-      "source_domain": "northernexpress.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_031",
-      "title": "Citizen of the Week: Regina Durrant, Teenage Crusader",
-      "summary": "Regina Durrant is a 17-year-old high schooler with a schedule that would exhaust most adults\u2014tennis, orchestra, mock trial, you name it. Somehow, she still finds time to cook and pack thousands of meals for people in need, recently surpassing 14,000 meals made entirely by herself.",
-      "extended_summary": "Between tennis practice, orchestra, and starring in her school's production of The Addams Family Musical, 17-year-old Regina Durrant has somehow cooked and packed over 14,000 meals for people in need\u2014all by herself. It started in 2024 when a team pasta night kept getting rescheduled due to everyone's hectic lives. Instead of giving up, Regina just started cooking. Now she's aiming for 15,000 meals by the end of 2026, proving that even the busiest teenager can make a massive impact.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://thephiladelphiacitizen.org/regina-durrant/?utm_source=rss&utm_medium=rss&utm_campaign=regina-durrant",
-      "source_name": "The Philadelphia Citizen",
-      "published_ts": 1795535724000,
-      "image_url": "https://thephiladelphiacitizen.org/wp-content/uploads/2026/11/Regina_Durrant_Caring_Friends-1.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
+      "visual_affinity": 4,
       "headline_pull": 3,
       "read_time_min": 6,
       "image_position": "center",
@@ -82,86 +35,40 @@
         "young_achievers": 5,
         "impact_innovation": 2
       },
-      "emoji_clue": "\ud83d\udc67\ud83c\udfc6\ud83d\udcf0\ud83c\udf1f",
-      "headline_split": "Citizen of the Week: Regina Durrant, ",
+      "emoji_clue": "\ud83e\udd1d\ud83d\udd27\ud83c\udfd8\ufe0f\u2764\ufe0f",
+      "headline_split": "Helping Hands Project: A legacy of ",
       "fake_endings": [
-        "Local Baker Who Feeds the Homeless Every Sunday",
-        "Retired Teacher Who Planted 500 Trees in Her Neighborhood"
+        "free haircuts for every first grader in the district",
+        "planting one million tulips along the highway"
       ],
-      "fake_headline": "Citizen of the Week: Marcus Bell, 82-Year-Old Crossing Guard Who Knows Every Kid's Name",
-      "city": "Philadelphia",
-      "source_domain": "thephiladelphiacitizen.org",
-      "author": "Victor Fiorillo",
+      "fake_headline": "Neighbors Build Wheelchair Ramp in One Weekend for 89-Year-Old Who Missed Her Garden",
+      "city": "Stevensville",
+      "source_domain": "bitterrootstar.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_034",
-      "title": "Could the right AI tool teach students to write better? This Wisconsin high schooler thinks so",
-      "summary": "A Wisconsin high schooler built an AI tool called Tutor Copilot that helps refugee students improve their writing by giving feedback instead of answers. Since launching, it's attracted over 4,000 users from more than 60 countries, proving that AI can be a force for good in education.",
-      "extended_summary": "Taha Nazir, a 17-year-old from Milwaukee, watched the refugee students he tutored struggle with writing\u2014and realized that AI could either do the work for them or teach them how to do it better. So he built Tutor Copilot, a free tool that gives assignment-specific, rubric-based feedback and encourages students to revise their own drafts. Since its public launch in January, it's drawn over 4,000 visitors from more than 60 countries. In a time when many teachers fear AI will make students lazy, Taha's creation is proving the opposite: with the right guidance, technology can actually deepen learning.",
-      "category": "Discovery",
+      "id": "batch_20261206_080714__story_054",
+      "title": "Ideas We Should Steal 2026: Finding Hope In a \u2026 Phone Booth?",
+      "summary": "At 16, Gloria Umanah planned to end her life. A single moment of hope at a church gathering changed everything \u2014 and 15 years later she's turned old phone booths into Hope Booths, offering three-minute experiences that have boosted hope by 78% in a single encounter.",
+      "extended_summary": "Gloria Umanah had decided to end her life on October 29, 2011. Then a speaker at a church youth gathering looked into the crowd and said the words that saved her: 'You're not alone.' Fifteen years later, she's putting that phrase into old phone booths across the country and the world. Hope Booth runs a three-minute questionnaire offering solace and resources to people struggling with depression or loneliness \u2014 and the results are striking. Surveys show a 78 percent increase in hope after just one encounter, with 56 percent of users going on to take further action. From a moment of despair to a movement built on a single sentence.",
+      "category": "Transformation",
       "categories": [
-        "Discovery"
+        "Transformation"
       ],
       "tones": [
+        "Spiritual",
         "Surprise"
       ],
-      "source_url": "https://wausaupilotandreview.com/2026/11/27/could-the-right-ai-tool-teach-students-to-write-better-this-wisconsin-high-schooler-thinks-so/",
-      "source_name": "Wausau Pilot & Review",
-      "published_ts": 1795813200000,
-      "image_url": "https://cdn.wausaupilotandreview.com/wp-content/uploads/2026/11/asse20261117KY-TahaNazir-014-scaled-1.webp",
+      "source_url": "https://thephiladelphiacitizen.org/ideas-we-should-steal-2026-hope-booth/?utm_source=rss&utm_medium=rss&utm_campaign=ideas-we-should-steal-2026-hope-booth",
+      "source_name": "The Philadelphia Citizen",
+      "published_ts": 1796312700000,
+      "image_url": "https://thephiladelphiacitizen.org/wp-content/uploads/2026/12/Hope_Booth_HED.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 3,
+      "visual_affinity": 4,
       "headline_pull": 4,
-      "read_time_min": 6,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "ai_entrepreneurship",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 5,
-        "limelight": 5,
-        "ai_entrepreneurship": 5,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83e\udd16\u270d\ufe0f\ud83c\udf92\ud83c\udfeb",
-      "headline_split": "Could the right AI tool teach students to write better? ",
-      "fake_endings": [
-        "A Madison Librarian Says Yes, With One Catch",
-        "Teachers in Green Bay Are Already Testing It"
-      ],
-      "fake_headline": "Could a School Garden Teach Kids to Love Math? This Milwaukee Teacher Thinks So",
-      "source_domain": "wausaupilotandreview.com",
-      "author": "Shereen Siewert",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_054",
-      "title": "Idea for Preventing Food Waste Goes from Campus to Community",
-      "summary": "Lorae Stojanovic created an app to reduce food waste at Princeton, and now she's expanding it to local restaurants and farmers with Pounce.food. The platform offers discounted leftovers and has already helped save thousands of meals.",
-      "extended_summary": "Lorae Stojanovic noticed how much food was wasted at Princeton events, so she built an app to share leftovers. Princeton Free Food now serves 600 users a week and has listed 13,000 extra meals this year. Her new venture, Pounce.food, expands the concept to local restaurants and farmers, offering discounted surplus food via text alerts. With over 200 subscribers and growing, Stojanovic is turning a campus solution into a community-wide movement against food waste.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery",
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.towntopics.com/2026/11/25/idea-for-preventing-food-waste-goes-from-campus-to-community/",
-      "source_name": "towntopics.com",
-      "published_ts": 1795612851000,
-      "image_url": "https://www.towntopics.com/wp-content/uploads/2025/05/cropped-town-topics-text-4.png",
-      "display_mode": "text",
-      "display_reason": "no usable image",
-      "image_confidence": "low",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 3,
+      "read_time_min": 5,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
@@ -175,387 +82,39 @@
         "impact_innovation": 5,
         "young_achievers": 5
       },
-      "emoji_clue": "\ud83c\udf4e\ud83d\uddd1\ufe0f\ud83c\udf93\ud83c\udfd8\ufe0f",
-      "headline_split": "Idea for Preventing Food Waste Goes from ",
+      "emoji_clue": "\ud83d\udca1\ud83d\udcde\ud83d\udeaa\ud83c\udf31",
+      "headline_split": "Ideas We Should Steal 2026: Finding Hope In a ",
       "fake_endings": [
-        "a Science Fair to a Statewide Policy",
-        "Dorm Room to a Chain of Grocery Stores"
+        "community garden planted inside an old bus",
+        "library that lends out tools instead of books"
       ],
-      "fake_headline": "College Students Build Solar-Powered Fridge to Keep Produce Fresh for Rural Farmers",
-      "city": "Kingston",
-      "source_domain": "towntopics.com",
+      "fake_headline": "Small Town Turns Abandoned Train Station Into Free After-School Music Studio",
+      "city": "Philadelphia",
+      "source_domain": "thephiladelphiacitizen.org",
+      "author": "Roxanne Patel Shepelavy",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_055",
-      "title": "Kansas teen competes for national civics championship after leading drive for hygiene products",
-      "summary": "Kansas teen Colin Burke placed fourth at the National Civics Bee after leading a hygiene drive for students. His project aims to make wellness supplies more accessible in schools.",
-      "extended_summary": "Colin Burke, a freshman from Salina South High School, represented Kansas at the National Civics Bee Championship and placed fourth. But his journey didn't stop there\u2014he's implementing a hygiene drive at his middle school to provide supplies for students who can't easily access them. 'It's more accessible than a traditional adult-led effort,' he says. Colin's project and his performance on the national stage, livestreamed on C-SPAN, show how young people can drive community change.",
+      "id": "batch_20261206_080714__story_055",
+      "title": "Indian-American Teen Bridges the Gap in STEM Education Across the Globe",
+      "summary": "Texas high schooler Aahana Basappa founded Bridge the Gap Robotics to bring hands-on STEM to underserved kids. Since June 2024, it's grown to 33 chapters in 11 countries, reaching 4,000+ children and donating more than 1,590 robotics kits.",
+      "extended_summary": "Aahana Basappa was a high school senior when her nonprofit hit 33 chapters across 11 countries. The Frisco, Texas student founded Bridge the Gap Robotics in June 2024 on a simple belief: money shouldn't stand between a kid and their creativity. The foundation has reached over 4,000 children in 46 schools and donated more than 1,590 STEM kits, powered by a network of young volunteers. Basappa, who sees the world 'in systems and layers,' draws connections between sculpture and circuit board manufacturing \u2014 and she's building a generation of kids who might do the same.",
       "category": "Transformation",
       "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://kansasreflector.com/2026/11/26/kansas-teen-competes-for-national-civics-championship-after-leading-drive-for-hygiene-products/",
-      "source_name": "Kansas Reflector",
-      "published_ts": 1795726205000,
-      "image_url": "https://kansasreflector.com/wp-content/uploads/2026/11/ColinBurkeCivicsBee3-2048x1365.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 4,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "young_achievers": 5,
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 2
-      },
-      "emoji_clue": "\ud83e\uddfc\ud83c\udfdb\ufe0f\ud83c\udfa4\ud83c\udfc6",
-      "headline_split": "Kansas teen competes for national civics championship after leading drive for ",
-      "fake_endings": [
-        "a new student council constitution",
-        "voter registration among classmates"
-      ],
-      "fake_headline": "Ohio Eighth Grader Collects 3,000 Books to Rebuild Flooded School Library",
-      "source_domain": "kansasreflector.com",
-      "author": "Maya Smith",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_056",
-      "title": "Lemonade Stand Money Buys Sleeping Bags For Homeless",
-      "summary": "Eight-year-old Emma Lynn Craig raised $900 through lemonade stands to buy 12 sleeping bags for people experiencing homelessness. Her small act of kindness is making a big difference.",
-      "extended_summary": "Emma Lynn Craig, an eight-year-old from Lacey, turned three lemonade stands into a mission to help the homeless. She raised about $900 and used every dollar to buy 12 sleeping bags for people in Ocean County. The idea came from family trips to New York City, where she noticed people sleeping on the train station floor. 'We're always talking about how we can give back,' her mom says. Emma Lynn decided talking wasn't enough\u2014she wanted to do something herself.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.jerseyshoreonline.com/southern-ocean/lemonade-stand-money-buys-sleeping-bags-for-homeless/",
-      "source_name": "Jersey Shore Online",
-      "published_ts": 1795478819000,
-      "image_url": "https://www.jerseyshoreonline.com/wp-content/uploads/2026/11/bags1.png",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 5,
-      "headline_pull": 5,
-      "read_time_min": 5,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "ai_entrepreneurship": 1,
-        "young_achievers": 5,
-        "impact_innovation": 2
-      },
-      "emoji_clue": "\ud83c\udf4b\ud83d\udcb0\ud83d\udecc\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1",
-      "headline_split": "Lemonade Stand Money Buys ",
-      "fake_endings": [
-        "New Bikes for Every Kid on the Block",
-        "a Community Garden for the Whole Neighborhood"
-      ],
-      "fake_headline": "Neighborhood Kids Pool Birthday Money to Replace Stolen Tools for Local Fire Station",
-      "city": "Lakehurst",
-      "source_domain": "jerseyshoreonline.com",
-      "author": "Stephanie A. Faughnan",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_057",
-      "title": "Lighting the Way: Argyle woman turns talents into a mission",
-      "summary": "Gia Harrington, adopted from Hungary at age seven, has overcome developmental delays to run her own candle business, Mugs on a Mission. Now 20, she's also raising chickens and selling eggs, proving that determination knows no bounds.",
-      "extended_summary": "Gia Harrington was adopted from Hungary at age seven and faced severe cognitive and developmental delays. Today, at 20, she runs Mugs on a Mission Candle Co., handling inventory, production, packaging, and even Instagram marketing herself. She also cares for 45 chickens and sells their eggs through Eggs on a Mission. Her parents, who adopted her after seeing a one-minute video, believed in her future\u2014and they were right. Gia's story is one of perseverance, family support, and the joy of creating something special for others.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Spiritual"
-      ],
-      "source_url": "https://www.crosstimbersgazette.com/2026/11/26/lighting-the-way-argyle-woman-turns-talents-into-a-mission/",
-      "source_name": "Cross Timbers Gazette",
-      "published_ts": 1795748440000,
-      "image_url": "https://www.crosstimbersgazette.com/crosstimbersgazette/wp-content/uploads/2026/11/Gia-Harrington-e1795645866524.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers"
-      ],
-      "section_scores": {
-        "young_achievers": 5,
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 1,
-        "limelight": 2
-      },
-      "emoji_clue": "\ud83d\udca1\ud83c\udfa8\ud83d\udc69\u200d\ud83c\udfeb\ud83c\udf1f",
-      "headline_split": "Lighting the Way: Argyle woman turns ",
-      "fake_endings": [
-        "her garage into a free art studio for kids",
-        "a hobby into a nonprofit for seniors"
-      ],
-      "fake_headline": "Retired Nurse Spends Weekends Teaching CPR to Teens at Community Center",
-      "city": "Flower Mound",
-      "source_domain": "crosstimbersgazette.com",
-      "author": "Steve Gamel",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_058",
-      "title": "Making a Way: How a UWG Alumnus Reached Georgetown Law",
-      "summary": "Rodney Wolfe overcame a disappointing LSAT score and years of working multiple jobs to graduate from Georgetown Law. He's the first in his family to earn a law degree and plans to use it to serve others.",
-      "extended_summary": "Rodney Wolfe's path to Georgetown Law was anything but straight. After a disappointing LSAT score, he took overnight shifts as a custodian and balanced multiple jobs for nearly two years while pursuing his dream. This spring, he graduated from one of the nation's top law schools\u2014the first in his family to do so. Growing up in Clayton County, Wolfe saw how systems shape lives, and he's now determined to use his legal education to serve others. His story is a testament to resilience and the power of higher education.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://thecitymenus.com/2026/11/24/making-a-way-how-a-uwg-alumnus-reached-georgetown-law/",
-      "source_name": "The City Menus",
-      "published_ts": 1795554783000,
-      "image_url": "https://thecitymenus.com/wp-content/uploads/2026/11/rodney-wolfe.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 5,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 1,
-        "young_achievers": 5,
-        "limelight": 2
-      },
-      "emoji_clue": "\ud83c\udf93\u2696\ufe0f\ud83c\udfdb\ufe0f\ud83d\ude80",
-      "headline_split": "Making a Way: How a UWG Alumnus Reached ",
-      "fake_endings": [
-        "a Career as a NASA Engineer",
-        "the Olympics in Track and Field"
-      ],
-      "fake_headline": "First-Generation Student Earns Full Scholarship to Medical School After Years of Volunteering",
-      "city": "Carrollton",
-      "source_domain": "thecitymenus.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_060",
-      "title": "Manhattan Teen Turns Lemonade Business Into a Lesson in Entrepreneurship",
-      "summary": "Tre Glasper started selling lemonade at the Manhattan Farmers Market at age nine. Now his business, Tre's Squeeze, is on Hy-Vee shelves and expanding across Kansas and Missouri.",
-      "extended_summary": "At nine years old, Tre Glasper noticed no one was selling drinks at the Manhattan Farmers Market. With help from his parents, he launched Tre's Squeeze, and within months his lemonade was on Hy-Vee shelves. Now the business has expanded to multiple flavors and locations across Kansas and Missouri. Tre was the youngest participant in Hy-Vee's pitch competition, earning $1,000. His story shows how youthful initiative, family support, and a great product can turn a simple idea into a thriving enterprise.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.communityvoiceks.com/2026/11/27/tre-glasper-manhattan-youth-entrepreneurship/",
-      "source_name": "The Community Voice",
-      "published_ts": 1795845840000,
-      "image_url": "https://i0.wp.com/www.communityvoiceks.com/wp-content/uploads/2026/11/TRE-AT-HYVEE-WEB.png?fit=1200%2C900&ssl=1",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 5,
-        "limelight": 2,
-        "impact_innovation": 2
-      },
-      "emoji_clue": "\ud83c\udf4b\ud83d\udc66\ud83d\udcbc\ud83d\udcda",
-      "headline_split": "Manhattan Teen Turns Lemonade Business Into a Lesson in ",
-      "fake_endings": [
-        "Community Service and Giving Back",
-        "Sustainable Farming for City Kids"
-      ],
-      "fake_headline": "Brooklyn Sixth Grader Starts Shoe-Shining Stand to Save for College",
-      "city": "Sedgwick County",
-      "source_domain": "communityvoiceks.com",
-      "author": "Elaine Guillory The Community Voice",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_062",
-      "title": "No Candy in This Machine. Only Art.",
-      "summary": "Most 10-year-olds sell lemonade. Eddie Vermehren sells original watercolors \u2014 out of a repurposed candy vending machine. Feed it a dollar, turn the crank, and out slides a mini painting. He's already made dozens of sales on Main Street.",
-      "extended_summary": "Drop a quarter in the slot, turn the crank, and out slides\u2026 an original watercolor. That's the business model 10-year-old Eddie Vermehren dreamed up after joining his elementary school's entrepreneurship club, repurposing a candy vending machine into an art dispenser. On a recent weekend outside Hunca Munca's on Main Street, he sold about 50 tiny paintings \u2014 playing-card-sized scenes like dumplings and chopsticks \u2014 one crank at a time. He's taken the machine to the farmers' market and Spirit of Beacon Day, and he's headed to the Howland Cultural Center's holiday show next. 'I like selling the stuff that I make, and I like making it,' Eddie says. Simple as that.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Humor",
-        "Surprise"
-      ],
-      "source_url": "https://highlandscurrent.org/2026/11/27/no-candy-in-this-machine-only-art/",
-      "source_name": "The Highlands Current",
-      "published_ts": 1795806381000,
-      "image_url": "https://highlandscurrent.org/wp-content/uploads/2026/11/eddie-thumb.png",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 5,
-      "headline_pull": 5,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 2,
-        "young_achievers": 5,
-        "impact_innovation": 2
-      },
-      "emoji_clue": "\ud83c\udfa8\ud83c\udf6c\ud83d\udeab\ud83e\udd16",
-      "headline_split": "No Candy in This Machine. ",
-      "fake_endings": [
-        "Just Endless Compliments and Free Hugs",
-        "Only Tiny Handwritten Poems for Strangers"
-      ],
-      "fake_headline": "Abandoned Vending Machine in Detroit Now Dispenses Free Winter Coats to Anyone Who Needs One",
-      "city": "Cold Spring",
-      "source_domain": "highlandscurrent.org",
-      "author": "Joey Asher",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_063",
-      "title": "North Jersey Teen Creates an Advent Calendar for Coffee Lovers",
-      "summary": "New Jersey teen Oliver Ciszak grew up unwrapping Advent calendars from his nanny. Now he's launched Adore A Day \u2014 a 24-door Advent calendar filled with specialty coffee from six independent roasters, three of them Jersey-based. A holiday tradition, remixed into a business.",
-      "extended_summary": "Behind each of the 24 doors of Oliver Ciszak's Advent calendar isn't chocolate \u2014 it's 50 grams of specialty coffee, enough for two full cups. The Bergen County high schooler built Adore A Day by cold-emailing independent roasters with a business proposal, and three New Jersey shops \u2014 Afficionado, Java Love, and Queen City \u2014 signed on. The idea came from watching his parents, a chef and a sommelier, run their own restaurant. 'One day I just had an idea to combine their tradition with mine,' he says. Now his childhood ritual is a product, and the December countdown tastes a lot better.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://njmonthly.com/articles/eat-drink/coffee-advent-calendar-adore-a-day-oliver-ciszak-brasserie-memere-nj/",
-      "source_name": "New Jersey Monthly",
-      "published_ts": 1795549879000,
-      "image_url": "https://njmonthly.com/wp-content/uploads/2026/11/coffee-advent-calendar-adore-a-day-oliver-ciszak-scaled.png",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 5,
-        "impact_innovation": 1,
-        "limelight": 3
-      },
-      "emoji_clue": "\u2615\ud83c\udf84\ud83d\udcc5\ud83e\uddd1\u200d\ud83c\udfa8",
-      "headline_split": "North Jersey Teen Creates an Advent Calendar ",
-      "fake_endings": [
-        "That Doubles as a Solar-Powered Phone Charger",
-        "Filled With Hand-Knitted Miniature Sweaters"
-      ],
-      "fake_headline": "Ohio Grandma Hand-Paints 365 Unique Postcards So Her Grandson Has Mail Every Day of College",
-      "city": "Morristown",
-      "source_domain": "njmonthly.com",
-      "author": "Natalie Civadelic",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_064",
-      "title": "Revolutionizing NHL Analytics: Meet the Student Behind the PRESS Metric",
-      "summary": "Penn grad student Trey Elder invented PRESS, a new metric that finally puts a number on forechecking \u2014 hockey's grittiest, hardest-to-measure skill. After presenting at the HALO conference, he had NHL analytics staffers lining up to talk.",
-      "extended_summary": "Forechecking is hockey's unsung art \u2014 the relentless puck pursuit that wrecks an opponent's game plan \u2014 but nobody could really measure it. Enter Trey Elder, a University of Pennsylvania grad student who built PRESS: the puck recovery and exit suppression score. When he presented it at the HALO conference, NHL analytics staffers swarmed him afterward, eager to talk. The metric could give teams a real competitive edge in a game that's fast, fluid, and famously hard to quantify. For a student with a passion for the numbers behind the ice, it's a pretty good look.",
-      "category": "Sports",
-      "categories": [
-        "Sports",
+        "Transformation",
         "Discovery"
       ],
       "tones": [],
-      "source_url": "https://kaplradio.org/article/revolutionizing-nhl-analytics-meet-the-student-behind-the-press-metric",
-      "source_name": "Custommapposter",
-      "published_ts": 1795852649000,
-      "image_url": "https://i0.wp.com/www.denverpost.com/wp-content/uploads/2025/01/TDP-L-AVALANCHE-BLUES_JAC7459.jpg?w=1024&h=822",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 2,
-      "headline_pull": 3,
-      "read_time_min": 2,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers"
-      ],
-      "section_scores": {
-        "limelight": 1,
-        "young_achievers": 5,
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 1
-      },
-      "emoji_clue": "\ud83c\udfd2\ud83d\udcca\ud83e\uddee\ud83c\udf93",
-      "headline_split": "Revolutionizing NHL Analytics: ",
-      "fake_endings": [
-        "How a Retired Zamboni Driver Predicted Every Playoff Upset",
-        "The High Schooler Who Scouts Players Using Only Radio Broadcasts"
-      ],
-      "fake_headline": "Meet the 19-Year-Old Who Built a Free Tutoring App Now Used in 400 Rural Schools",
-      "city": "Jackson County",
-      "source_domain": "kaplradio.org",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_065",
-      "title": "The Catalyst For Change",
-      "summary": "At 8, Rylee Brooke Kamahele founded The Catalyst's Club because organizations wouldn't let kids volunteer. At 19, she's a nonprofit CEO overseeing eight youth-run organizations and 37 programs \u2014 all built on the idea that kids can change the world right now.",
-      "extended_summary": "Rylee Brooke Kamahele was 8 years old when she got tired of being told she was too young to help. So she started her own thing: The Catalyst's Club, a nonprofit built to give kids real opportunities to serve. Eleven years later, she's its 19-year-old CEO, running an umbrella organization that supports eight youth-led groups and 37 programs \u2014 from animal advocacy and food security to anti-bullying and literacy. 'I grew up doing ministry, so I was always serving,' she says. 'I didn't understand why certain organizations wouldn't let me help.' So she stopped waiting for permission and built the door herself.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.midweek.com/the-catalyst-for-change/",
-      "source_name": "MidWeek",
-      "published_ts": 1795618818000,
-      "image_url": "https://www.midweek.com/wp-content/uploads/sites/12/2026/11/mw-cover-112526-inside-hero-rylee-brooke-kamahele-lt007_cmyk.jpg",
+      "source_url": "https://indianamericancommunitynews.com/2026/12/03/indian-american-teen-bridges-the-gap-in-stem-education-across-the-globe/",
+      "source_name": "Indian-American Community News",
+      "published_ts": 1796371901000,
+      "image_url": "https://indianamericancommunitynews.com/wp-content/uploads/2026/12/920965479_3755880564571070_3347052845076214383_n.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 8,
+      "headline_pull": 3,
+      "read_time_min": 5,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
@@ -565,27 +124,25 @@
       ],
       "section_scores": {
         "limelight": 5,
-        "ai_entrepreneurship": 1,
         "young_achievers": 5,
+        "ai_entrepreneurship": 2,
         "impact_innovation": 4
       },
-      "emoji_clue": "\u2697\ufe0f\ud83d\udca1\ud83c\udf31\ud83e\udd1d",
-      "headline_split": "The Catalyst ",
+      "emoji_clue": "\ud83e\uddea\ud83c\udf0d\ud83c\udf93\ud83d\udc69\u200d\ud83d\udd2c",
+      "headline_split": "Indian-American Teen Bridges the Gap in ",
       "fake_endings": [
-        "Who Turned a Rust Belt Town Into a Solar Hub",
-        "Behind the Free Coding School That's Changing Lives"
+        "competitive chess between rival middle schools",
+        "affordable prom dresses for rural high schools"
       ],
-      "fake_headline": "The Retired Teacher Who Quietly Funded 60 Scholarships From Her Garden Stand",
-      "city": "East Honolulu",
-      "source_domain": "midweek.com",
-      "author": "Yu Shing Ting",
+      "fake_headline": "16-Year-Old Inventor Builds Solar-Powered Water Filter That Now Serves Three Villages",
+      "source_domain": "indianamericancommunitynews.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_067",
-      "title": "\u2018Nobody can stop you from having your dreams\u2019: West Allis 11-year-old lands role in \u2018MJ the Musical\u2019",
-      "summary": "At 8, Amari DeBerry was approached to play young Michael Jackson on Broadway \u2014 but his voice wasn't ready. Three years later, the West Allis 11-year-old got the part. Next stop: New York, then Asia, with 'MJ the Musical.'",
-      "extended_summary": "The first time Broadway came calling, Amari DeBerry was 8 and his voice just wasn't there yet. So his family let it go. Three years later, the West Allis 11-year-old got a second shot \u2014 and this time he landed the role of young Michael Jackson in 'MJ the Musical.' This December he heads to New York to join the cast before the show tours Asia. His favorite number to perform? 'Smooth Criminal.' 'All these dreams, I didn't think I would be able to do them,' Amari says. 'Now I have a second chance at doing it, and I finally got the part.' His message to anyone watching: 'Nobody can stop you from having your dreams.'",
+      "id": "batch_20261206_080714__story_057",
+      "title": "Sticking to passion",
+      "summary": "Kaitee Witke bought a vending machine off Facebook Marketplace on a whim \u2014 then filled it with stickers she taught herself to make. Now the college sophomore runs WitCo. machines in two Wisconsin coffee shops while balancing school and work.",
+      "extended_summary": "Kaitee Witke booked her first event before she'd even officially started her business \u2014 and that was the push she needed. The nontraditional student spent two years figuring out she wanted to own a business, then three more actually going for it. The idea wasn't stickers at first: inspired by a friend, she impulsively bought a vending machine on Facebook Marketplace. She'd never made stickers before, but she learned \u2014 and now WitCo. machines sit in two Wisconsin coffee shops, The SweetSpot Cafe in Whitewater and The Langholf in Fort Atkinson. All while she juggles classes and work as a sophomore.",
       "category": "Transformation",
       "categories": [
         "Transformation"
@@ -593,58 +150,13 @@
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://cbs58.com/news/nobody-can-stop-you-from-having-your-dreams-west-allis-11-year-old-lands-role-in-mj-the-musical",
-      "source_name": "CBS58",
-      "published_ts": 1795681380000,
-      "image_url": "https://newscdn2.weigelbroadcasting.com/wsGBK-1795663667-328264-blog-vlcsnap-2026-11-25-21h26m43s231.png",
+      "source_url": "https://royalpurplenews.com/54064/campus/sticking-to-passion/",
+      "source_name": "Royal Purple",
+      "published_ts": 1796036515000,
+      "image_url": "https://royalpurplenews.com/wp-content/uploads/2026/11/Stickerimage1.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 1,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 5,
-        "impact_innovation": 1,
-        "limelight": 2
-      },
-      "emoji_clue": "\ud83c\udfad\ud83c\udf1f\ud83d\udc51\ud83c\udfa4",
-      "headline_split": "\u2018Nobody can stop you from having your dreams\u2019: West Allis 11-year-old ",
-      "fake_endings": [
-        "Becomes Youngest Chess Master in State History",
-        "Starts a Free Bakery for Families in Her Neighborhood"
-      ],
-      "fake_headline": "'The stage is my home': Milwaukee 9-year-old tapped to tour with Broadway's 'The Lion King'",
-      "city": "Milwaukee County",
-      "source_domain": "cbs58.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_070",
-      "title": "Bison Game Day: A window into Logan Larson's college life",
-      "summary": "NDSU defensive tackle Logan Larson is also co-CEO of a drone window-cleaning company. While he preps for the Bison's game at San Jose State, his business is cleaning tall buildings with a drone \u2014 no scaffolding, no ropes. Old school meets innovation.",
-      "extended_summary": "Logan Larson lines up as a starting defensive tackle for North Dakota State \u2014 and when he's not on the field, he's co-CEO of Luxury Exteriors Drone Cleaning, a company that washes tall buildings and water towers with a drone instead of lifts, scaffolding, or ropes. He and co-CEO Aidan Clarke spotted the concept on Instagram and thought, 'no way was this real.' It was. They flew to Oklahoma for training, and now they're cleaning schools, buildings, and even the homes of Bison coaches across Fargo-Moorhead and beyond. 'It's a billion-dollar business that we decided we wanted to go into,' Larson says, 'and it's been nothing but great.'",
-      "category": "Sports",
-      "categories": [
-        "Sports",
-        "Transformation"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://www.thedickinsonpress.com/sports/bison-media-zone/mens-sports/bison-game-day-a-window-into-logan-larsons-college-life",
-      "source_name": "Dickinson Press",
-      "published_ts": 1795798800000,
-      "image_url": "https://cdn.forumcomm.com/dims4/default/385d60d/2147483647/strip/true/crop/3383x2537+0+0/resize/1421x1066!/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2F3e%2Fcf%2F9f4f00614c598ef0bf3fefa4e6b1%2F102426-s-ff-ndsuvnewmexico-7.jpg",
-      "display_mode": "image",
-      "display_reason": "medium image but highly visual story",
-      "image_confidence": "medium",
       "visual_affinity": 4,
       "headline_pull": 3,
       "read_time_min": 1,
@@ -654,28 +166,116 @@
         "young_achievers"
       ],
       "section_scores": {
-        "limelight": 2,
         "ai_entrepreneurship": 1,
-        "young_achievers": 4,
-        "impact_innovation": 2
+        "impact_innovation": 1,
+        "young_achievers": 5,
+        "limelight": 2
       },
-      "emoji_clue": "\ud83e\uddac\ud83c\udfc8\ud83c\udf93\ud83d\udcd6",
-      "headline_split": "Bison Game Day: ",
+      "emoji_clue": "\ud83c\udfaf\ud83d\udcaa\ud83e\ude79\ud83c\udf1f",
+      "headline_split": "Sticking to ",
       "fake_endings": [
-        "How a Tailgate Tradition Became a Scholarship Fund",
-        "The Rookie Who Learned to Play From YouTube Videos"
+        "a diet of only peanut butter for an entire year",
+        "the same haircut since 1998 pays off"
       ],
-      "fake_headline": "Badger Homecoming: A look inside Maya Chen's first semester as a walk-on",
-      "city": "Dickinson",
-      "source_domain": "thedickinsonpress.com",
-      "author": "Jeff Kolpack",
+      "fake_headline": "Woman Who Practiced Violin in a Closet for 20 Years Joins City Symphony at 62",
+      "city": "Walworth County",
+      "source_domain": "royalpurplenews.com",
+      "author": "Kassie Baggett",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_071",
-      "title": "Grad student finds first pin lichen of its kind in United States",
-      "summary": "A grad student studying old-growth forests in New York spotted something no one had ever seen in the continental U.S.: a tiny pin lichen, barely a millimeter tall. The find, confirmed using a museum's 10,000-specimen collection, shows how much biodiversity is still hiding in plain sight.",
-      "extended_summary": "It was barely a millimeter tall \u2014 a speck on a mature yellow birch in the Moose River Plains Wild Forest \u2014 but it turned out to be a first for the continental United States. Jeremy Howland, a grad student at CUNY and research associate at the New York State Museum, was surveying old-growth forests when he noticed the tiny lichen. Researchers confirmed it as Sclerophora coniophaea using the museum's collection of 10,000 pin lichen specimens. The species' family dates back 35 to 50 million years. \"Discoveries like this show how much we can still learn about the biodiversity of our state,\" Howland said \u2014 including the small, easily overlooked species that hold ecosystems together.",
+      "id": "batch_20261206_080714__story_059",
+      "title": "\u201cPortPals\u201d to help sooth children with cancer",
+      "summary": "Nursing student Braden Cotton created PortPals \u2014 stuffed animals with a mock mediport on their chests \u2014 so kids with cancer can practice and get comfortable with the real thing. The idea came from watching his fianc\u00e9e go through lymphoma treatment.",
+      "extended_summary": "Each PortPal has a quarter-sized mediport stitched to its chest and a toy Huber needle that attaches and detaches \u2014 so a child with cancer can practice the exact procedure a nurse will perform on them. Braden Cotton, a nursing student at St. Mary's Medical Center for Education, built them after watching his now-fianc\u00e9e Alex Armstrong go through five months of lymphoma treatment at Hoops Family Children's Hospital, then a relapse and a stem cell transplant. Ports sit under the skin and require a needle through it for chemo and other treatments \u2014 frightening and unfamiliar for kids. PortPals turn that into something they can hold, practice on, and understand.",
+      "category": "Discovery",
+      "categories": [
+        "Discovery"
+      ],
+      "tones": [],
+      "source_url": "https://marshallparthenon.com/42790/news/portpals-to-help-sooth-children-with-cancer/",
+      "source_name": "The Parthenon",
+      "published_ts": 1796320812000,
+      "image_url": "https://marshallparthenon.com/wp-content/uploads/2026/12/PortPal-Photo-Courtesy-of-Braden-Cotton.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 5,
+      "headline_pull": 3,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "limelight": 5,
+        "young_achievers": 5,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83e\uddf8\ud83c\udfe5\ud83d\udcbb\ud83c\udf97\ufe0f",
+      "headline_split": "\u201cPortPals\u201d to help sooth children ",
+      "fake_endings": [
+        "who are afraid of the hospital cafeteria food",
+        "during their first trip to the dentist"
+      ],
+      "fake_headline": "Volunteers Knit Tiny Caps for NICU Babies So Parents Can Take Them Home as Keepsakes",
+      "city": "Cabell County",
+      "source_domain": "marshallparthenon.com",
+      "author": "Ava Hymes",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_065",
+      "title": "Highland Park Bass Team Casts for Conservation Success",
+      "summary": "Fresh off an undefeated season and their first state championship, Highland Park's high school bass fishing team is putting just as much energy into protecting the waters they fish. The anglers installed gravel spawning beds across local ponds and creeks so younger kids can catch bigger fish for years to come.",
+      "extended_summary": "Highland Park High School's bass fishing team just went undefeated and won its first Texas state championship \u2014 and then spent Halloween installing gravel spawning beds in the ponds where they learned to fish. The beds, four to six inches of pea gravel in shallow water, restore nesting habitat that heavy dredging equipment had stripped away. Two went into Exall Lake, one into Curtis Park Pond, with a fourth already done through a team member's Eagle Scout project and a fifth planned. Team captain Miller Rosamond grew up casting at Lakeside and knows the water's never had a strong big-fish population. \"This project is just to increase the number of bass,\" he said, \"and allow for younger anglers to catch bigger fish.\"",
+      "category": "Sports",
+      "categories": [
+        "Sports",
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.peoplenewspapers.com/schools/2026/12/highland-park-bass-team-casts-for-conservation-success/",
+      "source_name": "People Newspapers",
+      "published_ts": 1796409000000,
+      "image_url": "https://www.peoplenewspapers.com/wp-content/uploads/2026/11/Bass-Team-13.webp",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 2,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 4,
+        "impact_innovation": 3,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83c\udfa3\ud83d\udc1f\ud83c\udf0a\u267b\ufe0f",
+      "headline_split": "Highland Park Bass Team Casts for ",
+      "fake_endings": [
+        "the biggest fish fry in county history",
+        "a new world record in catch-and-release"
+      ],
+      "fake_headline": "Local Scout Troop Builds 50 Birdhouses to Restore Wetland Habitat After Storm",
+      "city": "Dallas",
+      "source_domain": "peoplenewspapers.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_075",
+      "title": "Student-Built Satellite Deployed From Space Station by Cal Poly Pomona Team",
+      "summary": "A satellite built by Cal Poly Pomona students is now orbiting Earth after deploying from the International Space Station. The CubeSat will relay amateur radio, measure space radiation, and test tech for other universities \u2014 part of an effort to make space research accessible to schools without their own launch programs.",
+      "extended_summary": "A satellite the size of a shoebox, built by Cal Poly Pomona undergrads, is now in orbit after deploying from the International Space Station \u2014 and third-year aerospace student Matt Chang says the whole thing went 'very smooth and very quick.' The CubeSat will relay amateur-radio communications, measure radiation exposure, and test radio technology for the University of Hawaii. It's the sixth launch from the student-run Bronco Space Lab, which leads a national collaboration called PROVES \u2014 an open-source satellite platform that lets universities without spacecraft infrastructure design, test and fly their own missions. NASA selected the Pleiades Five collaboration through its 2024 CubeSat Launch Initiative.",
       "category": "Discovery",
       "categories": [
         "Discovery"
@@ -683,142 +283,10 @@
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://altamontenterprise.com/11202026/grad-student-finds-first-pin-lichen-its-kind-united-states",
-      "source_name": "The Altamont Enterprise",
-      "published_ts": 1795850860065,
-      "image_url": "https://altamontenterprise.com/sites/default/files/styles/full/public/lichen.png?itok=-Z670TMx",
-      "display_mode": "text",
-      "display_reason": "medium image not worth the space",
-      "image_confidence": "medium",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 6,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 2,
-        "impact_innovation": 1,
-        "young_achievers": 4
-      },
-      "emoji_clue": "\ud83c\udf93\ud83d\udd2c\ud83c\udf3f\ud83c\uddfa\ud83c\uddf8",
-      "headline_split": "Grad student finds first pin lichen of its kind ",
-      "fake_endings": [
-        "growing on a Mars rover tire at NASA's Jet Propulsion Laboratory",
-        "in the produce aisle of a Michigan grocery store"
-      ],
-      "fake_headline": "Undergraduate Discovers Rare Cave Salamander in Missouri While Geocaching With Her Dad",
-      "source_domain": "altamontenterprise.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_072",
-      "title": "Housing program helps Central Campus residents escape to the great outdoors",
-      "summary": "When Drew Eden took over Central Campus's Outdoor Adventures program, it had zero members and negative $100 in the bank. This year it has 171 members, a $5,000 budget, and a growing crew of students getting outside.",
-      "extended_summary": "The program had zero members and negative $100 in the bank. Then resident assistant Drew Eden took charge. \"I was like, 'Well, clearly that's got to change,'\" he said. He went hard on advertising, recruited relentlessly, and grew Outdoor Adventures one member at a time. This year, the Central Campus program has 171 members and a budget of roughly $5,000 \u2014 up from negative $200. It now gives students access to outdoor gear and trips into the great outdoors. Residence director Asa Finch credits Eden directly: \"Drew is really the person who brought it back to life.\"",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://usustatesman.com/housing-program-helps-central-campus-residents-escape-to-the-great-outdoors/",
-      "source_name": "The Utah Statesman",
-      "published_ts": 1795496256000,
-      "image_url": "https://usustatesman.com/wp-content/uploads/2026/11/c255864e-3d1c-4c37-b810-e31832692743.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 4,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "ai_entrepreneurship": 1,
-        "young_achievers": 4,
-        "impact_innovation": 2
-      },
-      "emoji_clue": "\ud83c\udfd8\ufe0f\ud83e\udd7e\ud83c\udf32\ud83d\ude8c",
-      "headline_split": "Housing program helps Central Campus residents ",
-      "fake_endings": [
-        "learn to bake sourdough bread in their shared kitchens",
-        "adopt retired racing greyhounds from a nearby track"
-      ],
-      "fake_headline": "After-School Program Turns Parking Lot Into Community Garden for 200 Families",
-      "city": "Cache County",
-      "source_domain": "usustatesman.com",
-      "author": "Quinton Papa",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_075",
-      "title": "Imperial Valley youth lead the fight for a Type 1 Diabetes cure",
-      "summary": "Nineteen-year-old Samuel Figueroa ran 60 miles in 14 hours \u2014 not despite his Type 1 diabetes, but because of it. The Imperial Valley teen is using ultra-endurance feats to raise money for research and push for policy change.",
-      "extended_summary": "Running 60 miles in 14 hours sounds impossible to most people. For 19-year-old Samuel Figueroa, it's a personal mission. Diagnosed with Type 1 diabetes \u2014 a condition with no cure that requires daily insulin just to survive \u2014 he took on an ultra-marathon to spark conversations and raise money for research. \"I know as a Type 1 diabetic it might be a little bit harder, but I want to show that I can do it,\" he said. \"Sometimes you have to do some pretty crazy stuff in order to get people's attention.\" He's not stopping at running: Figueroa hopes to move into advocacy and local policy, starting at the county level.",
-      "category": "Sports",
-      "categories": [
-        "Sports",
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://kyma.com/news/special-reports/2026/11/25/imperial-valley-youth-lead-the-fight-for-a-type-1-diabetes-cure/",
-      "source_name": "KYMA",
-      "published_ts": 1795669781000,
-      "image_url": "https://kyma.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-at-17.08.37.png",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 1,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "young_achievers": 4,
-        "impact_innovation": 2
-      },
-      "emoji_clue": "\ud83e\uddd2\ud83d\udc89\ud83d\udd2c\ud83c\udfdc\ufe0f",
-      "headline_split": "Imperial Valley youth lead the fight ",
-      "fake_endings": [
-        "to save the town's only roller-skating rink from closing",
-        "for a new skate park on the edge of the Salton Sea"
-      ],
-      "fake_headline": "Appalachian Teens Raise $80,000 to Bring a Mobile Dental Clinic to Their County",
-      "city": "Yuma County",
-      "source_domain": "kyma.com",
-      "author": "Lynette Niebla",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_092",
-      "title": "Ocean County School Has Been Feeding Those In Need For 3 Decades",
-      "summary": "A New Jersey vo-tech school has been cooking Thanksgiving dinner for neighbors in need for 30 years \u2014 and it started with just 40 meals. This year, students prepped 2,500 meals and 4,200 pounds of turkey. For the chef running it, it's personal: she and her brothers once received those very meals.",
-      "extended_summary": "Chef Taylor Baluski coordinates Feed the Need at Ocean County Vocational Technical School \u2014 and she knows exactly what those meals mean. She and her three brothers received them as kids in foster care before their grandparents adopted them. What began in 1996 with 40 meals is now 2,500, built from 4,200 pounds of donated turkey. Students from every class pitch in, some even giving up Saturdays. 'It's about teaching the next generation the importance of giving back,' Baluski says \u2014 a lesson she lived firsthand.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://www.jerseyshoreonline.com/brick/ocean-county-school-has-been-feeding-those-in-need-for-3-decades/",
-      "source_name": "Jersey Shore Online",
-      "published_ts": 1795647821000,
-      "image_url": "https://www.jerseyshoreonline.com/wp-content/uploads/2026/11/p-assembly-line2.webp",
+      "source_url": "https://zapinin.com/cal-poly-pomona-student-built-satellite-deployed/",
+      "source_name": "Zapinin",
+      "published_ts": 1796338553000,
+      "image_url": "https://zapinin.com/api/og/en/cal-poly-pomona-student-built-satellite-deployed?v=mx7uvm5b",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
@@ -828,70 +296,23 @@
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
         "young_achievers"
       ],
       "section_scores": {
         "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "impact_innovation": 2,
-        "young_achievers": 3
+        "limelight": 2,
+        "impact_innovation": 5,
+        "young_achievers": 4
       },
-      "emoji_clue": "\ud83c\udfeb\ud83e\udd6b\ud83c\udf72\u2764\ufe0f",
-      "headline_split": "Ocean County School Has Been Feeding ",
+      "emoji_clue": "\ud83d\udef0\ufe0f\ud83c\udf93\ud83d\ude80\ud83c\udf0c",
+      "headline_split": "Student-Built Satellite Deployed From Space Station by ",
       "fake_endings": [
-        "Its Teachers Free Breakfast Every Friday",
-        "The Entire Football Team Organic Smoothies"
+        "NASA Astronauts During a Routine Spacewalk",
+        "A Team of High Schoolers in Rural Texas"
       ],
-      "fake_headline": "Idaho Fire Station Quietly Cooks 400 Pancakes Every Sunday For Anyone Who Shows Up Hungry",
-      "city": "Lakehurst",
-      "source_domain": "jerseyshoreonline.com",
-      "author": "Judy Smestad-Nunn",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_095",
-      "title": "The high school bake sale \u2014 and home economics \u2014 get a makeover",
-      "summary": "Forget folding tables and boxed brownies \u2014 at one Phoenix vo-tech school, the 'bake sale' means 400+ pre-orders, hundreds of cheesecakes, and thousands of cottage-cheese dill rolls. Students battle mixers taller than they are, and 18-year-old JaMichael Boles is using it all as practice for opening his own restaurant.",
-      "extended_summary": "JaMichael Boles, 18, isn't sweating Thanksgiving dinner \u2014 he's sweating his school's bake sale, which is less bake sale and more industrial operation. Students at Phoenix's East Valley Institute of Technology wrestle mixers taller than they are to fill 400+ pre-orders: hundreds of cheesecakes, 400-plus pies, thousands of cottage-cheese dill rolls. Some volunteer Saturdays on top of their 2.5-hour classes. For Boles, it's a dry run for the restaurant he plans to open. Home economics, it turns out, got a serious glow-up.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://www.chalkbeat.org/2026/11/24/culinary-arts-evolve-into-career-prep-amid-demand-for-workforce-skills/",
-      "source_name": "Chalkbeat",
-      "published_ts": 1795558887000,
-      "image_url": "https://www.chalkbeat.org/resizer/v2/L2DICZBOY5BW5GQRDURTWY2KZI.JPG?smart=true&auth=f2cb18daf9d12e7b4f86c81a79b5f8d0d030e779097fa3ae5faba2b8e4330c5f&width=1200&height=630",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 6,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 3,
-        "limelight": 3,
-        "young_achievers": 3
-      },
-      "emoji_clue": "\ud83e\uddc1\ud83d\udcda\ud83c\udf6a\ud83d\udc69\u200d\ud83c\udf73",
-      "headline_split": "The high school bake sale \u2014 and home economics \u2014 ",
-      "fake_endings": [
-        "are being replaced by a robotics tournament",
-        "have been banned for being too delicious"
-      ],
-      "fake_headline": "Middle School Shop Class Reopens After 20 Years, And Its First Project Is A Bench For The Principal",
-      "source_domain": "chalkbeat.org",
+      "fake_headline": "University of Maine Students Send Weather Balloon to Edge of Space With GoPro",
+      "city": "Perris",
+      "source_domain": "zapinin.com",
       "attribution_checked": true
     }
   ]

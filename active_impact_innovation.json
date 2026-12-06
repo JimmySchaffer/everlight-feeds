@@ -1,327 +1,75 @@
 {
-  "batch_id": "batch_20261128_024010",
-  "created_at": "2026-11-28T02:40:10.859466",
-  "story_count": 36,
+  "batch_id": "batch_20261206_034906",
+  "created_at": "2026-12-06T03:49:06.360734",
+  "story_count": 33,
   "stories": [
     {
-      "id": "batch_20261128_072740__story_097",
-      "title": "A Miami funding model financed its first affordable housing project. Here is why the mechanics matter beyond Florida.",
-      "summary": "A Miami partnership of 40+ lenders and philanthropies just financed its first affordable housing project \u2014 and it's deliberately tiny. Triumph House is a six-bedroom transitional home for young women aging out of foster care, and the real story is the faster funding model behind it.",
-      "extended_summary": "Triumph House is only six bedrooms \u2014 and that's the point. The transitional home in Miami's Arcola Lakes, for young women ages 18 to 23 leaving foster care, is the first project financed through the Greater Miami Housing Funders Collaborative, backed by $1M each from JPMorganChase and the Knight Foundation. The model connects developers with viable projects to lenders with capital, cutting through the usual financing slog. Announced at the Little Haiti Cultural Complex with Mayor Daniella Levine Cava on hand, it attacks a different bottleneck than zoning \u2014 and other cities are watching.",
-      "category": "Transformation",
+      "id": "batch_20261206_080714__story_093",
+      "title": "A Good Year for Beachnesting Birds at North End Habitat Restoration Site",
+      "summary": "At a 40-acre habitat restoration site in Barnegat Light, piping plovers hit a milestone: 10 breeding pairs, up from just one before restoration began in 2019. Black skimmers, least terns, common terns, and oystercatchers all nested there too. The site now ranks third in the state for plover pairs \u2014 despite being a fraction of the size of the top two.",
+      "extended_summary": "Ten piping plover pairs nested at Barnegat Light this year \u2014 double digits, and a huge jump from the single pair that used the inlet before restoration began in 2019. The 40-acre site now ranks third in New Jersey for breeding plover pairs, trailing only Holgate and Sandy Hook, both far larger. Black skimmers, least terns, common terns, and American oystercatchers all bred there too. Statewide plover numbers remain near historic lows, making this compact restoration site a rare bright spot \u2014 proof that targeted habitat work can bring birds back fast.",
+      "category": "Rescue",
       "categories": [
-        "Transformation"
+        "Rescue",
+        "Discovery"
       ],
-      "tones": [],
-      "source_url": "https://rocklandreviewnews.com/state-news/miami-funding-model-financed-first-affordable-housing-project/",
-      "source_name": "Rockland Review News",
-      "published_ts": 1795352628000,
-      "image_url": "https://nyc3.digitaloceanspaces.com/vuga/autopublish/rockland-review-news/6976d2753ba691ccf8ca594b9028b6326fa94664268bd7d840c49aeaeca10737/1200w.webp",
+      "tones": [
+        "Surprise"
+      ],
+      "source_url": "https://thesandpaper.net/articles/a-good-year-for-beachnesting-birds-at-north-end-habitat-restoration-site",
+      "source_name": "The SandPaper",
+      "published_ts": 1796230847000,
+      "image_url": "https://thesandpaper.net/images/wp-content/uploads/2026/08/DSC_4082vdew-423-black-skimmer-Edit.webp",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 2,
-      "headline_pull": 3,
-      "read_time_min": 6,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "impact_innovation": 5,
-        "limelight": 4
-      },
-      "emoji_clue": "\ud83c\udfe0\ud83d\udcb5\ud83c\udf34\ud83d\udd11",
-      "headline_split": "A Miami funding model financed its first affordable housing project. Here is why ",
-      "fake_endings": [
-        "the rent is actually free for artists",
-        "the mayor wants to build it on the beach"
-      ],
-      "fake_headline": "A Small Ohio Town Pooled Its Residents' Spare Change And Bought The Local Grocery Store To Keep It Open",
-      "source_domain": "rocklandreviewnews.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_021",
-      "title": "Asheville\u2019s \u2018night and day\u2019 difference in homelessness response",
-      "summary": "Asheville's REST unit is rewriting the playbook on homelessness response \u2014 sending outreach workers instead of cops. Firefighter John Harwood checks on 69-year-old Paulette Jackson at her tent, bringing water and tracking down family who might take her in. Since July 2024, REST has made over 3,400 such visits, proving not every public safety issue needs a badge.",
-      "extended_summary": "Paulette Jackson, 69, had been keeping warm by burning hand sanitizer in old Sterno canisters when Asheville firefighter John Harwood crouched at her tent flap to ask what she needed. Her answer was simple: water, and help finding relatives in Missouri. That small exchange is one of roughly 3,400 visits Asheville's REST unit has made since launching in July 2024 \u2014 a program built on the idea that not every public safety issue is a law enforcement issue. Instead of criminalizing homelessness or addiction, outreach workers show up with supplies, patience, and follow-through. Councilmember Bo Hess calls the shift 'night and day.'",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://avlwatchdog.org/ashevilles-night-and-day-difference-in-homelessness-response/",
-      "source_name": "Asheville Watchdog",
-      "published_ts": 1795486936000,
-      "image_url": "https://avlwatchdog.org/wp-content/uploads/2026/11/Rest-team-tent-1-copy-scaled.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 14,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "limelight": 5,
-        "impact_innovation": 5
-      },
-      "emoji_clue": "\ud83c\udf19\u27a1\ufe0f\u2600\ufe0f\ud83c\udfe0",
-      "headline_split": "Asheville\u2019s \u2018night and day\u2019 difference in ",
-      "fake_endings": [
-        "local coffee shop prices",
-        "the city's annual holiday parade"
-      ],
-      "fake_headline": "Greensboro's 'before and after' transformation of its downtown riverfront draws national praise",
-      "source_domain": "avlwatchdog.org",
-      "author": "DAN DeWITT",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_099",
-      "title": "Free University of Hawai\u02bbi job trainings can elevate industry certifications, boost annual paycheck",
-      "summary": "Free job-training classes through the University of Hawai\u02bbi have already enrolled 8,000+ residents \u2014 and a study found grads moved into higher-paying industries within six months, earning about $8,000 more a year. Most eligible participants get 100% tuition coverage and one-on-one career coaching.",
-      "extended_summary": "An extra $8,000 a year, within six months of finishing class \u2014 that's what a University of Hawai\u02bbi Economic Research Organization study found for graduates of Good Jobs Hawai\u02bbi. Since 2023 the free program has enrolled more than 8,000 residents in certification courses for high-demand fields, from commercial driving to healthcare and tech. Most eligible participants get full tuition coverage, exam fee help, and a dedicated navigator for career advising and employer connections. Spring classes are open now \u2014 a concrete path to a better paycheck without leaving the islands.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://bigislandnow.com/2026/11/26/free-university-of-hawai%ca%bbi-job-trainings-can-elevate-industry-certifications-boost-annual-paycheck/",
-      "source_name": "Big Island Now",
-      "published_ts": 1795752000000,
-      "image_url": "https://cdn.bigislandnow.com/file/bigislandnow/2026/11/uhtrainings-1024x472.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
+      "visual_affinity": 5,
       "headline_pull": 3,
       "read_time_min": 5,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
         "impact_innovation"
       ],
       "section_scores": {
         "young_achievers": 1,
-        "limelight": 3,
         "ai_entrepreneurship": 1,
-        "impact_innovation": 5
+        "impact_innovation": 5,
+        "limelight": 4
       },
-      "emoji_clue": "\ud83c\udf93\ud83c\udf3a\ud83d\udcbc\ud83d\udcc8",
-      "headline_split": "Free University of Hawai\u02bbi job trainings can elevate industry certifications, ",
+      "emoji_clue": "\ud83d\udc23\ud83c\udfd6\ufe0f\ud83c\udf3e\ud83e\udd85",
+      "headline_split": "A Good Year for Beachnesting Birds at North End",
       "fake_endings": [
-        "and include a free surfboard rental",
-        "but only if you bring your own pineapple"
+        "Community Garden's First Harvest Festival",
+        "Elementary School's Annual Science Fair"
       ],
-      "fake_headline": "Free Community College Program In Tennessee Lets Adults Earn Welding Certificates On Weekends",
-      "source_domain": "bigislandnow.com",
+      "fake_headline": "Record Number of Monarch Butterflies Return to Pacific Grove Sanctuary After Decade of Decline",
+      "city": "Surf City",
+      "source_domain": "thesandpaper.net",
+      "author": "Juliet Kaszas-Hoch",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_100",
-      "title": "Gillette Says No To Airline Guarantee Money. Will Other Wyoming Airports Follow?",
-      "summary": "Gillette, Wyoming, just became the first airport to graduate from the state's airline subsidy program \u2014 proof a small community can stand on its own. Now four other airports are posting record passenger numbers and eyeing the same exit, even as the state doubles down with $18.4M in new funding.",
-      "extended_summary": "Almost a year after Gillette flew the coop on Wyoming's minimum revenue guarantee, it stands as proof the state-backed airline subsidy can be a launchpad, not a crutch. The program \u2014 born from an airline collapse and a pilot shortage, with the state covering 60% and communities 40% \u2014 just won a national innovation award and gets calls from other states wanting to copy it. The Legislature put $18.4M behind it, $12M from lodging taxes. Cheyenne, Sheridan, Riverton and Rock Springs are all posting record or near-record passenger numbers. The question now: who's next to graduate?",
-      "category": "Transformation",
+      "id": "batch_20261206_080714__story_027",
+      "title": "Can the Griz: How it Started with a U-Haul and how we ended up here",
+      "summary": "Montana and Montana State fans turned football rivalry into a food drive \u2014 and raised a combined 1,380,181 pounds of food and dollars this year. The first U-Haul back in 1999 was mostly empty. Now \"Can the Griz\" is a 21-time Bozeman tradition with schools, businesses, and grocery stores all in.",
+      "extended_summary": "The first U-Haul was mostly empty. In 1999, two community-involvement directors \u2014 Kathryn Tanner at MSU and Andrea Vernon at UM \u2014 wondered on a phone call whether all the passion around a football game could be channeled into something that fed people. Twenty-seven years later, \"Can the Griz\" raised a combined 1,380,181 pounds of food and dollars in a single season, with $1 counting as a pound. Bozeman collected 711,567 pounds, beating Missoula for the 21st time by nearly 43,000 pounds. Eight K-12 schools, over 75 businesses and organizations, seven MSU offices, and 25 grocery store food drives pitched in. The Grizzlies lost the game 42-16. They lost this one too.",
+      "category": "Sports",
       "categories": [
+        "Sports",
         "Transformation"
       ],
-      "tones": [],
-      "source_url": "https://cowboystatedaily.com/2026/11/27/gillette-shed-its-airline-subsidies-can-four-more-wyoming-airports-follow-suit/",
-      "source_name": "Cowboy State Daily",
-      "published_ts": 1795828231000,
-      "image_url": "https://cowboystatedaily.imgix.net/Airports-6-11-21-26.jpg?w=1200&q=75&auto=format%2Ccompress",
+      "tones": [
+        "Surprise"
+      ],
+      "source_url": "https://www.msuexponent.com/can-the-griz-how-it-started-with-a-u-haul-and-how-we-ended-up-here/",
+      "source_name": "MSU Exponent",
+      "published_ts": 1796342400000,
+      "image_url": "https://storage.ghost.io/c/70/0e/700eaa7b-9080-4891-8825-6bfc633d0e3c/content/images/size/w1200/2026/12/1000009600.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 9,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 1,
-        "limelight": 1,
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 5
-      },
-      "emoji_clue": "\u2708\ufe0f\ud83e\udd20\ud83d\udcb8\ud83d\udeeb",
-      "headline_split": "Gillette Says No To Airline Guarantee Money. Will ",
-      "fake_endings": [
-        "The Pilots Start Flying For Free",
-        "The Airport Add A Second Runway Anyway"
-      ],
-      "fake_headline": "Cheyenne Declines State Grant For New Parking Lot, Saying The Town Would Rather Keep The Open Field",
-      "source_domain": "cowboystatedaily.com",
-      "author": "Ren\u00e9e Jean",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_101",
-      "title": "How Community Members Bought the Latest Block in Philly",
-      "summary": "A Philadelphia community trust just bought a 157,000-square-foot building \u2014 funded partly by nearly 100 everyday people. It's the biggest community-controlled acquisition yet for Kensington, keeping rents affordable for residents and local businesses.",
-      "extended_summary": "Nearly a hundred individuals, foundations, and faith-based investors pooled their money to help the Kensington Corridor Trust buy a massive 157,000-square-foot textile mill-turned-apartment complex for $20.5 million. It's the first time the trust has used a property as loan collateral \u2014 a move conventional developers make all the time but that this community group had avoided until now. The deal locks in permanent affordability for commercial tenants and deepens it for future residents, proving that neighbors can own and shape their own block.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://nextcity.org/urbanist-news/how-community-members-bought-the-latest-block-in-philly",
-      "source_name": "nextcity.org",
-      "published_ts": 1795641780000,
-      "image_url": "https://nextcity.org/images/daily/_resized/Hopeworks+Exterior+J-centrel.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 12,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "young_achievers": 2,
-        "impact_innovation": 5
-      },
-      "emoji_clue": "\ud83c\udfd8\ufe0f\ud83d\udcb0\ud83e\uddf1\ud83e\udd1d",
-      "headline_split": "How Community Members Bought ",
-      "fake_endings": [
-        "a Fire Truck for Their Volunteer Department",
-        "the Town's Only Grocery Store to Keep It Open"
-      ],
-      "fake_headline": "Neighbors in Tulsa Pool Their Savings to Reopen the Beloved Corner Diner That Closed in 2019",
-      "source_domain": "nextcity.org",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_087",
-      "title": "How The Rookery Creative Collective is saving the planet and building queer community along the way",
-      "summary": "Akron's Rookery Creative Collective is a DIY music venue, art space, and plastic recycling workshop all in one. Founded from a garage recycling operation, it now diverts hundreds of pounds of plastic from landfills while building community for queer and trans artists.",
-      "extended_summary": "What started as a garage operation making plant pots from bread packaging is now Akron's newest DIY music venue and art space. The Rookery Creative Collective\u2014founded by Ryan, Wren, and Twig\u2014houses shredding and mold injection machines alongside an all-ages, alcohol-free venue. It diverts hundreds of pounds of plastic from landfills each year while giving queer and trans audiences a place to gather. 'It doesn't feel like there's a lot of spaces for us,' the founders say\u2014so they built one.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation",
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://thebuckeyeflame.com/2026/11/27/the-rookery/",
-      "source_name": "The Buckeye Flame",
-      "published_ts": 1795829143000,
-      "image_url": "https://d2vt6bgnqzogym.cloudfront.net/wp-content/uploads/2026/11/27145129/IMG_0232-edited-scaled.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 19,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "impact_innovation": 5,
-        "young_achievers": 3
-      },
-      "emoji_clue": "\ud83c\udf31\ud83c\udff3\ufe0f\u200d\ud83c\udf08\ud83c\udfa8\u267b\ufe0f",
-      "headline_split": "How The Rookery Creative Collective is saving the planet and ",
-      "fake_endings": [
-        "teaching squirrels to paint watercolors",
-        "rewilding a downtown parking garage"
-      ],
-      "fake_headline": "How a Portland Zine Library Became a Lifeline for Trans Teens and a Model for Other Cities",
-      "source_domain": "thebuckeyeflame.com",
-      "author": "H.L. Comeriato",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_054",
-      "title": "Idea for Preventing Food Waste Goes from Campus to Community",
-      "summary": "Lorae Stojanovic created an app to reduce food waste at Princeton, and now she's expanding it to local restaurants and farmers with Pounce.food. The platform offers discounted leftovers and has already helped save thousands of meals.",
-      "extended_summary": "Lorae Stojanovic noticed how much food was wasted at Princeton events, so she built an app to share leftovers. Princeton Free Food now serves 600 users a week and has listed 13,000 extra meals this year. Her new venture, Pounce.food, expands the concept to local restaurants and farmers, offering discounted surplus food via text alerts. With over 200 subscribers and growing, Stojanovic is turning a campus solution into a community-wide movement against food waste.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery",
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.towntopics.com/2026/11/25/idea-for-preventing-food-waste-goes-from-campus-to-community/",
-      "source_name": "towntopics.com",
-      "published_ts": 1795612851000,
-      "image_url": "https://www.towntopics.com/wp-content/uploads/2025/05/cropped-town-topics-text-4.png",
-      "display_mode": "text",
-      "display_reason": "no usable image",
-      "image_confidence": "low",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 5,
-        "young_achievers": 5
-      },
-      "emoji_clue": "\ud83c\udf4e\ud83d\uddd1\ufe0f\ud83c\udf93\ud83c\udfd8\ufe0f",
-      "headline_split": "Idea for Preventing Food Waste Goes from ",
-      "fake_endings": [
-        "a Science Fair to a Statewide Policy",
-        "Dorm Room to a Chain of Grocery Stores"
-      ],
-      "fake_headline": "College Students Build Solar-Powered Fridge to Keep Produce Fresh for Rural Farmers",
-      "city": "Kingston",
-      "source_domain": "towntopics.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_102",
-      "title": "In Cincinnati, community orchards grow not just food, but connection between neighbors and nature",
-      "summary": "Over 40 small orchards have popped up across the Cincinnati area in nine years, and they're about way more than fruit. Volunteers plant trees that feed neighborhoods and build trust between neighbors \u2014 one shovel at a time.",
-      "extended_summary": "Chris Smyth doesn't just want to plant trees \u2014 he wants to grow food people can actually see and trust. His Common Orchard Project has helped plant more than 40 small orchards across the Cincinnati area in nine years, turning tiny corners of public green space into sources of fresh produce. As climate change disrupts food systems, these low-maintenance food forests are spreading nationwide, offering neighborhoods both resilience and a reason to connect with each other and the natural world.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.wxxv25.com/in-cincinnati-community-orchards-grow-not-just-food-but-connection-between-neighbors-and-nature/",
-      "source_name": "WXXV News 25",
-      "published_ts": 1795834807000,
-      "image_url": "https://wpcdn.us-east-1.vip.tn-cloud.net/www.wxxv25.com/content/uploads/2026/11/a/p/orchard.png",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 5,
       "headline_pull": 3,
       "read_time_min": 7,
       "image_position": "center",
@@ -332,346 +80,123 @@
       ],
       "section_scores": {
         "ai_entrepreneurship": 1,
-        "young_achievers": 2,
+        "young_achievers": 1,
         "limelight": 5,
         "impact_innovation": 5
       },
-      "emoji_clue": "\ud83c\udf33\ud83c\udf4e\ud83e\udd1d\ud83c\udf31",
-      "headline_split": "In Cincinnati, community orchards grow not just food, but ",
+      "emoji_clue": "\ud83c\udfc8\ud83d\ude9a\ud83d\udc3b\ud83d\udc9a",
+      "headline_split": "Can the Griz: How it Started with a U-Haul and ",
       "fake_endings": [
-        "a thriving weekend farmers market for local vendors",
-        "a new generation of young urban beekeepers"
+        "a friendly bet between coaches",
+        "a community potluck"
       ],
-      "fake_headline": "In Detroit, vacant lots turned into pocket parks are drawing families back to the neighborhood",
-      "city": "Harrison County",
-      "source_domain": "wxxv25.com",
-      "author": "Associated Press",
+      "fake_headline": "How a Lost Teddy Bear Sparked a Citywide Food Drive in Boise",
+      "source_domain": "msuexponent.com",
+      "author": "Felix Filson",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_103",
-      "title": "Steel From the Old Bay Bridge Lives on Through Public Art Across California",
-      "summary": "When the old Bay Bridge came down in 2014, 450 tons of its steel didn't go to waste. It became benches, sculptures, and even a tiny train station across California \u2014 free art anyone can visit.",
-      "extended_summary": "Hundreds of tons of steel from the demolished Bay Bridge now live on as benches overlooking the new bridge, sculptures on Treasure Island, and a miniature train station in Truckee. After the eastern span came down in 2014, the Bay Bridge Steel Program handed out about 450 tons of salvaged steel \u2014 free of charge \u2014 to artists and designers for 14 public projects. The largest allocation went into San Francisco's new Bayfront Park, where repurposed beams serve as seating and shade structures, letting the bridge's history live on in places anyone can touch.",
+      "id": "batch_20261206_080714__story_034",
+      "title": "Community Comes Together to Build Hempcrete Home for White Earth Elder",
+      "summary": "White Earth elder Karen Fineday, who lived in a moldy trailer without running water for over a year, is getting a new hempcrete home built in about 60 hours by a community-led project blending sustainable materials with Indigenous collaboration.",
+      "extended_summary": "Karen Fineday went more than a year without running water, living in a mold-ridden trailer on the White Earth Reservation. Now a community-led effort called Project Nokomis has raised the foundation, walls, and roof of her new hempcrete home in roughly 60 hours. Built from prefabricated panels of hemp, lime, and natural insulation, the house is designed to withstand northern Minnesota winters\u2014breathable, mold-resistant, and energy-efficient. Organizers say it's a model for tackling housing needs in Native communities with sustainable materials and Indigenous collaboration.",
       "category": "Transformation",
       "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://sfist.com/2026/11/25/sfs-old-bay-bridge-steel-lives-on-through-public-art-across-california/",
-      "source_name": "SFist",
-      "published_ts": 1795675733000,
-      "image_url": "https://img.sfist.com/2026/11/Harrison-House-Music-Arts-and-Ecology-Center-1.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "limelight": 4,
-        "impact_innovation": 5
-      },
-      "emoji_clue": "\ud83c\udf09\ud83d\udd29\ud83c\udfa8\ud83d\uddff",
-      "headline_split": "Steel From the Old Bay Bridge Lives on Through ",
-      "fake_endings": [
-        "a Memorial Park Honoring Local Shipyard Workers",
-        "Handcrafted Benches Donated to Every City Library"
-      ],
-      "fake_headline": "Salvaged Wood From a 1920s Carousel Becomes Sculptures in Portland's Waterfront Plaza",
-      "source_domain": "sfist.com",
-      "author": "Leanne Maxwell",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_104",
-      "title": "4 Strategies That Turn School Lunch Waste Into Classroom Lessons",
-      "summary": "Schools are turning the cafeteria trash bin into a classroom. Waste audits have students weighing and sorting lunch scraps \u2014 and learning math, science, and civic responsibility while cutting food waste.",
-      "extended_summary": "At Scenic Hills Elementary in Memphis, fourth graders sorted half-eaten lunches into five-gallon buckets on digital luggage scales, then calculated how much food was thrown out and how many unopened milk cartons could be saved. It's one of four strategies schools are using to turn the roughly 530,000 tons of food K-12 students toss each year into real lessons on data, conservation, and civic engagement. Principals say the audits make students genuinely mindful of what they waste \u2014 and the projects work for any grade level.",
-      "category": "Discovery",
-      "categories": [
+        "Transformation",
         "Discovery"
       ],
       "tones": [],
-      "source_url": "https://www.edweek.org/leadership/4-strategies-that-turn-school-lunch-waste-into-classroom-lessons/2026/11",
-      "source_name": "Education Week",
-      "published_ts": 1795652086000,
-      "image_url": "https://epe.brightspotcdn.com/dims4/default/f58e884/2147483647/strip/true/crop/6896x4597+0+0/resize/945x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F85%2Ff6%2F94e8221143af91c2a4bae935d74b%2Fcleanmem-wurm014.JPG",
-      "display_mode": "text",
-      "display_reason": "medium image not worth the space",
+      "source_url": "https://thecirclenews.org/community-comes-together-to-build-hempcrete-home-for-white-earth-elder/",
+      "source_name": "The Circle News",
+      "published_ts": 1796148000000,
+      "image_url": "https://thecirclenews.org/wp-content/uploads/2026/05/The-Circle-News-Logo.webp",
+      "display_mode": "image",
+      "display_reason": "medium image but highly visual story",
       "image_confidence": "medium",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 10,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "limelight": 2,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83c\udf4e\ud83d\uddd1\ufe0f\ud83d\udcda\ud83e\uddd1\u200d\ud83c\udfeb",
-      "headline_split": "4 Strategies That Turn School Lunch Waste Into ",
-      "fake_endings": [
-        "Free Compost for Community Gardens",
-        "Fundraisers for the PTA"
-      ],
-      "fake_headline": "5 Simple Ways Teachers Are Turning Recess Conflicts Into Peer-Mediation Lessons",
-      "source_domain": "edweek.org",
-      "author": "Evie Blad",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_105",
-      "title": "A Different Approach To Jail Time Is Working In Billings",
-      "summary": "In Billings, people convicted of lower-level offenses can serve their time working at nonprofits instead of sitting in jail \u2014 earning two days of credit for every day worked. The program has saved over 3,500 jail days in a year.",
-      "extended_summary": "Yellowstone County's Sheriff's Labor Detail program lets people convicted of certain lower-level offenses serve their sentences at local nonprofits instead of behind bars \u2014 and they earn two days of jail credit for every day they work. The results are striking: officials say the decade-old program prevented more than 3,500 jail days in 2026 and cut jail bookings by over 10%. Nonprofits get help sorting donations and stocking shelves, and other counties facing crowded detention centers are now looking at the model.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://ksenam.com/ixp/1104/p/great-falls-jail-alternative-program/",
-      "source_name": "KSEN AM 1150",
-      "published_ts": 1795762960000,
-      "image_url": "https://townsquare.media/site/1104/files/2026/11/attachment-untitled-design-216-2.jpg?w=1200&q=75&format=natural",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 1,
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 4,
-        "limelight": 2
-      },
-      "emoji_clue": "\u2696\ufe0f\ud83d\ude94\ud83d\udd04\ud83e\udd1d",
-      "headline_split": "A Different Approach To Jail Time Is ",
-      "fake_endings": [
-        "Spreading to Rural Counties Across Montana",
-        "Saving Taxpayers Millions Each Year"
-      ],
-      "fake_headline": "A New Restorative Justice Program in Boise Is Cutting Repeat Offenses Among Teens by Half",
-      "city": "Toole County",
-      "source_domain": "ksenam.com",
-      "author": "Lance DeHaan",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_106",
-      "title": "AgCenter researchers convert seafood shell waste into feed, fertilizer",
-      "summary": "LSU researchers found a way to turn shrimp and crab shells into insect feed and fertilizer \u2014 giving Louisiana seafood producers a new revenue stream and cutting waste at the same time.",
-      "extended_summary": "Shrimp and crab shells, normally a disposal headache for Louisiana seafood processors, can be blended into the diet of black soldier fly larvae without losing their value as aquaculture feed \u2014 and the shells actually make the larvae's waste, or frass, richer in nutrients for plants. Led by water quality researcher M.P. Hayes, the LSU AgCenter team calls the concept 'waste valorization': converting byproducts into economically useful materials. Early results are promising enough that the work has been published in two peer-reviewed journals.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://www.techetoday.com/article/5373,agcenter-researchers-convert-seafood-shell-waste-into-feed-fertilizer",
-      "source_name": "Teche Today",
-      "published_ts": 1795626000000,
-      "image_url": "https://static2.techetoday.com/data/articles/xga-4x3-agcenter-researchers-convert-seafood-shell-waste-into-feed-fertilizer-1795620984.jpg",
-      "display_mode": "text",
-      "display_reason": "headline needs summary support",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 2,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 2,
-        "impact_innovation": 4,
-        "limelight": 4
-      },
-      "emoji_clue": "\ud83e\udd90\u267b\ufe0f\ud83c\udf3e\ud83e\uddea",
-      "headline_split": "AgCenter researchers convert seafood shell waste into ",
-      "fake_endings": [
-        "Biodegradable Food Packaging for Local Grocers",
-        "Natural Dyes for the Textile Industry"
-      ],
-      "fake_headline": "University of Maine Scientists Turn Lobster Shells Into Eco-Friendly Building Insulation",
-      "city": "Cade",
-      "source_domain": "techetoday.com",
-      "author": "Olivia McClure LSU AgCenter",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_022",
-      "title": "At Montserrat College of Art, a paid job comes with admission",
-      "summary": "Montserrat College of Art just became the first art school in the country to guarantee every student a paid job \u2014 every semester, all four years. Freshman Felicity Connors earns $15/hour for an internship that was supposed to be unpaid. The idea came from a real problem: fewer students arrive with work experience, and even top illustrators were struggling to land jobs after graduation.",
-      "extended_summary": "Felicity Connors spends nine hours a week emailing local businesses for donations to a Beverly theater \u2014 an internship that was supposed to pay nothing. Instead, her college pays her $15 an hour. Montserrat College of Art is now the first art and design school in the country to require students to hold paid jobs every semester through graduation, guaranteeing up to 15 hours of work a week. President Brian Pellinen says the idea grew from a pattern he kept seeing: since the mid-1990s, fewer students had ever held a job before college, and even standout illustrators were floundering a year after graduating. The fix wasn't more portfolio prep \u2014 it was a paycheck.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://www.wbur.org/news/2026/11/25/montserrat-college-of-art-creative-employment-initiative",
-      "source_name": "WBUR",
-      "published_ts": 1795618836000,
-      "image_url": "https://media.wbur.org/wp/2026/11/DFS-Monitor-job-Photo-1-2048x1366.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 5,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "ai_entrepreneurship": 1,
-        "young_achievers": 2,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83c\udfa8\ud83d\udcbc\ud83c\udf93",
-      "headline_split": "At Montserrat College of Art, a paid job comes ",
-      "fake_endings": [
-        "with a free studio apartment",
-        "after four years of study"
-      ],
-      "fake_headline": "At RISD, incoming students now receive a free laptop and art supplies for all four years",
-      "city": "Boston",
-      "source_domain": "wbur.org",
-      "author": "Kate Brodkin",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_108",
-      "title": "Concrete Flood Walls and an Elevated East River Park Now Protect a Swath of Lower Manhattan",
-      "summary": "A new flood protection system in lower Manhattan hides its most important work underground \u2014 steel and jet-grouted barriers designed to hold back storm surges up to 16.5 feet above sea level.",
-      "extended_summary": "The most critical parts of Manhattan's new East Side Coastal Resiliency Project are the ones New Yorkers will never see. Beneath a two-foot-thick concrete wall in the redesigned John V. Lindsay East River Park, steel sheets and underground pipes anchor the barrier, while a technique called jet grouting seals the soil so water can't seep underneath. Engineers designed the system to withstand flooding up to 16.5 feet above sea level, protecting a swath of lower Manhattan as the project nears completion.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://insideclimatenews.org/news/26112026/manhattan-east-river-park-flood-resiliency/",
-      "source_name": "Inside Climate News",
-      "published_ts": 1795705200000,
-      "image_url": "https://insideclimatenews.org/wp-content/uploads/2026/11/9_barges_to_the_north-1024x683.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
       "visual_affinity": 4,
       "headline_pull": 3,
-      "read_time_min": 10,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "impact_innovation": 4,
-        "limelight": 3
-      },
-      "emoji_clue": "\ud83c\udf0a\ud83e\uddf1\ud83c\udfd9\ufe0f\ud83d\udee1\ufe0f",
-      "headline_split": "Concrete Flood Walls and an Elevated East River Park Now ",
-      "fake_endings": [
-        "Host a Popular Summer Concert Series",
-        "Feature a Mile-Long Elevated Walking Trail"
-      ],
-      "fake_headline": "New Levee System and Restored Wetlands Now Shield Sacramento's Southside From Winter Floods",
-      "source_domain": "insideclimatenews.org",
-      "author": "Derek Harrison",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_034",
-      "title": "Could the right AI tool teach students to write better? This Wisconsin high schooler thinks so",
-      "summary": "A Wisconsin high schooler built an AI tool called Tutor Copilot that helps refugee students improve their writing by giving feedback instead of answers. Since launching, it's attracted over 4,000 users from more than 60 countries, proving that AI can be a force for good in education.",
-      "extended_summary": "Taha Nazir, a 17-year-old from Milwaukee, watched the refugee students he tutored struggle with writing\u2014and realized that AI could either do the work for them or teach them how to do it better. So he built Tutor Copilot, a free tool that gives assignment-specific, rubric-based feedback and encourages students to revise their own drafts. Since its public launch in January, it's drawn over 4,000 visitors from more than 60 countries. In a time when many teachers fear AI will make students lazy, Taha's creation is proving the opposite: with the right guidance, technology can actually deepen learning.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://wausaupilotandreview.com/2026/11/27/could-the-right-ai-tool-teach-students-to-write-better-this-wisconsin-high-schooler-thinks-so/",
-      "source_name": "Wausau Pilot & Review",
-      "published_ts": 1795813200000,
-      "image_url": "https://cdn.wausaupilotandreview.com/wp-content/uploads/2026/11/asse20261117KY-TahaNazir-014-scaled-1.webp",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
       "read_time_min": 6,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
         "limelight",
-        "young_achievers",
-        "ai_entrepreneurship",
         "impact_innovation"
       ],
       "section_scores": {
-        "young_achievers": 5,
         "limelight": 5,
-        "ai_entrepreneurship": 5,
-        "impact_innovation": 4
+        "ai_entrepreneurship": 1,
+        "young_achievers": 1,
+        "impact_innovation": 5
       },
-      "emoji_clue": "\ud83e\udd16\u270d\ufe0f\ud83c\udf92\ud83c\udfeb",
-      "headline_split": "Could the right AI tool teach students to write better? ",
+      "emoji_clue": "\ud83c\udfe0\ud83c\udf3f\ud83d\udc75\ud83e\udd1d",
+      "headline_split": "Community Comes Together to Build Hempcrete Home for ",
       "fake_endings": [
-        "A Madison Librarian Says Yes, With One Catch",
-        "Teachers in Green Bay Are Already Testing It"
+        "a Family Who Lost Everything",
+        "Local Veterans in Need"
       ],
-      "fake_headline": "Could a School Garden Teach Kids to Love Math? This Milwaukee Teacher Thinks So",
-      "source_domain": "wausaupilotandreview.com",
-      "author": "Shereen Siewert",
+      "fake_headline": "Volunteers Build Solar-Powered Tiny Home Village for 30 Homeless Seniors in Tucson",
+      "city": "Hennepin County",
+      "source_domain": "thecirclenews.org",
+      "author": "Victoria Fox",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_111",
-      "title": "From tiny homes to ADUs, Summit High School construction students take on their biggest project yet",
-      "summary": "Summit High School's construction students are building their biggest project yet: a full two-bedroom ADU. Under teacher Oakley Van Oss, the program has already produced three tiny homes and 45 internships, giving students real trade skills and a head start on their futures.",
-      "extended_summary": "The sound of power tools and laughter fills a corner of the Summit High School parking lot, where students are framing walls for a two-bedroom home they aim to finish before the school year ends. \"I'd rather be here than math class,\" senior JP Vietti jokes. It's the most ambitious build yet for teacher Oakley Van Oss's Careers in Construction program, which over five years has produced three tiny homes, facilitated 45 summer internships, and reached about 150 students. Now state-certified as a modular home manufacturer, the class just needs a buyer to partner with on the design. It's hands-on learning that turns teenagers into builders.",
+      "id": "batch_20261206_080714__story_049",
+      "title": "Feeding Communities One Lasagna at a Time",
+      "summary": "Lasagna Love, a neighbor-to-neighbor movement, has delivered over 750,000 homemade lasagnas to families in need since 2020. With 61,000 volunteers, the organization connects people through the simple act of sharing a comforting meal.",
+      "extended_summary": "During the COVID lockdowns, Andria Larson and Rhiannon Menn started making lasagnas for neighbors who were struggling. That small act of kindness has since grown into Lasagna Love, a national movement with over 61,000 volunteers who have delivered more than 750,000 homemade lasagnas, touching 3 million lives. Every Monday, the organization matches thousands of volunteers with neighbors in need\u2014no questions asked, no proof of hardship required. 'It's one neighbor feeding another with a comforting, hearty meal,' says Carrie Severson, a board member. The program isn't just about food; it's about connection and hope. One meal at a time, Lasagna Love is building stronger, more caring communities across the country.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
       "tones": [],
-      "source_url": "https://www.summitdaily.com/news/from-tiny-homes-to-adus-summit-high-school-construction-students-take-on-their-biggest-project-yet/",
-      "source_name": "SummitDaily.com",
-      "published_ts": 1795839360000,
-      "image_url": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/2/2026/11/24145322/DSC_0077-1024x684.jpg",
+      "source_url": "https://thestoryexchange.org/feeding-communities-one-lasagna-at-a-time/",
+      "source_name": "The Story Exchange",
+      "published_ts": 1796332681000,
+      "image_url": "https://thestoryexchange.org/wp-content/uploads/2026/12/Lasanga-Love-Headshot.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 4,
+      "read_time_min": 5,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 5,
+        "limelight": 5,
+        "young_achievers": 3
+      },
+      "emoji_clue": "\ud83c\udf5d\u2764\ufe0f\ud83d\udc75\ud83c\udf72",
+      "headline_split": "Feeding Communities One",
+      "fake_endings": [
+        "smile and a warm handshake at a time",
+        "community garden at a time"
+      ],
+      "fake_headline": "Volunteers Deliver 1,000 Homemade Pies to Seniors on Thanksgiving",
+      "source_domain": "thestoryexchange.org",
+      "author": "Victoria Flexner",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_095",
+      "title": "From the Field to the Family Table: Virginia Hunters Help Fight Hunger",
+      "summary": "Since 1991, Virginia Hunters for the Hungry has turned donated deer into more than 33 million quarter-pound servings of lean venison for families facing food insecurity. Hunters drop off legally harvested deer at participating processors, and the meat reaches veterans, seniors, kids, and people experiencing homelessness. 'Why wouldn't I do it?' one hunter says.",
+      "extended_summary": "More than 8.3 million pounds of venison \u2014 over 33 million quarter-pound servings \u2014 have reached Virginia families since Hunters for the Hungry launched in 1991. The model is simple: hunters bring legally harvested, properly handled deer to participating processors, and the lean meat goes to food-insecure households across the Commonwealth, including veterans, seniors, children, and people experiencing homelessness. Director Gary Arrington calls it a way to use a renewable natural resource to meet a basic need. For hunters, it's a chance to turn a beloved hobby into something that feeds their neighbors.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://royalexaminer.com/from-the-field-to-the-family-table-virginia-hunters-help-fight-hunger/",
+      "source_name": "Royal Examiner",
+      "published_ts": 1796426007000,
+      "image_url": "https://royalexaminer.com/wp-content/uploads/2026/12/Community-Group-by-Open-Delivery-Truck-1000x600.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
@@ -685,129 +210,89 @@
         "impact_innovation"
       ],
       "section_scores": {
+        "young_achievers": 1,
         "ai_entrepreneurship": 1,
-        "young_achievers": 2,
-        "impact_innovation": 4,
-        "limelight": 4
+        "limelight": 5,
+        "impact_innovation": 5
       },
-      "emoji_clue": "\ud83d\udd28\ud83c\udfe0\ud83c\udf93\ud83d\udcd0",
-      "headline_split": "From tiny homes to ADUs, Summit High School construction students take on ",
+      "emoji_clue": "\ud83e\udd8c\ud83d\udd2b\ud83e\udd69\ud83c\udf72",
+      "headline_split": "From the Field to the Family Table: Virginia Hunters Help",
       "fake_endings": [
-        "a statewide competition to build the fastest birdhouse",
-        "a summer job fixing up their own principal's house"
+        "Restore a Historic Trail Through the Blue Ridge",
+        "Teach Teens About Wildlife Conservation"
       ],
-      "fake_headline": "Middle School Robotics Club Builds Working Prosthetic Hand for Classmate Born Without Fingers",
-      "city": "Frisco",
-      "source_domain": "summitdaily.com",
-      "author": "Allison Moore",
+      "fake_headline": "Local Fishermen Donate 3,000 Pounds of Fresh Catch to Coastal Food Banks This Season",
+      "city": "Front Royal",
+      "source_domain": "royalexaminer.com",
+      "author": "Mike McCool",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_113",
-      "title": "In Los Angeles, Seeds of Hope food ministry makes \u2018the healthy choice the easy choice\u2019",
-      "summary": "Seeds of Hope, a food justice ministry of the Diocese of Los Angeles, now shares over 125,000 pounds of food every week. What began as a small garden-nutrition grant in 2013 has grown into a public health nonprofit making \"the healthy choice the easy choice\" across LA and Orange counties.",
-      "extended_summary": "More than 125,000 pounds of food every single week \u2014 that's what Seeds of Hope now distributes across Los Angeles and Orange counties. The food justice ministry of the Diocese of Los Angeles started in 2013 with a small county grant for garden-based nutrition education. Today it's an independent public health nonprofit offering produce recovery, medically supportive food, horticultural therapy, cooking classes, and community health workers, with partners like Kaiser Permanente and the NIH. \"Knowing what to eat is only one part of being healthy,\" says executive director Steve Trapasso. \"People also need access to affordable, nourishing food.\" Faith in action, scaled up.",
+      "id": "batch_20261206_080714__story_096",
+      "title": "Highland Park\u2019s On-Demand Rides Draw Strong Marks",
+      "summary": "Five months after Highland Park left DART, its new on-demand microtransit service is crushing it: about 8,500 rides so far, with a cost per ride of roughly $37 \u2014 down from over $600 under the old fixed-route model. The free, curb-to-curb service runs 5 a.m. to midnight daily, and riders are giving it high marks.",
+      "extended_summary": "Highland Park's cost per ride dropped from over $600 to about $37 \u2014 a staggering difference five months into its new on-demand microtransit service. Launched the day after DART service ended, the free curb-to-curb program with Via Transportation has already delivered about 8,500 rides, running 5 a.m. to midnight daily. A companion program offers pre-scheduled door-to-door trips for riders with mobility needs. The town designed the pilot so there'd be 'not even a minute lost to a gap in service' regardless of the vote outcome. Mockingbird Station and Highland Park Village are the busiest stops.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
       "tones": [
-        "Spiritual"
+        "Surprise"
       ],
-      "source_url": "https://episcopalnewsservice.org/2026/11/23/in-los-angeles-seeds-of-hope-food-ministry-makes-the-healthy-choice-the-easy-choice/",
-      "source_name": "episcopalnewsservice.org",
-      "published_ts": 1795470194000,
-      "image_url": "https://picsum.photos/seed/pre_0517/800/600",
-      "display_mode": "text",
-      "display_reason": "no usable image",
-      "image_confidence": "none",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 1,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "impact_innovation": 4,
-        "limelight": 5
-      },
-      "emoji_clue": "\ud83c\udf31\ud83e\udd66\ud83c\udf4e\ud83c\udfd9\ufe0f",
-      "headline_split": "In Los Angeles, Seeds of Hope food ministry makes ",
-      "fake_endings": [
-        "Sunday sermons twice as long but twice as tasty",
-        "fresh produce available only to card-carrying members"
-      ],
-      "fake_headline": "Detroit Church Turns Empty Parking Lot Into Free Weekly Farmers Market Serving 800 Families",
-      "source_domain": "episcopalnewsservice.org",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_114",
-      "title": "Las Vegas\u2019 deepest straw at Lake Mead is about to go 30 feet deeper",
-      "summary": "Las Vegas is deepening its Lake Mead \"third straw\" by 30 feet to keep water flowing even in worst-case drought scenarios. The $20.85M project will let divers extend the intake to 845 feet \u2014 reaching colder, cleaner water and buying the region critical resilience.",
-      "extended_summary": "A steel section as tall as a 10-story building already draws water from Lake Mead at 875 feet above sea level \u2014 20 feet below \"deadpool,\" the crisis point where water can't pass through Hoover Dam. Now Southern Nevada is going 30 feet deeper. The water authority approved a $20.85 million contract to extend the third intake to 845 feet, where water is colder, cleaner, and easier to treat. Divers will work eight-hour shifts at the bottom of the lake, unbolting and welding, starting in January 2028. \"Our customers will have no idea this is actually happening,\" says engineer Doa Ross. It's quiet, expensive insurance against a drier future.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://bouldercityreview.com/news/las-vegas-deepest-straw-at-lake-mead-is-about-to-go-30-feet-deeper-132162/",
-      "source_name": "Boulder City Review",
-      "published_ts": 1795759298000,
-      "image_url": "https://bouldercityreview.com/wp-content/uploads/2026/11/22330136_web1_web_INTAKE-TOUR_007.jpg",
+      "source_url": "https://www.peoplenewspapers.com/news/2026/12/highland-parks-on-demand-rides-draw-strong-marks/",
+      "source_name": "People Newspapers",
+      "published_ts": 1796149800000,
+      "image_url": "https://www.peoplenewspapers.com/wp-content/uploads/2026/11/HPondemand-Image_WEB.webp",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 4,
+      "headline_pull": 3,
       "read_time_min": 3,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
         "impact_innovation"
       ],
       "section_scores": {
         "young_achievers": 1,
         "ai_entrepreneurship": 1,
         "limelight": 4,
-        "impact_innovation": 4
+        "impact_innovation": 5
       },
-      "emoji_clue": "\ud83d\udca7\ud83e\udd64\ud83c\udfdc\ufe0f\u2b07\ufe0f",
-      "headline_split": "Las Vegas\u2019 deepest straw at Lake Mead is about to ",
+      "emoji_clue": "\ud83d\ude90\ud83d\udcf2\ud83c\udfd9\ufe0f\u2b50",
+      "headline_split": "Highland Park\u2019s On-Demand Rides Draw",
       "fake_endings": [
-        "be replaced by an even bigger, shinier straw",
-        "get a commemorative plaque and a farewell party"
+        "Crowds of Curious Tourists Every Weekend",
+        "Praise From the Governor's Office"
       ],
-      "fake_headline": "Phoenix Unveils Giant Underground Cistern That Can Store a Year's Worth of Rainwater for City Parks",
-      "city": "Boulder City",
-      "source_domain": "bouldercityreview.com",
-      "author": "Alan Halaly Las Vegas Review-journal",
+      "fake_headline": "Small Town's Free Golf Cart Shuttle Cuts Senior Isolation and Wins State Innovation Award",
+      "city": "Dallas County",
+      "source_domain": "peoplenewspapers.com",
+      "author": "Josh Hickman",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_090",
-      "title": "Last year, this Memphis teacher started a school food pantry. It now serves over 250 students.",
-      "summary": "Memphis teacher Denise Wilson started a school food pantry in January 2025 that sent 30 students home with groceries each week. It now serves 252 students\u2014roughly three-quarters of Winchester Elementary\u2014with weekend food boxes for their families.",
-      "extended_summary": "Every Friday, 252 students leave Winchester Elementary with a bag of easy-to-fix food, plus milk, eggs, and meat for their families. The pantry started in January 2025 serving just 30 kids. Its founder, fifth-grade teacher Denise Wilson, found her calling at a Wendy's\u2014teaching teenagers to count money before joining Teach For America. She saw hunger as a key barrier to learning in Whitehaven, where poverty drives achievement gaps. 'Last I counted, it was 252 students,' she says. Three-quarters of the school now relies on it.",
+      "id": "batch_20261206_080714__story_054",
+      "title": "Ideas We Should Steal 2026: Finding Hope In a \u2026 Phone Booth?",
+      "summary": "At 16, Gloria Umanah planned to end her life. A single moment of hope at a church gathering changed everything \u2014 and 15 years later she's turned old phone booths into Hope Booths, offering three-minute experiences that have boosted hope by 78% in a single encounter.",
+      "extended_summary": "Gloria Umanah had decided to end her life on October 29, 2011. Then a speaker at a church youth gathering looked into the crowd and said the words that saved her: 'You're not alone.' Fifteen years later, she's putting that phrase into old phone booths across the country and the world. Hope Booth runs a three-minute questionnaire offering solace and resources to people struggling with depression or loneliness \u2014 and the results are striking. Surveys show a 78 percent increase in hope after just one encounter, with 56 percent of users going on to take further action. From a moment of despair to a movement built on a single sentence.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
-      "tones": [],
-      "source_url": "https://tri-statedefender.com/last-year-this-memphis-teacher-started-a-school-food-pantry-it-now-serves-over-250-students/11/26/",
-      "source_name": "TSDMemphis.com",
-      "published_ts": 1795708800000,
-      "image_url": "https://i0.wp.com/tri-statedefender.com/wp-content/uploads/2026/11/Teacher-Pantry.jpg?fit=2500%2C1666&ssl=1",
+      "tones": [
+        "Spiritual",
+        "Surprise"
+      ],
+      "source_url": "https://thephiladelphiacitizen.org/ideas-we-should-steal-2026-hope-booth/?utm_source=rss&utm_medium=rss&utm_campaign=ideas-we-should-steal-2026-hope-booth",
+      "source_name": "The Philadelphia Citizen",
+      "published_ts": 1796312700000,
+      "image_url": "https://thephiladelphiacitizen.org/wp-content/uploads/2026/12/Hope_Booth_HED.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 3,
+      "visual_affinity": 4,
       "headline_pull": 4,
       "read_time_min": 5,
       "image_position": "center",
@@ -818,219 +303,224 @@
         "impact_innovation"
       ],
       "section_scores": {
+        "limelight": 5,
         "ai_entrepreneurship": 1,
-        "young_achievers": 3,
-        "impact_innovation": 4,
-        "limelight": 4
+        "impact_innovation": 5,
+        "young_achievers": 5
       },
-      "emoji_clue": "\ud83c\udf4e\ud83e\udd6b\ud83c\udfeb\u2764\ufe0f",
-      "headline_split": "Last year, this Memphis teacher started a school food pantry. It now serves ",
+      "emoji_clue": "\ud83d\udca1\ud83d\udcde\ud83d\udeaa\ud83c\udf31",
+      "headline_split": "Ideas We Should Steal 2026: Finding Hope In a ",
       "fake_endings": [
-        "as a weekend pop-up bakery for the whole district",
-        "as a training kitchen for aspiring chefs"
+        "community garden planted inside an old bus",
+        "library that lends out tools instead of books"
       ],
-      "fake_headline": "A Bus Driver in Tulsa Started a Free Laundry Room at Her Depot. It Now Serves 400 Families a Month.",
-      "source_domain": "tri-statedefender.com",
-      "author": "Chalkbeat Tennessee",
+      "fake_headline": "Small Town Turns Abandoned Train Station Into Free After-School Music Studio",
+      "city": "Philadelphia",
+      "source_domain": "thephiladelphiacitizen.org",
+      "author": "Roxanne Patel Shepelavy",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_115",
-      "title": "Low-interest loans help Vermont towns recover from devastating floods",
-      "summary": "After catastrophic floods hit Vermont in 2023 and again in 2024, the Vermont Bond Bank launched a climate recovery fund offering low-interest loans to towns facing repair costs bigger than their entire budgets. The model is now spreading \u2014 Indiana's bond bank just launched a similar program.",
-      "extended_summary": "When back-to-back floods hit Vermont in July 2023 and again a year later to the day, some small towns faced repair bills that exceeded their entire annual budgets \u2014 pushing up against what their banks would even lend. Enter the Vermont Bond Bank, created in 1970 to help municipalities access low-interest infrastructure financing. Its new municipal climate recovery fund offers low-interest loans so towns can rebuild while waiting on FEMA reimbursements. \"For over 50 years, we've had the backs of our communities,\" says director Michael Gaughan. This fall, Indiana's bond bank launched a similar program, and others may follow as extreme weather intensifies.",
-      "category": "Transformation",
+      "id": "batch_20261206_080714__story_098",
+      "title": "Maryland\u2019s Floating Tern Raft Has Its Best Year Yet As More Than 450 Chicks Take Flight",
+      "summary": "Maryland's floating tern raft just had its best year ever \u2014 more than 450 common tern chicks took flight from the artificial nesting platform in Chincoteague Bay. Six years ago, fewer than 50 pairs nested in the coastal bays. Now the raft and a nearby beach colony have helped bring back nearly half the breeding population lost since the late '80s.",
+      "extended_summary": "More than 450 common tern chicks fledged from a floating raft in Chincoteague Bay this year \u2014 the artificial island's best season yet. Built in 2021 after sea-level rise washed away natural nesting islands, the raft has helped pull the state-endangered species back from the brink: in 2020, fewer than 50 pairs nested in Maryland's coastal bays. This year, the raft and a nearby beach colony hosted 460 nests, restoring close to 50% of the breeding population seen in the late 1980s. 'I've been monitoring since 1985,' says ecologist Dave Brinker, 'and the population saw a long slide down to a low in 2020.'",
+      "category": "Rescue",
       "categories": [
-        "Transformation"
+        "Rescue",
+        "Discovery"
       ],
-      "tones": [],
-      "source_url": "https://yaleclimateconnections.org/2026/11/low-interest-loans-help-vermont-towns-recover-from-devastating-floods/",
-      "source_name": "Yale Climate Connections",
-      "published_ts": 1795625940000,
-      "image_url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/11/112526_flood_1600.jpg?fit=1600%2C900&ssl=1",
+      "tones": [
+        "Surprise"
+      ],
+      "source_url": "https://thebaynet.com/marylands-floating-tern-raft-has-its-best-year-yet-as-more-than-450-chicks-take-flight/",
+      "source_name": "The BayNet",
+      "published_ts": 1796486460000,
+      "image_url": "https://i0.wp.com/thebaynet.com/wp-content/uploads/2026/12/maryland-tern-raft-common-tern-chick.jpg?fit=835%2C681&ssl=1",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 5,
+      "headline_pull": 3,
+      "read_time_min": 3,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 1,
+        "impact_innovation": 5,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83d\udc26\ud83d\udef6\ud83c\udf0a\ud83d\udc25",
+      "headline_split": "Maryland\u2019s Floating Tern Raft Has Its Best Year Yet As More Than",
+      "fake_endings": [
+        "200 Volunteers Turn Out to Clean the Bay",
+        "1,000 Visitors Flock to the Wildlife Refuge"
+      ],
+      "fake_headline": "Oregon's Artificial Osprey Nest Platform Welcomes a Record Four Healthy Chicks This Spring",
+      "source_domain": "thebaynet.com",
+      "author": "Maryland Department of Natural Resources",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_099",
+      "title": "Nome utility to start making power from diesel exhaust heat in January",
+      "summary": "Nome's diesel power plant wastes about 60% of its fuel's energy as heat \u2014 but not for long. Starting in January, new exhaust-heat-capturing equipment will generate about 170 kilowatts of electricity around the clock, at no extra diesel cost. That's roughly 4% of the town's base load, funded largely by a $2.9 million USDA grant.",
+      "extended_summary": "Only about 40% of the energy in Nome's diesel fuel actually becomes electricity \u2014 the other 60% escapes as waste heat, half of it straight up the exhaust stacks. Starting in January, new exhaust gas boilers and an organic Rankine cycle generator will capture some of that heat and turn it into about 170 kilowatts of continuous power, roughly 4% of the town's base load, with zero additional diesel burned. A $2.9 million USDA grant covers most of the $3.4 million project. 'Pretty tremendous,' says utility engineer Ken Morton. The plant already reuses jacket water to warm buildings and the town's spring water supply.",
+      "category": "Discovery",
+      "categories": [
+        "Discovery"
+      ],
+      "tones": [
+        "Surprise"
+      ],
+      "source_url": "https://knom.org/2026/12/03/nome-utility-to-start-making-power-from-diesel-exhaust-heat-in-january/",
+      "source_name": "KNOM Radio Mission",
+      "published_ts": 1796361167000,
+      "image_url": "https://bunny-wp-pullzone-nbz5hk1bys.b-cdn.net/wp-content/uploads/2026/12/HECG-ORC-front.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 2,
       "headline_pull": 3,
-      "read_time_min": 1,
+      "read_time_min": 5,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
         "impact_innovation"
       ],
       "section_scores": {
-        "young_achievers": 1,
         "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "impact_innovation": 4
+        "young_achievers": 1,
+        "impact_innovation": 5,
+        "limelight": 4
       },
-      "emoji_clue": "\ud83c\udfe6\ud83d\udca7\ud83c\udfd8\ufe0f\ud83c\udf0a",
-      "headline_split": "Low-interest loans help Vermont towns ",
+      "emoji_clue": "\u26a1\ud83d\ude9b\ud83d\udca8\ud83d\udd0c",
+      "headline_split": "Nome utility to start making power from diesel exhaust",
       "fake_endings": [
-        "buy everyone a brand-new canoe for the commute",
-        "build floating farmers markets on the river"
+        "savings by switching to wind turbines",
+        "donations from local fishing crews"
       ],
-      "fake_headline": "Montana Ranchers Pool Savings to Create Zero-Interest Fund for Neighbors Rebuilding After Wildfires",
-      "source_domain": "yaleclimateconnections.org",
+      "fake_headline": "Fairbanks School District to Heat Classrooms Using Waste Energy From the Ice Rink Next Door",
+      "city": "Nome Census Area",
+      "source_domain": "knom.org",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_059",
-      "title": "Malters, growers and brewers experiment to make northern Colorado a center for gluten-free beer",
-      "summary": "Twila Soles founded Grouse Malt House to create better gluten-free beer ingredients after seeing a friend with celiac disease struggle with poor options. Now northern Colorado is becoming a hub for gluten-free brewing.",
-      "extended_summary": "Twila Soles was working on a food science master's when she tried the gluten-free beer available in 2009 and felt sad for anyone who needed it. She made it her mission to improve the ingredients, founding Grouse Malt House in 2013\u2014the first and largest gluten-free malting operation in the country. Using millet, buckwheat, rice, corn, and oats, she's helped brewers create better-tasting gluten-free beer. Over the last decade, malters, growers, and brewers have collaborated to make northern Colorado a leader in gluten-free beer production.",
+      "id": "batch_20261206_080714__story_101",
+      "title": "This University of Michigan professor wants society to rethink how we pee",
+      "summary": "A University of Michigan professor is on a mission to make \"peecycling\" mainstream \u2014 turning human urine into fertilizer instead of flushing valuable nutrients down the drain. At a recent football rivalry game, fans donated 237 gallons of pee to be transformed into crop food.",
+      "extended_summary": "Fans at the Michigan-Michigan State football rivalry donated 237 gallons of urine last month \u2014 and it wasn't a prank. Professor Nancy Love's lab is turning it into powdered fertilizer for university crops. The \"Piss Off\" competition was part of her years-long push to mainstream \"peecycling,\" since the nitrogen, phosphorus and potassium in our pee are the same finite resources we currently mine from the earth at great environmental cost. Love's goal: get people to see the toilet as a resource, not just a relief.",
       "category": "Discovery",
       "categories": [
         "Discovery"
       ],
-      "tones": [],
-      "source_url": "https://coloradosun.com/2026/11/25/grouse-malt-house-gluten-free-beer-holidaily-golden-prairie-colorado/",
-      "source_name": "The Colorado Sun",
-      "published_ts": 1795623900000,
-      "image_url": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/10/Grouse-Malt-House-09.jpg",
+      "tones": [
+        "Humor",
+        "Surprise"
+      ],
+      "source_url": "https://bridgemi.com/michigan-environment-watch/this-university-of-michigan-professor-wants-society-to-rethink-how-we-pee/",
+      "source_name": "Bridge Michigan",
+      "published_ts": 1796148000000,
+      "image_url": "https://bridgemi.com/wp-content/uploads/2026/11/2025Apr27_Fertilizing_Peonies-A-scaled.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 11,
+      "headline_pull": 4,
+      "read_time_min": 10,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
-        "young_achievers",
         "impact_innovation"
       ],
       "section_scores": {
         "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "impact_innovation": 4,
-        "young_achievers": 5
+        "young_achievers": 1,
+        "impact_innovation": 5,
+        "limelight": 5
       },
-      "emoji_clue": "\ud83c\udf3e\ud83c\udf7a\ud83d\udeab\ud83c\udf3d",
-      "headline_split": "Malters, growers and brewers experiment to make northern Colorado a center for ",
+      "emoji_clue": "\ud83d\udebd\ud83e\udde0\ud83c\udf0d\ud83d\udca7",
+      "headline_split": "This University of Michigan professor wants society to rethink ",
       "fake_endings": [
-        "craft cider tourism and apple orchards",
-        "sustainable wine production"
+        "the way we teach cursive to elementary school students",
+        "how cities design their public parks for winter use"
       ],
-      "fake_headline": "Local Farmers Team Up to Grow Rice in the Desert Using Ancient Irrigation Techniques",
-      "source_domain": "coloradosun.com",
-      "author": "Dana Coffield",
+      "fake_headline": "Ohio State Researcher Says Americans Should Reconsider How Often They Replace Their Toothbrushes",
+      "source_domain": "bridgemi.com",
+      "author": "Kelly House",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_116",
-      "title": "New cypress trees grow in Kerr County, bringing hope and healing after floods",
-      "summary": "After floods killed more than 100 people and stripped the Guadalupe River bare, volunteers are planting 50,000 baby cypress trees along its banks. Grown from local seeds by the San Antonio Botanical Garden, the spindly saplings are a foot-tall sign that Kerr County is healing.",
-      "extended_summary": "Look closely along the Guadalupe River's edge and you'll see them: spindly baby cypress trees, a foot or two tall, standing where a moonscape of devastation once stretched. Last year's floods killed more than 100 people and tore up the riverbanks; this July the water rose again. Now volunteers have started planting saplings grown from local seeds by the San Antonio Botanical Garden, with a goal of 50,000 trees over two years. The effort jump-starts regrowth, outcompetes invasive species, and gives a traumatized region something to believe in. \"Will the river recover? Yes,\" experts say \u2014 and these tiny trees are proof it's already begun.",
+      "id": "batch_20261206_080714__story_102",
+      "title": "This tofu byproduct once went to landfills. It's now feeding 750 sheep at an Illinois farm",
+      "summary": "An Illinois farm is feeding 750 sheep 20,000 pounds of okara \u2014 the soy pulp left over from making tofu \u2014 every week. The sheep love it (\"like ice cream for them\"), and it saves the tofu maker $3,000 a week in waste disposal.",
+      "extended_summary": "One especially eager sheep buried his whole head in a bag of okara and emerged with white pulp coating his woolly face. That's the scene at Mint Creek Farm in Cabery, Illinois, where 750 sheep now feast weekly on 20,000 pounds of soy pulp that used to go straight to landfill. The tofu maker Phoenix Bean once paid $3,000 a week to haul it away; now it feeds sheep whose manure fertilizes the farm's 225 acres. Owner Harry Carr calls the old landfill fate \"criminal\" \u2014 and the sheep clearly agree.",
       "category": "Transformation",
       "categories": [
-        "Transformation"
+        "Transformation",
+        "Discovery"
       ],
       "tones": [
-        "Spiritual"
-      ],
-      "source_url": "https://feeds.texastribune.org/link/16799/17539087/texas-floods-trees-guadalupe-river-recovery-kerr-county",
-      "source_name": "The Texas Tribune",
-      "published_ts": 1795536000000,
-      "image_url": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/11/Kerrville-Trees-28-fullA.jpg?quality=100&w=1200&h=630&ssl=1",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 14,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 1,
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83c\udf33\ud83c\udf31\ud83d\udc9a\ud83c\udf0a",
-      "headline_split": "New cypress trees grow in Kerr County, bringing ",
-      "fake_endings": [
-        "a sudden influx of tourist selfies and traffic jams",
-        "shade so thick locals forget what the sun looks like"
-      ],
-      "fake_headline": "Volunteers Plant 10,000 Sunflowers Along Iowa Riverbank to Help Town Heal After Tornado",
-      "city": "Austin",
-      "source_domain": "feeds.texastribune.org",
-      "author": "Emily Foxhall",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_117",
-      "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
-      "summary": "A 47,000-acre stretch of Alaska's Bering Sea coastline \u2014 home to 200,000 Pacific walrus \u2014 is now permanently protected. After a decade of work, the Point Lay barrier islands and Kasegaluk Lagoon are safe from industrial development, safeguarding a refuge the animals only started using in 2007.",
-      "extended_summary": "In 2007, as Arctic sea ice grew unreliable, an estimated 200,000 Pacific walrus hauled themselves onto the barrier islands off Point Lay, Alaska \u2014 and they've returned every year since. Now those islands, plus one of the world's largest undiminished coastal lagoon systems, are permanently protected across 47,000 acres held by the Interior Alaska Land Trust. A coalition including The Conservation Fund spent 10 years securing the safeguards against industrial development. It's a rare win for a species forced to adapt fast, and for a tiny village that suddenly found itself host to one of the largest walrus gatherings on Earth.",
-      "category": "Rescue",
-      "categories": [
-        "Rescue"
-      ],
-      "tones": [
+        "Humor",
         "Surprise"
       ],
-      "source_url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
-      "source_name": "Good News Network",
-      "published_ts": 1795467847000,
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Florian-Schulz-permission-given-to-GNN-from-Conservation-Fund.jpg",
+      "source_url": "https://chicago.suntimes.com/news/2026/12/05/tofu-byproduct-landfills-feeding-750-sheep-illinois-farm",
+      "source_name": "Chicago Sun-Times",
+      "published_ts": 1796497200000,
+      "image_url": "https://cst.brightspotcdn.com/dims4/default/d2f56b1/2147483647/strip/true/crop/7008x4000+0+336/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F6a%2F8353157d41838c4e04377e4c8ad9%2Flocaltofu-261115-25.jpg",
       "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
+      "display_reason": "medium image but highly visual story",
+      "image_confidence": "medium",
       "visual_affinity": 5,
-      "headline_pull": 5,
-      "read_time_min": 3,
+      "headline_pull": 4,
+      "read_time_min": 1,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
         "impact_innovation"
       ],
       "section_scores": {
         "ai_entrepreneurship": 1,
         "young_achievers": 1,
-        "limelight": 5,
-        "impact_innovation": 4
+        "impact_innovation": 5,
+        "limelight": 5
       },
-      "emoji_clue": "\ud83e\uddad\u2744\ufe0f\ud83d\udee1\ufe0f\ud83c\udf0a",
-      "headline_split": "One-of-a-Kind Refuge to 200,000 Walrus Protected ",
+      "emoji_clue": "\ud83e\uddc8\ud83d\udc11\u267b\ufe0f\ud83c\udf3e",
+      "headline_split": "This tofu byproduct once went to landfills. It's now feeding ",
       "fake_endings": [
-        "by a team of very brave, very cold volunteers",
-        "until the walruses inevitably unionize and demand more fish"
+        "a growing colony of rescued honeybees in Vermont",
+        "hundreds of students at a free school lunch program in Detroit"
       ],
-      "fake_headline": "Arctic Sanctuary for 50,000 Nesting Seabirds Declared Permanent After Decade-Long Campaign",
-      "source_domain": "goodnewsnetwork.org",
-      "author": "Andy Corbley",
+      "fake_headline": "Spent Coffee Grounds Once Thrown Away Are Now Powering 400 Homes in Portland",
+      "city": "Chicago",
+      "source_domain": "chicago.suntimes.com",
+      "author": "Amy Yee",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_118",
-      "title": "Schools and tribes are bringing Native foods and culture to the cafeteria",
-      "summary": "Schools and tribes across the U.S. are bringing Indigenous foods back to cafeteria trays \u2014 from Hopi blue corn grown in Wyoming to traditional ingredients on the Wind River Reservation. The goal: reverse diet-related disease and restore food sovereignty that federal policy spent a century erasing.",
-      "extended_summary": "Tall stalks of blue Hopi corn whip in the Wyoming wind on the Mit\u00e1kuye \u00d3wahe Farm, where Lisa Ansell Frazier gently touches the leaves. \"These are our babies,\" she says. \"This is the corn that is going to our schools.\" The harvest travels 300 miles to the Wind River Reservation, part of a national movement to put Indigenous foods back in student cafeterias \u2014 foods federal policy spent more than a century working to eliminate. Led by groups like the Buffalo Youth Nation Project, the effort aims to address high rates of diet-related disease while restoring food sovereignty: the right of Indigenous communities to decide what they grow, harvest, and eat.",
+      "id": "batch_20261206_080714__story_013",
+      "title": "A growing ad hoc bike movement with roots in Denver is reshaping America\u2019s bike culture",
+      "summary": "When Larry Bankston's bike was stolen, a Denver social enterprise replaced it for free \u2014 and taught him how to fix it. Bikes Together is part of a growing national movement making biking accessible to everyone.",
+      "extended_summary": "For Larry Bankston, who lives in a tent in Denver, his bike is his car \u2014 it hauls water and trash. When it was stolen a second time, he was devastated. Then Bikes Together stepped in, replacing it free and teaching him repairs. The social enterprise is part of a scrappy national movement, from Recycle-A-Bicycle in NYC to Bikes del Pueblo in San Diego, that's putting bikes under people and building community hubs around them. What started as a pandemic pastime is reshaping who gets to ride.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
       "tones": [],
-      "source_url": "https://mainemorningstar.com/2026/11/26/schools-and-tribes-are-bringing-native-foods-and-culture-to-the-cafeteria/",
-      "source_name": "Maine Morning Star",
-      "published_ts": 1795705944000,
-      "image_url": "https://mainemorningstar.com/wp-content/uploads/2026/11/food-sovereignty-indigenous-ed.jpg.webp",
+      "source_url": "https://coloradosun.com/2026/12/04/bike-movement-denver-roots/",
+      "source_name": "The Colorado Sun",
+      "published_ts": 1796441507000,
+      "image_url": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2020/09/093020BikeOutfit_001.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 4,
       "headline_pull": 3,
-      "read_time_min": 11,
+      "read_time_min": 4,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
@@ -1038,133 +528,41 @@
         "impact_innovation"
       ],
       "section_scores": {
-        "young_achievers": 2,
-        "impact_innovation": 4,
-        "limelight": 5,
-        "ai_entrepreneurship": 1
-      },
-      "emoji_clue": "\ud83c\udf72\ud83c\udfeb\ud83e\udeb6\ud83c\udf3d",
-      "headline_split": "Schools and tribes are bringing Native foods and culture ",
-      "fake_endings": [
-        "to the principal's office for a serious talk",
-        "to the vending machines, one frybread at a time"
-      ],
-      "fake_headline": "Hawaiian Schools Add Taro and Poi to Lunch Menus After Students Petition for Local Foods",
-      "source_domain": "mainemorningstar.com",
-      "author": "Lauren Wagner, The 74",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_119",
-      "title": "Texans Work for Free on Farms That Aren\u2019t Theirs to Send Others\u2019 Kids to College",
-      "summary": "For 15 years, nearly 1,000 residents of Gruver, Texas, have farmed 640 acres that aren't theirs \u2014 for free \u2014 to fund college scholarships for kids who aren't theirs. The tradition has paid out $3 million to hundreds of local high schoolers.",
-      "extended_summary": "Nearly 1,000 residents of Gruver, Texas, work 640 acres of farmland for free \u2014 land that isn't theirs, growing crops to send kids who also aren't theirs to college. The land was left to the school district in 1984, and about 15 years ago the school board bet big on community spirit: locals would farm it pro bono, sell the corn and wheat, and pour the profits into scholarships. So far, the tradition has paid out $3 million to hundreds of students. \"We just treat it like it's ours \u2014 like it's another one of our farms,\" says farmer Derik Grotegut. A whole town, quietly investing in its kids.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
-      "source_name": "Good News Network",
-      "published_ts": 1795714216000,
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Gruver-High-School.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 5,
-      "read_time_min": 3,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "young_achievers": 1,
         "ai_entrepreneurship": 1,
+        "young_achievers": 1,
+        "limelight": 5,
         "impact_innovation": 4
       },
-      "emoji_clue": "\ud83e\udd20\ud83c\udf3e\ud83c\udf93\ud83d\udcaa",
-      "headline_split": "Texans Work for Free on Farms That Aren\u2019t Theirs to ",
+      "emoji_clue": "\ud83d\udeb2\ud83c\udfd9\ufe0f\ud83c\udf04\ud83e\udd1d",
+      "headline_split": "A growing ad hoc bike movement with roots in Denver ",
       "fake_endings": [
-        "avoid going home and mowing their own lawns",
-        "learn how to grow the perfect prize-winning pumpkin"
+        "has inspired a national helmet-knitting craze",
+        "is now teaching seniors to ride for the first time"
       ],
-      "fake_headline": "Oklahoma Neighbors Harvest 400 Acres for Farmer Hospitalized Mid-Season Without Being Asked",
-      "source_domain": "goodnewsnetwork.org",
-      "author": "Andy Corbley",
+      "fake_headline": "A roving crew of volunteer mechanics in Portland is fixing bikes for free and sparking a repair revolution",
+      "source_domain": "coloradosun.com",
+      "author": "The Associated Press",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_065",
-      "title": "The Catalyst For Change",
-      "summary": "At 8, Rylee Brooke Kamahele founded The Catalyst's Club because organizations wouldn't let kids volunteer. At 19, she's a nonprofit CEO overseeing eight youth-run organizations and 37 programs \u2014 all built on the idea that kids can change the world right now.",
-      "extended_summary": "Rylee Brooke Kamahele was 8 years old when she got tired of being told she was too young to help. So she started her own thing: The Catalyst's Club, a nonprofit built to give kids real opportunities to serve. Eleven years later, she's its 19-year-old CEO, running an umbrella organization that supports eight youth-led groups and 37 programs \u2014 from animal advocacy and food security to anti-bullying and literacy. 'I grew up doing ministry, so I was always serving,' she says. 'I didn't understand why certain organizations wouldn't let me help.' So she stopped waiting for permission and built the door herself.",
+      "id": "batch_20261206_080714__story_019",
+      "title": "At Sunflower Hill, building community goes beyond providing a place to live",
+      "summary": "Sunflower Hill at Irby Ranch is the Tri-Valley's first affordable independent housing community for adults with intellectual and developmental disabilities \u2014 and its cooking classes are building skills and friendships.",
+      "extended_summary": "A dozen adults in aprons chop vegetables at round tables, tossing cuttings into shared bowls for a Chinese chicken salad. It's a Thursday night at Sunflower Hill at Irby Ranch, the Tri-Valley's first independent, affordable community for adults with intellectual and developmental disabilities. Founded in 2012 by parents asking who would care for their kids when they couldn't, the nonprofit hosts hundreds of classes a year \u2014 cooking, skills, connection. 'I absolutely love to cook,' says resident Jennifer Thomas. It's housing, yes, but mostly it's belonging.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
       "tones": [],
-      "source_url": "https://www.midweek.com/the-catalyst-for-change/",
-      "source_name": "MidWeek",
-      "published_ts": 1795618818000,
-      "image_url": "https://www.midweek.com/wp-content/uploads/sites/12/2026/11/mw-cover-112526-inside-hero-rylee-brooke-kamahele-lt007_cmyk.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 8,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "ai_entrepreneurship": 1,
-        "young_achievers": 5,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\u2697\ufe0f\ud83d\udca1\ud83c\udf31\ud83e\udd1d",
-      "headline_split": "The Catalyst ",
-      "fake_endings": [
-        "Who Turned a Rust Belt Town Into a Solar Hub",
-        "Behind the Free Coding School That's Changing Lives"
-      ],
-      "fake_headline": "The Retired Teacher Who Quietly Funded 60 Scholarships From Her Garden Stand",
-      "city": "East Honolulu",
-      "source_domain": "midweek.com",
-      "author": "Yu Shing Ting",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_120",
-      "title": "The Portlanders Turning Rescued Food Into Restaurant-Quality Meals",
-      "summary": "Portland's Urban Gleaners rescues food headed for the waste stream and turns it into restaurant-quality meals. Chef Bradley Cohen improvises dishes from whatever lands in the pantry \u2014 like gochujang-braised pork loin \u2014 feeding hungry Portlanders with dignity and flavor.",
-      "extended_summary": "Chef Bradley Cohen stares down a hotel pan of pork loins and a crate of kale, checking dates and digging through the pantry. He lights up when he finds gochujang: \"I always get excited when I find this because it adds umami.\" He decides on the spot to braise the pork in a gochujang-veggie bouillon sauce with buttery macaroni on the side. This isn't Chopped \u2014 it's Urban Gleaners, a 20-year-old Portland nonprofit that rescues food before it hits the waste stream and turns it into restaurant-quality meals for hungry neighbors. \"The problem is not that there's not enough food,\" Cohen says. \"It's just in the wrong places.\"",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [
-        "Humor"
-      ],
-      "source_url": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-      "source_name": "Reasons to be Cheerful",
-      "published_ts": 1795698037000,
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Copy-of-2025-AJ-Meeker-5-scaled.jpg",
+      "source_url": "https://www.pleasantonweekly.com/holiday-fund/2026/12/03/at-sunflower-hill-building-community-goes-beyond-providing-a-place-to-live/",
+      "source_name": "Pleasanton Weekly",
+      "published_ts": 1796372296000,
+      "image_url": "https://www.pleasantonweekly.com/wp-content/uploads/2026/11/IMG_5368-scaled.jpeg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 4,
-      "headline_pull": 4,
+      "headline_pull": 3,
       "read_time_min": 13,
       "image_position": "center",
       "image_scale": 1.0,
@@ -1173,258 +571,380 @@
         "impact_innovation"
       ],
       "section_scores": {
-        "limelight": 5,
         "ai_entrepreneurship": 1,
         "young_achievers": 1,
+        "limelight": 5,
         "impact_innovation": 4
       },
-      "emoji_clue": "\ud83c\udf7d\ufe0f\u267b\ufe0f\ud83d\udc69\u200d\ud83c\udf73\ud83c\udf39",
-      "headline_split": "The Portlanders Turning Rescued Food Into ",
+      "emoji_clue": "\ud83c\udf3b\ud83c\udfe1\ud83e\udd17\ud83c\udf31",
+      "headline_split": "At Sunflower Hill, building community ",
       "fake_endings": [
-        "elaborate sculptures nobody is allowed to eat",
-        "mystery casseroles the neighbors are afraid to try"
+        "means a weekly pie contest judged by residents",
+        "starts with a giant shared garden and a goat"
       ],
-      "fake_headline": "Seattle Chefs Turn Grocery Store Castoffs Into 5,000 Free Gourmet Dinners Each Month",
-      "source_domain": "reasonstobecheerful.world",
-      "author": "Hannah Wallace",
+      "fake_headline": "At a converted motel in Tucson, neighbors turned empty rooms into a free art studio for kids",
+      "city": "Pleasanton",
+      "source_domain": "pleasantonweekly.com",
+      "author": "Jude Strzemp",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_121",
-      "title": "\u2018Seed sisters\u2019 continue to lead recovery of ancient Pawnee corn by growing it in its Nebraska homeland",
-      "summary": "For 23 years, Nebraska growers have been coaxing ancient Pawnee corn varieties back to life in the soil their ancestors were forced from in the 1870s. Now a single ear with rare rose-colored kernels marks a link to a past the Pawnee never let go of.",
-      "extended_summary": "It took 23 years to see that one. Ronnie O'Brien held up an ear of corn with a few rose-colored kernels mixed among the sacred white-and-purple eagle corn, and handed it across her kitchen table to Sonny Howell, president of the Pawnee Seed Preservation Society. For the Pawnee, forcibly removed from Nebraska in the 1870s, corn is history, family, and community all at once \u2014 not just food. O'Brien started the effort to save these ancient varieties in 2003 with a simple request, and the growers have been planting them in their Nebraska homeland ever since.",
-      "category": "Transformation",
+      "id": "batch_20261206_080714__story_020",
+      "title": "Austin, Texas, schools turn solar energy into a learning experience",
+      "summary": "Austin schools are turning rooftops into classrooms: solar panels shade patios, power buildings and save millions \u2014 and students use live energy data as a teaching tool.",
+      "extended_summary": "At 13 Austin schools, students take class on patios shaded by solar panels \u2014 with signs explaining how the energy works and outlets to plug in. More than a dozen schools already have rooftop solar, with a dozen more planned, saving the district millions. 'Every dollar we save in energy costs matters,' says sustainability director Darien Clary. The district even publishes each school's energy data so teachers can turn it into lessons. Sustainability shifts from textbook concept to something students live under every day.",
+      "category": "Discovery",
       "categories": [
-        "Transformation",
+        "Discovery"
+      ],
+      "tones": [],
+      "source_url": "https://yaleclimateconnections.org/2026/12/austin-texas-schools-turn-solar-energy-into-a-learning-experience/",
+      "source_name": "Yale Climate Connections",
+      "published_ts": 1796403540000,
+      "image_url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/120426_solarpanels_1600.jpg?fit=1600%2C900&ssl=1",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "young_achievers": 1,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4,
+        "limelight": 5
+      },
+      "emoji_clue": "\u2600\ufe0f\ud83d\udd0b\ud83c\udfeb\ud83d\udcda",
+      "headline_split": "Austin, Texas, schools turn solar energy ",
+      "fake_endings": [
+        "into a district-wide electric bus fleet",
+        "into the coolest science fair project ever"
+      ],
+      "fake_headline": "A rural Vermont school heats its entire campus with a woodchip boiler built by students",
+      "source_domain": "yaleclimateconnections.org",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_106",
+      "title": "Berkeley firm develops technology to raise ground level of flood-prone areas",
+      "summary": "A Berkeley father-son team has built a robot called Prometheus that pumps a woodchip slurry deep underground to literally raise the ground level of flood-prone areas. It's a novel defense against sea level rise \u2014 moving more volume than a SpaceX rocket, they say.",
+      "extended_summary": "What if, instead of building seawalls, you just raised the ground itself? That's the bet from Berkeley-based Terranova, whose all-terrain robot Prometheus pumps a slurry of finely ground woodchips deep underground with enough force to make the land bulge upward. A laser camera tracks the rise to the millimeter. CEO Laurence Allen says the process moves more volume than a SpaceX Raptor rocket \u2014 and with three robots plus a mother ship, they can lift an acre of flood-prone land. It's a striking new tool as the Bay Area braces for historic king tides.",
+      "category": "Discovery",
+      "categories": [
         "Discovery"
       ],
       "tones": [
-        "Spiritual"
+        "Surprise"
       ],
-      "source_url": "https://flatwaterfreepress.org/seed-sisters-continue-to-lead-recovery-of-ancient-pawnee-corn-by-growing-it-in-its-nebraska-homeland/",
-      "source_name": "Flatwater Free Press",
-      "published_ts": 1795534320000,
-      "image_url": "https://flatwaterfreepress.org/wp-content/uploads/2026/11/2.-New-variety-Ronnie-OBrien-Sonny-Howell2-2-1-scaled.jpg",
+      "source_url": "https://kioncentralcoast.com/news/top-stories/2026/12/03/berkeley-firm-develops-technology-to-raise-ground-level-of-flood-prone-areas/",
+      "source_name": "KION",
+      "published_ts": 1796370483000,
+      "image_url": "https://kioncentralcoast.com/wp-content/uploads/2026/12/5e3f9c4cbbaab458f1dd0754429c2e5c-1.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 4,
       "headline_pull": 3,
-      "read_time_min": 9,
+      "read_time_min": 1,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
         "impact_innovation"
       ],
       "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
         "young_achievers": 2,
+        "ai_entrepreneurship": 2,
+        "limelight": 1,
         "impact_innovation": 4
       },
-      "emoji_clue": "\ud83c\udf3d\ud83d\udc75\ud83d\udc75\ud83c\udf31\ud83c\udfde\ufe0f",
-      "headline_split": "\u2018Seed sisters\u2019 continue to lead recovery of ancient Pawnee corn by ",
+      "emoji_clue": "\ud83c\udf0a\ud83c\udfd7\ufe0f\ud83d\udcc8\ud83c\udfd9\ufe0f",
+      "headline_split": "Berkeley firm develops technology to raise ",
       "fake_endings": [
-        "selling heirloom seeds to collectors across the country",
-        "teaching schoolchildren how to weave corn husk dolls"
+        "the spirits of commuters stuck in Bay Area traffic",
+        "the minimum wage for restaurant workers across California"
       ],
-      "fake_headline": "Two Sisters in Maine Revive 200-Year-Old Apple Orchard Using Grafts From a Single Surviving Tree",
-      "source_domain": "flatwaterfreepress.org",
-      "author": "Lori Potter",
+      "fake_headline": "Oakland Startup Invents Inflatable Barriers to Protect Coastal Homes From Rising Tides",
+      "city": "Monterey County",
+      "source_domain": "kioncentralcoast.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_007",
-      "title": "A Memphis Pastor\u2019s Vision for His Neighborhood Takes Root",
-      "summary": "In a South Memphis food desert, a pastor's micro-farm is changing lives one fresh carrot at a time. Families are learning to cook and eat healthier, and the community is growing stronger.",
-      "extended_summary": "When Cherrese Cooper-Holmes saw her son pull a fresh carrot from the ground at Green Leaf Learning Farm, it changed everything. The family lives in a South Memphis food desert with no full-service grocery stores, but the farm's culinary program introduced them to fresh produce and cooking classes. 'I did not know there was such an amazing difference,' she said. Founded by Rev. Marlon Foster in 2010, the micro-farm is part of a larger vision to revitalize the neighborhood. By addressing food access and teaching skills, it's planting seeds for a healthier, more connected community.",
-      "category": "Transformation",
+      "id": "batch_20261206_080714__story_025",
+      "title": "California Ag in the Classroom Reaches Record 1.5 Million Students in 2026",
+      "summary": "California Ag in the Classroom hit a record 1.5 million students this year \u2014 up 200,000 from last year \u2014 as it marks its 40th anniversary. A shift to regional coordinators working directly with counties and school districts more than doubled its reach in two years, and kids are bringing what they learn home to their parents.",
+      "extended_summary": "A regional outreach model just more than doubled a 40-year-old program's reach in two years. California Agriculture in the Classroom connected with roughly 1.5 million students this year \u2014 200,000 more than last year \u2014 by stationing three coordinators across the state to work directly with counties, school districts, and teachers. The foundation serves pre-K through 12th grade, teaching kids where their food and clothes actually come from. Through programs like Taste and Teach, students sample California-grown commodities, sometimes trying foods for the first time. Executive director Amanda Fletcher says the learning often escapes the classroom entirely: kids go home and tell their parents. Teachers are learning alongside them.",
+      "category": "Discovery",
       "categories": [
+        "Discovery",
         "Transformation"
       ],
       "tones": [],
-      "source_url": "http://capitalbnews.org/south-memphis-farm-food-community/",
-      "source_name": "Capital B News",
-      "published_ts": 1795550400000,
-      "image_url": "https://i0.wp.com/capitalbnews.org/wp-content/uploads/2026/11/IMG_2610-scaled.jpg?fit=2560%2C1707",
+      "source_url": "https://agnetwest.com/california-ag-in-the-classroom-amanda-fletcher-2026/",
+      "source_name": "AgNet West",
+      "published_ts": 1796412600000,
+      "image_url": "https://agnetwest.com/wp-content/uploads/2026/12/Feature-image-106-scaled.png",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 8,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "limelight": 5,
-        "impact_innovation": 3
-      },
-      "emoji_clue": "\u26ea\ud83c\udf31\ud83c\udfd8\ufe0f\ud83d\ude4f",
-      "headline_split": "A Memphis Pastor\u2019s Vision for His Neighborhood ",
-      "fake_endings": [
-        "Inspires a Citywide Volunteer Cleanup Day",
-        "Raises Enough Money to Build a New Sanctuary",
-        "Catches the Eye of a National News Network"
-      ],
-      "fake_headline": "A Nashville Teacher's Dream for Her Students Becomes a Citywide Tutoring Movement",
-      "source_domain": "capitalbnews.org",
-      "author": "HoneyRose Smith",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_024",
-      "title": "Bed for Every Head reaches 100th placement",
-      "summary": "Less than 15 months after launching, Riverstone Community Services placed its 100th bed through Bed For Every Head \u2014 now West Virginia's only program providing complete sleeping arrangements to families in all 55 counties. Founder Titus Swan built it himself after failing to launch a local chapter of an existing org. 'I could have kept waiting, but the need wasn't going anywhere,' he said.",
-      "extended_summary": "Titus Swan spent nearly two months trying to start a local chapter of an existing bed-assistance organization before admitting it wasn't going to work. So he built his own. Less than 15 months after launching Bed For Every Head, Riverstone Community Services placed its 100th bed \u2014 in Wood County, following the 99th in Kanawha County. The program now operates in 19 counties and, since February, has been available statewide, making it West Virginia's only initiative offering complete sleeping arrangements to qualifying families in all 55 counties. 'I could have kept waiting, but the need wasn't going anywhere,' Swan said. 'Here we are, 100 placements later.'",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.newsandsentinel.com/news/community-news/2026/11/__trashed-5/",
-      "source_name": "News and Sentinel",
-      "published_ts": 1795773657000,
-      "image_url": "https://ogden_images.s3.amazonaws.com/www.newsandsentinel.com/images/2026/07/14132449/news_sentintel.png",
-      "display_mode": "text",
-      "display_reason": "no usable image",
-      "image_confidence": "low",
       "visual_affinity": 3,
       "headline_pull": 3,
       "read_time_min": 2,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
-        "young_achievers",
         "impact_innovation"
       ],
       "section_scores": {
-        "limelight": 5,
-        "young_achievers": 3,
-        "ai_entrepreneurship": 1,
-        "impact_innovation": 3
-      },
-      "emoji_clue": "\ud83d\udecf\ufe0f\ud83d\udcaf\ud83c\udf89",
-      "headline_split": "Bed for Every Head reaches ",
-      "fake_endings": [
-        "its fundraising goal ahead of schedule",
-        "a major milestone in its second year"
-      ],
-      "fake_headline": "Pillow for Every Person celebrates 250th delivery to families in need",
-      "city": "Parkersburg",
-      "source_domain": "newsandsentinel.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_039",
-      "title": "Doula Care Aiming to Improve Maternal Health and Wellbeing Grows in NC\u2019s Rural Counties",
-      "summary": "A new doula training program in North Carolina is working to improve maternal health in rural counties, where Black women are disproportionately at risk. The program aims to provide support and reduce stress during pregnancy and childbirth.",
-      "extended_summary": "In North Carolina, Black women are 1.7 times more likely to die from pregnancy-related causes, and the risk is even higher in rural areas. To combat this, N.C. Central University launched a doula training program to bring non-medical support to expecting mothers in underserved communities. Doulas provide continuous care during pregnancy, labor, and postpartum, which research shows can reduce cesarean sections, preterm births, and stress. The program is part of a growing effort to integrate doulas into maternal care and ensure that no woman has to face childbirth alone or afraid.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://www.the74million.org/article/doula-care-aiming-to-improve-maternal-health-and-wellbeing-grows-in-ncs-rural-counties/",
-      "source_name": "the74million.org",
-      "published_ts": 1795653000000,
-      "image_url": "https://www.the74million.org/wp-content/uploads/2026/11/north-carolina-doula-training-825x495.jpg?cb=1042700",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 8,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
         "young_achievers": 1,
-        "limelight": 5,
-        "impact_innovation": 3
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4,
+        "limelight": 5
       },
-      "emoji_clue": "\ud83e\udd30\ud83c\udf3e\ud83c\udfe5\ud83d\udc76",
-      "headline_split": "Doula Care Aiming to Improve Maternal Health and Wellbeing ",
+      "emoji_clue": "\ud83d\ude9c\ud83c\udf4e\ud83c\udf93\ud83d\udcc8",
+      "headline_split": "California Ag in the Classroom Reaches Record ",
       "fake_endings": [
-        "Wins National Award for Rural Innovation",
-        "Expands to Five More States This Year"
+        "Number of Teacher Training Workshops",
+        "Donations From Local Farms"
       ],
-      "fake_headline": "Mobile Dental Clinic Brings Free Care to Children in Appalachia's Remote Hollers",
-      "source_domain": "the74million.org",
-      "author": "Lynn Bonner",
+      "fake_headline": "Texas STEM Program Inspires 2 Million Students With Hands-On Robotics",
+      "city": "Sanger",
+      "source_domain": "agnetwest.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_042",
-      "title": "Expanded on-Island deer processing up and running",
-      "summary": "Martha's Vineyard just opened a multimillion-dollar deer processing facility to fight tick-borne illness on the island. The high-tech trailers can handle 20 to 30 deer a day, and a new nonprofit is also working to expand hunter access to land.",
-      "extended_summary": "Forty deer carcasses waited in line Friday as the first two were skinned and quartered inside a sterile white trailer kept at 39 degrees. That's the new multimillion-dollar deer processing facility on Martha's Vineyard \u2014 built not for venison, but as a weapon against ticks and the diseases they carry. The custom-designed trailers from West Coast company Friesla can process 20 to 30 deer a day, and a new enterprise called Home Ground Inc. is pairing the facility with a program to open more land to hunters. It's public health infrastructure, disguised as a butcher shop.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://www.mvtimes.com/2026/11/24/expanded-on-island-deer-processing-up-and-running/",
-      "source_name": "The Martha's Vineyard Times",
-      "published_ts": 1795569548000,
-      "image_url": "https://www.mvtimes.com/wp-content/uploads/2026/11/Deer.Processing.12-scaled.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 6,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 2,
-        "limelight": 5,
-        "ai_entrepreneurship": 2,
-        "impact_innovation": 3
-      },
-      "emoji_clue": "\ud83e\udd8c\ud83d\udd2a\ud83c\udfdd\ufe0f\ud83d\udce6",
-      "headline_split": "Expanded on-Island deer processing ",
-      "fake_endings": [
-        "draws record crowds to the county fair",
-        "wins national sustainability award"
-      ],
-      "fake_headline": "New Community Cannery Opens on Orcas Island, Letting Residents Preserve Their Own Salmon",
-      "city": "Vineyard Haven",
-      "source_domain": "mvtimes.com",
-      "author": "Hayley Duffy",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_127",
-      "title": "How Brooklyn librarians are training in the science of reading to back NYC schools\u2019 literacy shift",
-      "summary": "About 200 Brooklyn Public Library staffers are training in the science of reading so they can help families find resources that match what kids are learning in NYC classrooms. Other library systems may soon follow.",
-      "extended_summary": "They don't get this in library school. About 200 children's specialists and other staffers at Brooklyn Public Library have spent this fall training in the science of reading \u2014 phonics, phonological awareness, vocabulary, comprehension, fluency \u2014 to support New York City's literacy overhaul. Librarians don't teach reading directly, but they field constant questions from families looking for resources that match their kids' classrooms. The library worked with The Reading Institute, a nonprofit founded by Brooklyn College professor Katie Pace Miles, to adapt a 10-hour training program that's free for NYC public school teachers. It's a quiet but powerful way to back the city's shift \u2014 and other library systems may soon follow.",
+      "id": "batch_20261206_080714__story_029",
+      "title": "Catholic nuns launch $25 million investment fund that puts people before profits",
+      "summary": "Catholic nuns just launched a $25 million investment fund that puts people before profits. Led by economist Elizabeth Garlow, Charism Capital builds on decades of sister-led investing \u2014 from Apartheid divestment in the 1970s to modern impact investing. \"They were impact investors before the term existed.\"",
+      "extended_summary": "Catholic sisters were impact investors before the term existed \u2014 divesting from Apartheid South Africa in the 1970s, buying just enough stock to pressure tobacco companies, and quietly building a moral playbook for how money should behave. Now they're scaling it. Charism Capital, a $25 million fund led by economist Elizabeth Garlow, wants ordinary people to invest the way sisters do. Garlow spent 15 years in community finance wondering whether her work connected to her faith. \"Most people don't know what their 401k is invested in,\" she told Global Sisters Report \u2014 let alone whether it's doing any good. The fund traces its roots to Pope Francis's Economy of Francesco project, launched in 2019.",
       "category": "Transformation",
       "categories": [
         "Transformation",
         "Discovery"
       ],
       "tones": [],
-      "source_url": "https://www.chalkbeat.org/newyork/2026/11/24/brooklyn-public-library-science-of-reading-training-nyc-literacy/",
-      "source_name": "Chalkbeat",
-      "published_ts": 1795560320000,
-      "image_url": "https://www.chalkbeat.org/resizer/v2/A227LXIJCBHDLMHJRKOLTHL54M.jpg?smart=true&auth=01b2f8ce9384b0e442c2b9daa615210451fd6c8f79bfaad23246fd7b46f875d4&width=1200&height=630",
+      "source_url": "https://www.globalsistersreport.org/catholic-nuns-launch-25-million-investment-fund-puts-people-profits",
+      "source_name": "Global Sisters Report",
+      "published_ts": 1796392800000,
+      "image_url": "https://www.globalsistersreport.org/files/styles/facebook_ratio/public/2026-12/Rome%20Workshop%20Charism%20Capital%20web.jpg?h=82f92a78&itok=F3D2sd8M",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 2,
+      "headline_pull": 4,
+      "read_time_min": 5,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 2,
+        "impact_innovation": 4,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83d\ude4f\ud83d\udcb0\u2764\ufe0f\ud83d\udcc8",
+      "headline_split": "Catholic nuns launch $25 million investment fund that puts ",
+      "fake_endings": [
+        "faith-based businesses first",
+        "charitable donations above all"
+      ],
+      "fake_headline": "Retired Teachers Pool Pensions to Launch $10 Million Fund for Local Startups",
+      "source_domain": "globalsistersreport.org",
+      "author": "Dan Stockman",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_045",
+      "title": "Fairgrown Farm, PPS Community Share Program Distributes to Families in Need",
+      "summary": "Fairgrown Farm's Community Share program is bringing fresh, local produce to families in need. Through a partnership with Princeton Public Schools, 100 families received free veggie boxes filled with seasonal fruits and vegetables, complete with recipes.",
+      "extended_summary": "In Princeton, New Jersey, a simple idea is making a big difference: connecting local farms with families who need fresh food. Fairgrown Farm's Community Share program lets families sign up for weekly produce boxes, with 10% of the proceeds going back to local schools. Princeton Public Schools raised over $4,000 through the program and used the credits to distribute free veggie boxes to 100 families in need. The boxes were packed with seasonal favorites like apples, sweet potatoes, butternut squash, and cabbage\u2014and even included recipes. The middle school's Green Team is now creating a recipe book to go with future boxes, turning a food access program into a community-wide learning opportunity. It's a win for local agriculture, schools, and families alike.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.towntopics.com/2026/12/02/fairgrown-farm-pps-community-share-program-distributes-to-families-in-need/",
+      "source_name": "towntopics.com",
+      "published_ts": 1796220620000,
+      "image_url": "https://www.towntopics.com/wp-content/uploads/2025/05/cropped-town-topics-text-4.png",
+      "display_mode": "text",
+      "display_reason": "no usable image",
+      "image_confidence": "low",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 4,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "young_achievers": 1,
+        "limelight": 5,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83e\udd55\ud83d\ude9a\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\ud83c\udf7d\ufe0f",
+      "headline_split": "Fairgrown Farm, PPS Community Share Program Distributes to",
+      "fake_endings": [
+        "local restaurants for a farm-to-table gala",
+        "the mayor's office as a thank-you gift"
+      ],
+      "fake_headline": "Local Bakery Donates 500 Loaves of Bread to Families Affected by Flooding",
+      "city": "Kingston",
+      "source_domain": "towntopics.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_050",
+      "title": "Fire code change could help Tucson open its first micro cabin village for unhoused people",
+      "summary": "Tucson is one step closer to opening its first micro cabin village for unhoused people after the city council moved to amend fire codes. The 10 micro homes will provide transitional housing for women who are domestic violence survivors.",
+      "extended_summary": "For years, the Homing Project has been fighting to build Tucson's first micro cabin village for unhoused people. One of the biggest barriers was a fire code requirement for automatic sprinklers, which would have cost tens of thousands of dollars per cabin. But at a city council study session this week, leadership directed staff to move forward with code amendments that would allow portable fire extinguishers instead. The change clears the way for 10 micro homes on Southern Arizona Land Trust property, funded by private donations and grants. These homes will provide transitional housing for women who are domestic violence survivors. 'It's a slam dunk, and we are very grateful to all the players,' said co-founder J. Kristin Olson-Garewal. It's a major victory for a project that could serve as a model for other cities.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://azluminaria.org/2026/12/02/fire-code-change-could-help-tucson-open-its-first-micro-cabin-village-for-unhoused-people/",
+      "source_name": "AZ Luminaria",
+      "published_ts": 1796260979000,
+      "image_url": "https://azluminaria.org/wp-content/uploads/2024/05/DSCF3395.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 3,
+      "headline_pull": 3,
+      "read_time_min": 9,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "young_achievers": 1,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83c\udfe0\ud83d\udd25\ud83c\udfd8\ufe0f\ud83c\udf35",
+      "headline_split": "Fire code change could help Tucson open its first",
+      "fake_endings": [
+        "fire station staffed entirely by volunteers",
+        "public rooftop garden with fire pits"
+      ],
+      "fake_headline": "New Zoning Rules Allow Portland to Convert Empty Offices into Affordable Apartments",
+      "source_domain": "azluminaria.org",
+      "author": "Yana Kunichoff",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_108",
+      "title": "Free access to period products in CT schools has benefits, study shows",
+      "summary": "Connecticut now requires public schools to provide free period products, and a new study shows the benefits: students who lack access miss school, and missing just one day a month adds up to nearly two weeks of lost instruction a year. Federal funding runs out in December.",
+      "extended_summary": "Missing just one day of school a month adds up to nearly two weeks of lost instruction a year \u2014 and for students who can't afford period products, that's the reality. Connecticut is one of 10 states that fund and require menstrual supplies in public schools, and federal grant money helped The Diaper Bank of Connecticut distribute products to over 550 schools. But that funding dries up in December, and advocates are urging the state to step in. Students resorting to toilet paper, socks or rags face health risks and shame \u2014 the study makes the case that free access is an academic issue, not just a comfort one.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation",
+        "Discovery"
+      ],
+      "tones": [],
+      "source_url": "https://ctmirror.org/2026/12/03/free-access-to-period-products-in-ct-schools-has-benefits-study-shows/",
+      "source_name": "CT Mirror",
+      "published_ts": 1796322600000,
+      "image_url": "https://ctmirror.org/wp-content/uploads/2026/12/AP19052008767444.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 2,
+      "headline_pull": 3,
+      "read_time_min": 4,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "young_achievers": 1,
+        "ai_entrepreneurship": 1,
+        "limelight": 4,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83e\ude78\ud83c\udfeb\ud83d\udcda\u2705",
+      "headline_split": "Free access to period products in CT schools has ",
+      "fake_endings": [
+        "sparked a statewide shortage of hall passes",
+        "led to a surprising jump in cafeteria sales"
+      ],
+      "fake_headline": "Free Breakfast for All Students in Vermont Schools Boosts Attendance, Report Finds",
+      "source_domain": "ctmirror.org",
+      "author": "Sujata Srinivasan | Connecticut Public",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_112",
+      "title": "In Utica, Sipp Culture Builds a Future Artists Don\u2019t Have to Leave Home to Find",
+      "summary": "A building that sat dark for two decades at a main Utica, Mississippi intersection is now Sipp Culture's Main Street Cultural Center \u2014 hosting fish fries, karaoke, farmers markets and quincea\u00f1eras. For co-founder Carlton Turner, lighting up that corner is a signal that the town is moving in a different direction.",
+      "extended_summary": "For 20 years, the corner of Main and White Oak in Utica, Mississippi was a dark spot \u2014 a shuttered NAPA Auto Parts store that residents drove past every day. \"Psychologically, I think it does something to hope,\" says Carlton Turner, who remembered the building from his childhood. Today it's Sipp Culture's Main Street Cultural Center, alive with Friday-night fish fries, karaoke and line dancing, Saturday farmers markets stocked by the group's community farm, and everything from birthday parties to health programming. Even when it's empty, Turner says, you can feel the signal that there's life in the building \u2014 and that Utica may be heading somewhere new.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://nextcity.org/urbanist-news/in-utica-sipp-culture-builds-a-future-artists-dont-have-to-leave-home-to-fi",
+      "source_name": "nextcity.org",
+      "published_ts": 1796320800000,
+      "image_url": "https://nextcity.org/images/daily/_resized/Thriving_Cultures_-_1._2025_Rural_Routes_Design_Lab_Universal_Workshop_photo_by_Allison_Allen.JPG",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 7,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "young_achievers": 1,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83c\udfa8\ud83c\udfe0\ud83c\udf31\u270a",
+      "headline_split": "In Utica, Sipp Culture Builds a Future Artists ",
+      "fake_endings": [
+        "can sell their work at national galleries",
+        "learn to turn vacant lots into community gardens"
+      ],
+      "fake_headline": "In Rural Kentucky, a Former Coal Town Turns an Old School Into a Thriving Arts Center",
+      "source_domain": "nextcity.org",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_055",
+      "title": "Indian-American Teen Bridges the Gap in STEM Education Across the Globe",
+      "summary": "Texas high schooler Aahana Basappa founded Bridge the Gap Robotics to bring hands-on STEM to underserved kids. Since June 2024, it's grown to 33 chapters in 11 countries, reaching 4,000+ children and donating more than 1,590 robotics kits.",
+      "extended_summary": "Aahana Basappa was a high school senior when her nonprofit hit 33 chapters across 11 countries. The Frisco, Texas student founded Bridge the Gap Robotics in June 2024 on a simple belief: money shouldn't stand between a kid and their creativity. The foundation has reached over 4,000 children in 46 schools and donated more than 1,590 STEM kits, powered by a network of young volunteers. Basappa, who sees the world 'in systems and layers,' draws connections between sculpture and circuit board manufacturing \u2014 and she's building a generation of kids who might do the same.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation",
+        "Discovery"
+      ],
+      "tones": [],
+      "source_url": "https://indianamericancommunitynews.com/2026/12/03/indian-american-teen-bridges-the-gap-in-stem-education-across-the-globe/",
+      "source_name": "Indian-American Community News",
+      "published_ts": 1796371901000,
+      "image_url": "https://indianamericancommunitynews.com/wp-content/uploads/2026/12/920965479_3755880564571070_3347052845076214383_n.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
@@ -1435,44 +955,299 @@
       "image_scale": 1.0,
       "sections": [
         "limelight",
+        "young_achievers",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "young_achievers": 5,
+        "ai_entrepreneurship": 2,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83e\uddea\ud83c\udf0d\ud83c\udf93\ud83d\udc69\u200d\ud83d\udd2c",
+      "headline_split": "Indian-American Teen Bridges the Gap in ",
+      "fake_endings": [
+        "competitive chess between rival middle schools",
+        "affordable prom dresses for rural high schools"
+      ],
+      "fake_headline": "16-Year-Old Inventor Builds Solar-Powered Water Filter That Now Serves Three Villages",
+      "source_domain": "indianamericancommunitynews.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_069",
+      "title": "Local mom offers free swim lessons to teach safety, build community for kids through sports",
+      "summary": "After watching drowning after drowning on the nightly news, South Florida mom Erin O'Donnell started United Hands for Children, a free program teaching kids to swim and play sports. Eighteen kids just graduated its first pilot class in Little Havana \u2014 in a state surrounded by water.",
+      "extended_summary": "Erin O'Donnell tried to sign her 6-year-old daughter up for swim lessons and found they were sold out in minutes. Watching drowning after drowning on the nightly news in a state surrounded by water, she kept asking, \"What can I do?\" Then she noticed her local community pool sitting empty on Saturday mornings. So she started United Hands for Children, a free program teaching swimming and sports to South Florida kids. In a Little Havana park, 18 young graduates just celebrated a milestone \u2014 kids who once refused to put their faces in the water now swimming on their own. \"Look at you now!\" O'Donnell told them. The goal is simple: save lives and build community.",
+      "category": "Sports",
+      "categories": [
+        "Sports",
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://wsvn.com/news/7spotlight/miami-nonprofit-teaches-swimming/",
+      "source_name": "WSVN 7News",
+      "published_ts": 1796375588000,
+      "image_url": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/120326-erin-odonnell-swim-classes-little-havana.png",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 3,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4,
+        "young_achievers": 4
+      },
+      "emoji_clue": "\ud83c\udfca\u200d\u2640\ufe0f\ud83d\udc69\u200d\ud83d\udc67\ud83d\udca6\ud83c\udd93",
+      "headline_split": "Local mom offers free swim lessons to teach safety, build community for kids through ",
+      "fake_endings": [
+        "a summer camp that costs $500 a week",
+        "competitive swim meets across the state"
+      ],
+      "fake_headline": "Retired Teacher Gives Free Piano Lessons to 40 Kids in Her Neighborhood Every Saturday",
+      "city": "Miami-Dade County",
+      "source_domain": "wsvn.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_115",
+      "title": "More than a game: How Lifeway\u2019s Darin Clark uses football to champion fatherhood",
+      "summary": "What began 20 years ago with 16 fathers and sons playing flag football has grown into the Father & Son Bowl in Franklin, Tennessee, drawing hundreds of fathers, sons and mentors. For organizer Darin Clark, the football was never the point \u2014 it's about championing fatherhood.",
+      "extended_summary": "Twenty years ago, 16 fathers and sons gathered on a local field for flag football. This year, hundreds showed up in Franklin, Tennessee for the 20th annual Father & Son Bowl. Darin Clark, a design team leader at Lifeway Christian Resources, has spent two decades building the event, but he's clear that football isn't the mission \u2014 championing fatherhood is. Between games, Clark points men toward their heavenly Father and challenges them to lead their families well. It's personal: growing up, his own father struggled to be present, and his faith helped him understand fatherhood differently. Now he's passing that on to his four sons and hundreds of other men.",
+      "category": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "tones": [
+        "Spiritual"
+      ],
+      "source_url": "https://www.brnow.org/news/more-than-a-game-how-lifeways-darin-clark-uses-football-to-champion-fatherhood/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-a-game-how-lifeways-darin-clark-uses-football-to-champion-fatherhood",
+      "source_name": "Biblical Recorder",
+      "published_ts": 1796431161000,
+      "image_url": "https://media.brnow.org/wp-content/uploads/2026/12/04143857/More_than_a_game_How_Lifeways_Darin_Clark_uses_football_to_champion_fatherhood_1025.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 4,
+      "read_time_min": 5,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 2,
+        "impact_innovation": 4,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83c\udfc8\ud83d\udc68\u200d\ud83d\udc67\u200d\ud83d\udc66\ud83d\udcaa\u2764\ufe0f",
+      "headline_split": "More than a game: How Lifeway\u2019s Darin Clark uses football to ",
+      "fake_endings": [
+        "teach kids about nutrition and healthy cooking",
+        "build confidence in young players on and off the field"
+      ],
+      "fake_headline": "How a Retired Teacher Uses Chess to Help At-Risk Kids Master Patience and Strategy",
+      "source_domain": "brnow.org",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_116",
+      "title": "More than tiny homes",
+      "summary": "Behind a fence on North Third Street, one of Occupy Madison's self-governing communities has grown into a thriving village of tiny homes, workshops, gardens and gathering spaces. From the street, you'd never know it's there.",
+      "extended_summary": "From the street, there's little hint of what's behind the fence on North Third Street \u2014 but a thriving village lives there. It's one of Occupy Madison's self-governing communities, built around tiny homes, workshops, gardens and shared gathering spaces tucked away beyond the entrance. Plants spill across the front porch of one home, a small sign of the life residents have cultivated. The story is less about the tiny homes themselves than about what a community can build when people are given stability, dignity and a say in how they live together.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.theonlineclarion.com/top-stories/2026/12/03/more-than-tiny-homes/",
+      "source_name": "The Clarion",
+      "published_ts": 1796339666000,
+      "image_url": "https://www.theonlineclarion.com/wp-content/uploads/2026/12/TinyHousesCMYK.jpg",
+      "display_mode": "text",
+      "display_reason": "headline needs summary support",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 2,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 1,
+        "impact_innovation": 4,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83c\udfe0\ud83d\udd28\ud83c\udf31\ud83e\udd1d",
+      "headline_split": "More than ",
+      "fake_endings": [
+        "a shelter: How one nonprofit is rebuilding lives after disaster",
+        "a meal: The community kitchen feeding a whole town"
+      ],
+      "fake_headline": "More Than a Garden: How a Vacant Lot Became a Neighborhood Gathering Place",
+      "source_domain": "theonlineclarion.com",
+      "author": "Holly Seals",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_118",
+      "title": "Residents form co-op to purchase affordable housing",
+      "summary": "Tenants of six affordable homes on Minneapolis's Nicollet Island got notice their buildings were being sold \u2014 so they formed a cooperative to buy them. The Minneapolis Park and Recreation Board unanimously backed the plan to keep the homes affordable.",
+      "extended_summary": "When 21 tenants across six affordable buildings on Nicollet Island learned their landlord was selling, they didn't wait to see what a buyer might do. They formed a cooperative to purchase the homes themselves. The Minneapolis Park and Recreation Board, which owns the land beneath the buildings as part of a city park, unanimously passed a resolution backing their effort to preserve affordable housing on public land. The arrangement traces back to a 1985 ground lease and 99-year leases designed to keep low-income units in place. \"The privilege of living on Nicollet Island comes with the responsibility of stewardship,\" said resident Prudence Johnson. Now the residents are putting that stewardship into their own hands.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.mynortheaster.com/news/residents-form-co-op-to-purchase-affordable-housing/",
+      "source_name": "mynortheaster.com",
+      "published_ts": 1796158589000,
+      "image_url": "https://www.mynortheaster.com/wp-content/uploads/2026/11/15-17-Maple-Place.png",
+      "display_mode": "text",
+      "display_reason": "no usable image",
+      "image_confidence": "low",
+      "visual_affinity": 3,
+      "headline_pull": 3,
+      "read_time_min": 5,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 1,
+        "limelight": 5,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83c\udfd8\ufe0f\ud83e\udd1d\ud83d\udd11\ud83d\udcb0",
+      "headline_split": "Residents form co-op to ",
+      "fake_endings": [
+        "save their local grocery store from closing",
+        "turn an abandoned school into a community center"
+      ],
+      "fake_headline": "Neighbors Pool Resources to Buy and Reopen Their Beloved Small-Town Diner",
+      "city": "Minneapolis",
+      "source_domain": "mynortheaster.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_121",
+      "title": "The Hands That Heal: Arthur Ashe Institute for Urban Health",
+      "summary": "For 34 years, the Arthur Ashe Institute for Urban Health has been meeting Brooklyn residents where they already are \u2014 including barbershops and salons. By training stylists to share health info and check blood pressure, everyday haircuts become lifesaving conversations.",
+      "extended_summary": "Your barber might be the one who catches your high blood pressure. That's the bet the Arthur Ashe Institute for Urban Health has been making for 34 years \u2014 training hairstylists and barbers in Brooklyn to share health info and even monitor blood pressure in the shops residents already trust. Founded on Ashe's vision of health equity, the Institute tackles hypertension, diabetes, and heart disease by bringing education into familiar neighborhood spaces instead of waiting for people to come to a clinic. 'If we listen to the community, we will get things right,' says CEO Dr. Marilyn Fraser. Culturally relevant cooking classes round out an approach built on trust, not just proximity.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.bkreader.com/featured-news/the-hands-that-heal-arthur-ashe-institute-for-urban-health-13092579",
+      "source_name": "BKReader",
+      "published_ts": 1796424900000,
+      "image_url": "https://www.vmcdn.ca/f/files/bkreader/images/featured-news/arthur-ashe-class-of-2026-3.jpg;w=1200;h=800;mode=crop",
+      "display_mode": "text",
+      "display_reason": "headline needs summary support",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 2,
+      "read_time_min": 3,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
         "impact_innovation"
       ],
       "section_scores": {
         "young_achievers": 1,
         "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "impact_innovation": 3
+        "impact_innovation": 4,
+        "limelight": 5
       },
-      "emoji_clue": "\ud83d\udcda\ud83d\udc69\u200d\ud83c\udfeb\ud83c\udfd9\ufe0f\ud83e\udde0",
-      "headline_split": "How Brooklyn librarians are training in the science of reading to ",
+      "emoji_clue": "\ud83d\ude4c\ud83c\udfe5\ud83c\udf06\ud83d\udc89",
+      "headline_split": "The Hands That Heal: ",
       "fake_endings": [
-        "help parents teach phonics at home",
-        "stock shelves with decodable picture books"
+        "A Retired Surgeon Teaches CPR to 10,000 New Yorkers",
+        "Nurses Who Beat COVID Now Train the Next Generation"
       ],
-      "fake_headline": "How Nashville School Cafeteria Workers Are Learning Spanish to Better Serve New Immigrant Families",
-      "source_domain": "chalkbeat.org",
+      "fake_headline": "Barbershop Owner in Detroit Turns Back Room Into Free Health Clinic for Uninsured Neighbors",
+      "source_domain": "bkreader.com",
+      "author": "Thandi Khumalo",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_128",
-      "title": "How Gardens Aglow helps Boothbay area businesses keep the lights on",
-      "summary": "Gardens Aglow, the holiday light show at Coastal Maine Botanical Gardens, now draws nearly a third of the garden's annual visitors in just six weeks \u2014 and it's keeping Boothbay-area restaurants, inns, and shops busy through the darkest stretch of the year.",
-      "extended_summary": "Ask almost anyone shopping or dining in Boothbay this time of year, and they're probably here for the lights. Now in its 12th season, Gardens Aglow at Coastal Maine Botanical Gardens has become a major economic driver for the Midcoast \u2014 the six-week show accounted for nearly a third of the 327,177 people who visited the 325-acre garden last year, and it's only open Thursday through Sunday evenings. Visitors like Terri and Louis Moore of Massachusetts plan whole trips around it, booking inns and dinner reservations. Recognized by USA Today and the Today Show among the nation's best botanical holiday light shows, it's proof that a light display can keep a whole region's businesses lit through winter.",
-      "category": "Transformation",
+      "id": "batch_20261206_080714__story_122",
+      "title": "The Humble Plug-in Heat Pump Has Arrived in NYC. You Can Thank Public Housing For That.",
+      "summary": "Plug-in heat pump window units \u2014 developed for NYC public housing \u2014 are now available to anyone with an outlet. No wiring upgrades, no construction. Public housing residents tested them for three years, and now the rest of the city can benefit too.",
+      "extended_summary": "A climate-friendly heating upgrade that requires nothing more than a standard electrical outlet is now on the market \u2014 and it started with an experiment in New York City public housing. About five years ago, NYCHA ran a design contest that led Midea and Gradient to build saddle-style heat pump units that straddle windowsills and plug right in, no rewiring or construction needed. Public housing residents tested them over three years, and now anyone with an appliance budget can buy one. Heat pumps are far more efficient than traditional heating and cooling, so wider access could mean lower power bills, comfier old apartments, and a greener city all at once.",
+      "category": "Discovery",
       "categories": [
-        "Transformation"
+        "Discovery"
       ],
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://www.centralmaine.com/2026/11/27/how-gardens-aglow-helps-boothbay-area-businesses-keep-the-lights-on/",
-      "source_name": "Maine Trust for Local News",
-      "published_ts": 1795788000000,
-      "image_url": "https://www.centralmaine.com/wp-content/uploads/sites/2/2026/11/43890398_20261120_BIZ-Gardens-Aglow_12.jpg?w=780",
+      "source_url": "https://www.thecityreporter.nyc/2026/12/04/heat-pump-heat-cooling-apartments-plug-electric/",
+      "source_name": "The City Reporter",
+      "published_ts": 1796396400000,
+      "image_url": "https://www.thecityreporter.nyc/wp-content/uploads/2026/12/120326_woodside_heat_pumps.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 5,
+      "visual_affinity": 3,
+      "headline_pull": 4,
+      "read_time_min": 7,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "young_achievers": 1,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83d\udd0c\u2668\ufe0f\ud83c\udfe2\ud83d\uddfd",
+      "headline_split": "The Humble Plug-in Heat Pump Has Arrived in NYC. ",
+      "fake_endings": [
+        "Tenants Say Their Winter Bills Have Never Been Lower",
+        "Landlords Are Racing to Install Them Before Summer"
+      ],
+      "fake_headline": "Solar Panels on Chicago Public School Roofs Now Power Entire Neighborhood Blocks in Winter",
+      "source_domain": "thecityreporter.nyc",
+      "author": "Samantha Maldonado",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_123",
+      "title": "The Impact of $100,000",
+      "summary": "Impact100 Traverse City just marked 10 years of giving \u2014 over $3 million to local nonprofits, funded by 100+ women each donating $1,000. One grant helped Addiction Treatment Services launch peer recovery coaching before traditional funding caught up.",
+      "extended_summary": "Over $3 million has flowed into northern Michigan nonprofits \u2014 not from a foundation, but from a group of women who each chip in $1,000. Impact100 Traverse City just celebrated 10 years of that model, awarding $100,000 grants that let local organizations take risks bigger funders won't. Addiction Treatment Services used its 2018 grant to expand The PORCH Community Center and build out peer recovery coaching \u2014 an approach that was still new and underfunded at the time. 'Impact100 recognized the value of investing in an innovative approach to recovery support before traditional funding systems had caught up,' says CEO Paula Lipinski. Ten years in, the ripple effects keep compounding.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://northernexpress.com/news/feature/the-impact-of-100000/",
+      "source_name": "northernexpress.com",
+      "published_ts": 1796464800000,
+      "image_url": "https://eyesonly.nyc3.cdn.digitaloceanspaces.com/images/Habitat_for_Humanity.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 3,
       "headline_pull": 3,
       "read_time_min": 8,
       "image_position": "center",
@@ -1481,107 +1256,193 @@
         "impact_innovation"
       ],
       "section_scores": {
-        "young_achievers": 1,
         "ai_entrepreneurship": 1,
-        "impact_innovation": 3,
-        "limelight": 2
+        "young_achievers": 1,
+        "limelight": 5,
+        "impact_innovation": 4
       },
-      "emoji_clue": "\ud83c\udf84\u2728\ud83c\udfea\ud83c\udf32\ud83d\udca1",
-      "headline_split": "How Gardens Aglow helps Boothbay area businesses ",
+      "emoji_clue": "\ud83d\udcb5\ud83d\udcaf\ud83c\udf93\ud83c\udf1f",
+      "headline_split": "The Impact of ",
       "fake_endings": [
-        "attract thousands of summer tourists",
-        "sell out of holiday wreaths by November"
+        "One Teacher's DonorsChoose Campaign on a Whole Town",
+        "A Single Scholarship on Three Generations of Nurses"
       ],
-      "fake_headline": "How a Small-Town Pumpkin Festival Helps Local Farmers Keep Their Barns Open Through Winter",
-      "city": "Augusta",
-      "source_domain": "centralmaine.com",
-      "author": "Kelley Bouchard",
+      "fake_headline": "A $50 Tip Left at a Diner Pays for a Stranger's College Textbooks and Rent",
+      "city": "Traverse City",
+      "source_domain": "northernexpress.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261128_072740__story_074",
-      "title": "How Royce Colley Helps Aspiring Black Builders Secure Projects and Wealth",
-      "summary": "Royce Colley built his first house because someone believed in him before he had a track record. Now, through The Gentleman Builder, he's sharing the blueprint so more Black builders can secure projects, contracts, and wealth.",
-      "extended_summary": "Before Royce Colley could build his first house, someone had to believe he could finish it. Pandian Kumar put up the money for that first home \u2014 and went on to back Colley's first seven. Courtney Hemsley gave him the first loan that let him buy a lot and build on his own. \"Pandian helped me build my first house. Courtney helped me own my first project,\" Colley said. Now, through The Gentleman Builder, he's passing that blueprint forward. The stakes are real: Black-owned construction firms with employees grew 60 percent from 2017 to 2022, yet still made up just 1.7 percent of the industry nationwide.",
+      "id": "batch_20261206_080714__story_076",
+      "title": "This Ohioan is making science more accessible \u2013 one hand-crafted tool at a time",
+      "summary": "Cincinnati's Michael Fricke is making science hands-on \u2014 literally. He crafts wooden scientific tools, including a large periodic table carved with atomic symbols, to make chemistry and other sciences more accessible and tangible for learners.",
+      "extended_summary": "On a November morning in Cincinnati, Michael Fricke was studying a large wooden periodic table \u2014 its pale grain carved with atomic symbols \u2014 that took up nearly an entire booth. The hand-crafted piece is part of his mission to make science more accessible, one tactile tool at a time, turning abstract concepts like the elements into objects people can see and touch. For learners who struggle with textbooks and screens, a carved periodic table isn't just decor \u2014 it's a doorway into chemistry.",
+      "category": "Discovery",
+      "categories": [
+        "Discovery",
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://woub.org/2026/12/03/ohioan-science-accessible-hand-crafted-tool/",
+      "source_name": "WOUB Public Media",
+      "published_ts": 1796347594000,
+      "image_url": "https://woub.org/wp-content/uploads/2026/12/npr.brightspotcdn-6-e1796329316550.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "ai_entrepreneurship": 1,
+        "young_achievers": 4,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83d\udd2c\ud83d\udee0\ufe0f\u267f\ud83e\uddea",
+      "headline_split": "This Ohioan is making science more accessible \u2013 ",
+      "fake_endings": [
+        "by launching a free STEM camp for girls",
+        "through a YouTube channel with 2 million subscribers"
+      ],
+      "fake_headline": "Retired Engineer 3D-Prints Prosthetic Hands for Children in 12 Countries",
+      "city": "Athens County",
+      "source_domain": "woub.org",
+      "author": "Aaron Payne",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_210",
+      "title": "Town\u2019s network of AEDs can turn bystanders into lifesavers",
+      "summary": "Marblehead has roughly one AED for every 75 residents, placed in schools, churches, businesses, and town vehicles through a 20-year Heart Safe Community program. Fire Chief Jason Gilliland wants everyone to know: don't be afraid to use one.",
+      "extended_summary": "There's roughly one AED for every 75 people in Marblehead \u2014 in schools, churches, country clubs, and even town vehicles. It's the result of a 20-year Heart Safe Community program that has trained residents in CPR and defibrillator use. Fire Chief Jason Gilliland's message is simple: 'People should absolutely feel comfortable using an AED in an emergency.' The devices talk users through every step, turning bystanders into lifesavers when seconds count.",
+      "category": "Rescue",
+      "categories": [
+        "Rescue"
+      ],
+      "tones": [],
+      "source_url": "https://marbleheadcurrent.org/2026/12/03/towns-network-of-aeds-can-turn-bystanders-into-lifesavers/",
+      "source_name": "Marblehead Current",
+      "published_ts": 1796335099000,
+      "image_url": "https://marbleheadcurrent.org/wp-content/uploads/2026/12/Gilliland-AED.png",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 3,
+      "headline_pull": 3,
+      "read_time_min": 5,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "young_achievers": 1,
+        "ai_entrepreneurship": 1,
+        "limelight": 5,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\u2764\ufe0f\u200d\ud83e\ude79\u26a1\ud83d\ude91\ud83c\udfd8\ufe0f",
+      "headline_split": "Town\u2019s network of AEDs can turn bystanders into ",
+      "fake_endings": [
+        "certified first responders in minutes",
+        "heroes with just a phone call"
+      ],
+      "fake_headline": "Neighborhood Watch Group in Portland Learns CPR and Saves Three Lives in One Year",
+      "source_domain": "marbleheadcurrent.org",
+      "author": "Leigh Blander",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_211",
+      "title": "\u2018A desert rose\u2019: The managed camp project east of Redmond shows glimpses of progress",
+      "summary": "Lashawna Wolf got sober, moved into a managed camp east of Redmond, and just finished her first shift at Papa Murphy's. Four months in, she and her mom are among the first residents of what organizers call a 'Healing Village' \u2014 and the slow progress is starting to show.",
+      "extended_summary": "After her first shift at Papa Murphy's, Lashawna Wolf looked back on four months that changed everything. She'd been bouncing between temporary spots near Bend and Redmond after addiction treatment, then living on undeveloped land with her mom \u2014 until county workers scouted them as ideal candidates for a new managed camp. Now sober and back with a former employer, Wolf says life has been 'slowly progressing and getting better.' The camp, run by First Light and nicknamed a 'Healing Village,' houses some of the area's most vulnerable residents with a two-year, roughly $600,000 operations budget. Early signs, Wolf says, point to improvement in herself and her neighbors.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
       "tones": [],
-      "source_url": "https://dallasweekly.com/2026/11/building-black-owned-construction-wealth/",
-      "source_name": "Dallas Weekly",
-      "published_ts": 1795649277000,
-      "image_url": "https://dallasweekly.com/wp-content/uploads/2026/11/Class-11-scaled.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
+      "source_url": "https://bendbulletin.com/2026/12/03/a-desert-rose-the-managed-camp-project-east-of-redmond-shows-glimpses-of-progress/",
+      "source_name": "The Bulletin",
+      "published_ts": 1796320800000,
+      "image_url": "https://bendbulletin.com/wp-content/uploads/sites/10/2026/12/rose_01.jpeg",
+      "display_mode": "text",
+      "display_reason": "headline needs summary support",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 8,
+      "headline_pull": 2,
+      "read_time_min": 12,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "limelight": 5,
+        "young_achievers": 2,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\ud83c\udf39\ud83c\udfdc\ufe0f\u26fa\ud83c\udfd7\ufe0f",
+      "headline_split": "\u2018A desert rose\u2019: The managed camp project east of Redmond ",
+      "fake_endings": [
+        "wins a national award for its innovative use of recycled shipping containers",
+        "is now home to more than 200 rescued animals from a nearby sanctuary"
+      ],
+      "fake_headline": "Tiny Coastal Town's Abandoned Lighthouse Reopens as a Free Community Library After 12 Years",
+      "city": "Bend",
+      "source_domain": "bendbulletin.com",
+      "author": "Ian Haupt",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261206_080714__story_059",
+      "title": "\u201cPortPals\u201d to help sooth children with cancer",
+      "summary": "Nursing student Braden Cotton created PortPals \u2014 stuffed animals with a mock mediport on their chests \u2014 so kids with cancer can practice and get comfortable with the real thing. The idea came from watching his fianc\u00e9e go through lymphoma treatment.",
+      "extended_summary": "Each PortPal has a quarter-sized mediport stitched to its chest and a toy Huber needle that attaches and detaches \u2014 so a child with cancer can practice the exact procedure a nurse will perform on them. Braden Cotton, a nursing student at St. Mary's Medical Center for Education, built them after watching his now-fianc\u00e9e Alex Armstrong go through five months of lymphoma treatment at Hoops Family Children's Hospital, then a relapse and a stem cell transplant. Ports sit under the skin and require a needle through it for chemo and other treatments \u2014 frightening and unfamiliar for kids. PortPals turn that into something they can hold, practice on, and understand.",
+      "category": "Discovery",
+      "categories": [
+        "Discovery"
+      ],
+      "tones": [],
+      "source_url": "https://marshallparthenon.com/42790/news/portpals-to-help-sooth-children-with-cancer/",
+      "source_name": "The Parthenon",
+      "published_ts": 1796320812000,
+      "image_url": "https://marshallparthenon.com/wp-content/uploads/2026/12/PortPal-Photo-Courtesy-of-Braden-Cotton.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 5,
+      "headline_pull": 3,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
         "young_achievers",
         "impact_innovation"
       ],
       "section_scores": {
         "ai_entrepreneurship": 1,
         "limelight": 5,
-        "young_achievers": 4,
-        "impact_innovation": 3
+        "young_achievers": 5,
+        "impact_innovation": 4
       },
-      "emoji_clue": "\ud83d\udc77\ud83c\udffe\u200d\u2642\ufe0f\ud83d\udd28\ud83d\udcb0\ud83c\udfd7\ufe0f",
-      "headline_split": "How Royce Colley Helps Aspiring Black Builders ",
+      "emoji_clue": "\ud83e\uddf8\ud83c\udfe5\ud83d\udcbb\ud83c\udf97\ufe0f",
+      "headline_split": "\u201cPortPals\u201d to help sooth children ",
       "fake_endings": [
-        "Pass Their Driver's License Exams on the First Try",
-        "Learn to Play Jazz Trumpet in Weekend Workshops"
+        "who are afraid of the hospital cafeteria food",
+        "during their first trip to the dentist"
       ],
-      "fake_headline": "How a Retired Teacher Helps Rural Women Launch Their Own Solar Installation Businesses",
-      "source_domain": "dallasweekly.com",
-      "author": "Jess Washington",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_129",
-      "title": "How School-Based Health Centers Became a Lifeline for Low-Income Kids in New Orleans",
-      "summary": "Two nurses opened a school health clinic in a trailer outside New Orleans after Katrina \u2014 and more than 80 kids showed up on day one with nails in their feet, no asthma medication, no glasses. Nearly two decades later, school-based health centers are a lifeline for low-income kids across the city.",
-      "extended_summary": "On the clinic's first day, more than 80 kids came through the trailer behind Chalmette High School. \"Nails in their feet, no asthma medication \u2026 no glasses, dental issues,\" nurse Heather Surcouf remembers. \"From there, we stayed busy.\" She and fellow nurse Mae Juan had opened the school-based health center as the area recovered from Hurricane Katrina, and it became a model for the free medical, mental health, and social support clinics that have operated in or alongside New Orleans public schools since the late 1980s. Funded by healthcare organizations, charities, and government, they've served a high-needs population through disasters and the pandemic for nearly 40 years \u2014 a holistic lifeline for students who might otherwise go without care.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://nextcity.org/urbanist-news/how-school-based-health-centers-became-a-lifeline-for-low-income-kids-in-ne",
-      "source_name": "nextcity.org",
-      "published_ts": 1795463940000,
-      "image_url": "https://nextcity.org/images/daily/_resized/20261120-From_post-Katrina_trailers_to_today-0001.JPG",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 14,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "young_achievers": 1,
-        "limelight": 5,
-        "impact_innovation": 3
-      },
-      "emoji_clue": "\ud83c\udfeb\ud83c\udfe5\ud83d\udc67\ud83d\udc66\ud83d\udc89",
-      "headline_split": "How School-Based Health Centers Became a Lifeline for ",
-      "fake_endings": [
-        "rural families without a doctor nearby",
-        "teenagers struggling with sleep and stress"
-      ],
-      "fake_headline": "How Mobile Dental Clinics Are Bringing Free Care to Thousands of Kids in Appalachian Counties",
-      "source_domain": "nextcity.org",
+      "fake_headline": "Volunteers Knit Tiny Caps for NICU Babies So Parents Can Take Them Home as Keepsakes",
+      "city": "Cabell County",
+      "source_domain": "marshallparthenon.com",
+      "author": "Ava Hymes",
       "attribution_checked": true
     }
   ]

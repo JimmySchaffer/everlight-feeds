@@ -1,13 +1,13 @@
 {
-  "batch_id": "batch_20261128_024010",
-  "created_at": "2026-11-28T02:40:10.815527",
-  "story_count": 3,
+  "batch_id": "batch_20261206_034906",
+  "created_at": "2026-12-06T03:49:06.316893",
+  "story_count": 1,
   "stories": [
     {
-      "id": "batch_20261128_072740__story_034",
-      "title": "Could the right AI tool teach students to write better? This Wisconsin high schooler thinks so",
-      "summary": "A Wisconsin high schooler built an AI tool called Tutor Copilot that helps refugee students improve their writing by giving feedback instead of answers. Since launching, it's attracted over 4,000 users from more than 60 countries, proving that AI can be a force for good in education.",
-      "extended_summary": "Taha Nazir, a 17-year-old from Milwaukee, watched the refugee students he tutored struggle with writing\u2014and realized that AI could either do the work for them or teach them how to do it better. So he built Tutor Copilot, a free tool that gives assignment-specific, rubric-based feedback and encourages students to revise their own drafts. Since its public launch in January, it's drawn over 4,000 visitors from more than 60 countries. In a time when many teachers fear AI will make students lazy, Taha's creation is proving the opposite: with the right guidance, technology can actually deepen learning.",
+      "id": "batch_20261206_080714__story_090",
+      "title": "This Miami founder helped track people online. Now he\u2019s building healthcare AI that doesn\u2019t.",
+      "summary": "Richard Braman spent his early career building online tracking tools \u2014 now he's trying to undo that work with MetaCare, a free AI health platform built so patients control their own medical data. No accounts, no identity required, just answers to sensitive health questions.",
+      "extended_summary": "Richard Braman spent the late '90s figuring out how to track people online \u2014 methods he says are still in use today. \"I feel like I kind of committed some wrongs against humanity,\" he told Refresh Miami. \"Now this is somewhat of an attempt to right those wrongs.\" That attempt is MetaCare, a free AI-powered health platform built around one idea: patients should control their own medical information. It grew out of a National Academy of Medicine and CDC hackathon challenge to build an AI for answering questions about STIs \u2014 and Braman realized people asking sensitive medical questions wouldn't want to create an account or reveal their identity. So he built a chatbot that requires neither, now expanded into tools for tracking medications, nutrition, sleep, and records from Epic, Medicare, and the VA.",
       "category": "Discovery",
       "categories": [
         "Discovery"
@@ -15,131 +15,36 @@
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://wausaupilotandreview.com/2026/11/27/could-the-right-ai-tool-teach-students-to-write-better-this-wisconsin-high-schooler-thinks-so/",
-      "source_name": "Wausau Pilot & Review",
-      "published_ts": 1795813200000,
-      "image_url": "https://cdn.wausaupilotandreview.com/wp-content/uploads/2026/11/asse20261117KY-TahaNazir-014-scaled-1.webp",
+      "source_url": "https://refreshmiami.com/news/this-miami-founder-helped-track-people-online-now-hes-building-healthcare-ai-that-doesnt/",
+      "source_name": "Refresh Miami",
+      "published_ts": 1796065200000,
+      "image_url": "https://refreshmiami.com/wp-content/uploads/2026/11/01-Richard-Braman-headshot.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
       "headline_pull": 4,
-      "read_time_min": 6,
+      "read_time_min": 3,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
-        "young_achievers",
-        "ai_entrepreneurship",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 5,
-        "limelight": 5,
-        "ai_entrepreneurship": 5,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83e\udd16\u270d\ufe0f\ud83c\udf92\ud83c\udfeb",
-      "headline_split": "Could the right AI tool teach students to write better? ",
-      "fake_endings": [
-        "A Madison Librarian Says Yes, With One Catch",
-        "Teachers in Green Bay Are Already Testing It"
-      ],
-      "fake_headline": "Could a School Garden Teach Kids to Love Math? This Milwaukee Teacher Thinks So",
-      "source_domain": "wausaupilotandreview.com",
-      "author": "Shereen Siewert",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_076",
-      "title": "Meet the Woman Using AI to Uplift Birmingham Entrepreneurs",
-      "summary": "Naila Jackson has helped more than 1,000 Birmingham entrepreneurs through Network Navigator, a one-stop shop that uses AI to match small business owners with the funding, mentors, and resources they need to grow.",
-      "extended_summary": "More than 1,000 Birmingham entrepreneurs have gotten a lift from Naila Jackson's Network Navigator in just three years. The model is simple: owners create a profile outlining their business stage and top priority \u2014 funding, a mentor, growing customers \u2014 and the platform uses AI to curate tailored options, saving them from sifting through generic search results. Jackson then works alongside them to navigate the choices. Her background in workforce development taught her how one opportunity can change a family's trajectory. Now she's applying that lesson to small business owners, turning big ideas into bigger opportunities \u2014 and making time to be mentored herself along the way.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://styleblueprint.com/everyday/naila-jackson-birmingham-entrepreneurs/",
-      "source_name": "StyleBlueprint",
-      "published_ts": 1795302000000,
-      "image_url": "https://styleblueprint.com/wp-content/uploads/2026/11/SB-FACES-Bham-NailaJackson-Feature-1200x800.jpeg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 8,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "ai_entrepreneurship",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "limelight": 5,
-        "ai_entrepreneurship": 5,
-        "impact_innovation": 3,
-        "young_achievers": 4
-      },
-      "emoji_clue": "\ud83e\udd16\ud83d\udcbc\ud83c\udf06\ud83d\udc69\ud83c\udffe\u200d\ud83d\udcbb",
-      "headline_split": "Meet the Woman Using AI to Uplift ",
-      "fake_endings": [
-        "Retired Librarians in Rural Alabama",
-        "Local Beehives Through Smart Hive Sensors"
-      ],
-      "fake_headline": "Meet the Teen Using Drone Photography to Map Flood Risks in His Louisiana Parish",
-      "city": "Nashville",
-      "source_domain": "styleblueprint.com",
-      "author": "Erin Slay Wilson",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261128_072740__story_093",
-      "title": "Seattle skier vibe-codes \u2018Pow Pow,\u2019 a new snow report app that doesn\u2019t sugarcoat the conditions",
-      "summary": "A Seattle dad got tired of ski resorts inflating their snow reports, so he vibe-coded his own app. Pow Pow rates 200+ resorts on a 1\u20135 'Pow Rating' with brutally honest one-liners about whether it actually dumped \u2014 or your powder day is about to turn to rain.",
-      "extended_summary": "Jeremy Sanford doesn't trust the resorts' snow numbers \u2014 'I feel like they inflate them a little bit' \u2014 so the Microsoft designer built Pow Pow on nights and weekends using vibe coding and Claude. The free app pulls forecasts and mountain sensor data for 200+ resorts from Snoqualmie Pass to Niseko, Japan, then slaps each with a 1\u20135 Pow Rating and a blunt verdict. A 5 means call in sick. For a dad hauling two kids and all the gear up the mountain, that honesty is the whole point.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery"
-      ],
-      "tones": [
-        "Humor"
-      ],
-      "source_url": "https://www.geekwire.com/2026/seattle-skier-vibe-codes-pow-pow-a-new-snow-report-app-that-doesnt-sugarcoat-the-conditions/",
-      "source_name": "GeekWire",
-      "published_ts": 1795815012000,
-      "image_url": "https://cdn.geekwire.com/wp-content/uploads/2026/11/PowPow-app-screens.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 5,
-      "read_time_min": 5,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
         "ai_entrepreneurship"
       ],
       "section_scores": {
-        "ai_entrepreneurship": 4,
-        "young_achievers": 3,
-        "impact_innovation": 2,
-        "limelight": 5
+        "young_achievers": 2,
+        "ai_entrepreneurship": 5,
+        "impact_innovation": 3,
+        "limelight": 1
       },
-      "emoji_clue": "\ud83c\udfbf\u2744\ufe0f\ud83d\udcf1\ud83e\udd16",
-      "headline_split": "Seattle skier vibe-codes \u2018Pow Pow,\u2019 a new snow report app that ",
+      "emoji_clue": "\ud83e\ude7a\ud83e\udd16\ud83d\udd12\ud83d\udca1",
+      "headline_split": "This Miami founder helped track people online. Now he\u2019s building ",
       "fake_endings": [
-        "tracks the best coffee stops on every run",
-        "lets you rate each snowflake out of ten"
+        "a social network for retired teachers",
+        "an app to connect neighbors with volunteers"
       ],
-      "fake_headline": "Portland Cyclist Builds 'Puddle Patrol,' an App That Maps Every Dry Route Through the City After Rain",
-      "source_domain": "geekwire.com",
-      "author": "Kurt Schlosser",
+      "fake_headline": "This former ad executive sold everything to launch a nonprofit teaching kids to code",
+      "source_domain": "refreshmiami.com",
+      "author": "Riley Kaminer",
       "attribution_checked": true
     }
   ]
