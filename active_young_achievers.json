@@ -1,148 +1,192 @@
 {
-  "batch_id": "batch_20261206_034906",
-  "created_at": "2026-12-06T03:49:06.272580",
-  "story_count": 7,
+  "batch_id": "batch_20261213_211311",
+  "created_at": "2026-12-13T21:13:11.999240",
+  "story_count": 14,
   "stories": [
     {
-      "id": "batch_20261206_080714__story_053",
-      "title": "Helping Hands Project: A legacy of service",
-      "summary": "Morgan Bisel learned to knit a hat in sixth grade. Eight years and half a million donated items later, the Helping Hands Project she started has grown from a school assignment into a communitywide mission \u2014 with her brother Hayden now helping lead the charge.",
-      "extended_summary": "Half a million donated items of clothing \u2014 all from a sixth-grade knitting project. Morgan Bisel noticed a homeless camp a few miles from her home in 2018 and realized she'd never known homelessness existed in small towns like hers. She used an independent study class to learn knitting hats for people living outside, then invited friends, then her whole school, then the community. That first year she collected 700 to 800 items. Eight years later, the Helping Hands Project runs winter clothing and summer food drives, and Morgan's younger brother Hayden is right there with her, rolling up sleeves whenever someone needs help.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://bitterrootstar.com/2026/12/helping-hands-project-a-legacy-of-service/?utm_source=rss&utm_medium=rss&utm_campaign=helping-hands-project-a-legacy-of-service",
-      "source_name": "Bitterroot Star",
-      "published_ts": 1796261355000,
-      "image_url": "https://bitterrootstar.com/wp-content/uploads/2026/12/helping-hands-1-e1796243243785.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 6,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "young_achievers": 5,
-        "impact_innovation": 2
-      },
-      "emoji_clue": "\ud83e\udd1d\ud83d\udd27\ud83c\udfd8\ufe0f\u2764\ufe0f",
-      "headline_split": "Helping Hands Project: A legacy of ",
-      "fake_endings": [
-        "free haircuts for every first grader in the district",
-        "planting one million tulips along the highway"
-      ],
-      "fake_headline": "Neighbors Build Wheelchair Ramp in One Weekend for 89-Year-Old Who Missed Her Garden",
-      "city": "Stevensville",
-      "source_domain": "bitterrootstar.com",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261206_080714__story_054",
-      "title": "Ideas We Should Steal 2026: Finding Hope In a \u2026 Phone Booth?",
-      "summary": "At 16, Gloria Umanah planned to end her life. A single moment of hope at a church gathering changed everything \u2014 and 15 years later she's turned old phone booths into Hope Booths, offering three-minute experiences that have boosted hope by 78% in a single encounter.",
-      "extended_summary": "Gloria Umanah had decided to end her life on October 29, 2011. Then a speaker at a church youth gathering looked into the crowd and said the words that saved her: 'You're not alone.' Fifteen years later, she's putting that phrase into old phone booths across the country and the world. Hope Booth runs a three-minute questionnaire offering solace and resources to people struggling with depression or loneliness \u2014 and the results are striking. Surveys show a 78 percent increase in hope after just one encounter, with 56 percent of users going on to take further action. From a moment of despair to a movement built on a single sentence.",
+      "id": "batch_20261214_011502__story_051",
+      "title": "A knish fit for a queen? Meet the 29-year-old giving the old-school Jewish pastry a Gen Z makeover",
+      "summary": "Shelby Kaufman, aka the \"Knish Kueen,\" is on a mission to bring the classic Jewish pastry back to the masses. Her catering business is giving the old-school knish a fresh, Gen Z twist and a whole new life.",
+      "extended_summary": "The security guard at the Upper West Side JCC had no idea who the \"knish queen\" was. Minutes later, 29-year-old Shelby Kaufman appeared in her regalia: a \"knish my ass\" baseball cap and a \"Knish Kueen\" apron. In a commercial kitchen, she pinched dough around dollops of mashed potatoes, sliding a batch of round knishes into the oven. \"It's very meditative,\" she said. Her business, \"Knish Kueen,\" started last year to bring the once-iconic New York food back to the masses after it fell out of fashion. She's not just baking; she's reviving a cultural staple for a new generation.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
       "tones": [
-        "Spiritual",
-        "Surprise"
+        "Humor"
       ],
-      "source_url": "https://thephiladelphiacitizen.org/ideas-we-should-steal-2026-hope-booth/?utm_source=rss&utm_medium=rss&utm_campaign=ideas-we-should-steal-2026-hope-booth",
-      "source_name": "The Philadelphia Citizen",
-      "published_ts": 1796312700000,
-      "image_url": "https://thephiladelphiacitizen.org/wp-content/uploads/2026/12/Hope_Booth_HED.jpg",
+      "source_url": "https://forward.com/culture/867823/knish-kueen-shelby-kaufman/",
+      "source_name": "The Forward",
+      "published_ts": 1797008457000,
+      "image_url": "https://forward.com/wp-content/uploads/2026/12/Untitled-2400-x-1350-px-1.jpg?_t=1797030920",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 4,
       "headline_pull": 4,
-      "read_time_min": 5,
+      "read_time_min": 6,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "limelight",
-        "young_achievers",
-        "impact_innovation"
+        "young_achievers"
       ],
       "section_scores": {
-        "limelight": 5,
+        "young_achievers": 5,
         "ai_entrepreneurship": 1,
-        "impact_innovation": 5,
-        "young_achievers": 5
+        "impact_innovation": 2,
+        "limelight": 2
       },
-      "emoji_clue": "\ud83d\udca1\ud83d\udcde\ud83d\udeaa\ud83c\udf31",
-      "headline_split": "Ideas We Should Steal 2026: Finding Hope In a ",
+      "emoji_clue": "\ud83e\udd5f\ud83d\udc51\ud83d\udcf1\u2728",
+      "headline_split": "A knish fit for a queen? Meet the 29-year-old giving the old-school Jewish pastry",
       "fake_endings": [
-        "community garden planted inside an old bus",
-        "library that lends out tools instead of books"
+        "a permanent spot on the White House state dinner menu",
+        "a Michelin star after a surprise visit from a famous food critic"
       ],
-      "fake_headline": "Small Town Turns Abandoned Train Station Into Free After-School Music Studio",
-      "city": "Philadelphia",
-      "source_domain": "thephiladelphiacitizen.org",
-      "author": "Roxanne Patel Shepelavy",
+      "fake_headline": "Brooklyn Teen Turns Grandmother's Pierogi Recipe Into a Booming Weekend Farmers Market Stand",
+      "city": "New York County",
+      "source_domain": "forward.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261206_080714__story_055",
-      "title": "Indian-American Teen Bridges the Gap in STEM Education Across the Globe",
-      "summary": "Texas high schooler Aahana Basappa founded Bridge the Gap Robotics to bring hands-on STEM to underserved kids. Since June 2024, it's grown to 33 chapters in 11 countries, reaching 4,000+ children and donating more than 1,590 robotics kits.",
-      "extended_summary": "Aahana Basappa was a high school senior when her nonprofit hit 33 chapters across 11 countries. The Frisco, Texas student founded Bridge the Gap Robotics in June 2024 on a simple belief: money shouldn't stand between a kid and their creativity. The foundation has reached over 4,000 children in 46 schools and donated more than 1,590 STEM kits, powered by a network of young volunteers. Basappa, who sees the world 'in systems and layers,' draws connections between sculpture and circuit board manufacturing \u2014 and she's building a generation of kids who might do the same.",
+      "id": "batch_20261214_011502__story_041",
+      "title": "Disabled student paves way for others to Use VEX Robotics",
+      "summary": "Musab Shafiq couldn't join his middle school's VEX Robotics team because the standard controller didn't work with his limited hand mobility. So his teacher reached out to VEX, and the company built an accessibility app that maps the controls to a joystick. Now Musab has mastered it \u2014 and kids worldwide will get to play too.",
+      "extended_summary": "When Musab Shafiq wanted to join his middle school's VEX Robotics team, the controller itself shut him out \u2014 its knobs and buttons were packed too tightly for his limited hand mobility. His teacher, Gabriela McCauley, emailed VEX with a simple question: could they fix that? A year of testing later, Musab is a high school freshman who has mastered a custom accessibility app that maps every button to a joystick-style unit. This week, VEX's vice president flew from Pittsburgh to meet him for the first time and thank him personally. \"Because of you, we're gonna have kids all over the world using this,\" he told him. Musab's smile, by all accounts, lit up the room.",
       "category": "Transformation",
       "categories": [
         "Transformation",
         "Discovery"
       ],
+      "tones": [
+        "Surprise"
+      ],
+      "source_url": "https://www.nbcmiami.com/news/local/disabled-student-paves-way-for-others-to-use-vex-robotics/3899730/",
+      "source_name": "NBC 6 South Florida",
+      "published_ts": 1796992563000,
+      "image_url": "https://media.nbcmiami.com/2026/12/Disabled-student-paves-way-for-others-to-Use-VEX-Robotics.jpg?quality=85&strip=all&resize=1200%2C675",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 3,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "young_achievers"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "young_achievers": 5,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 4
+      },
+      "emoji_clue": "\u267f\ud83e\udd16\ud83c\udfc6\ud83d\udc69\u200d\ud83c\udf93",
+      "headline_split": "Disabled student paves way for others to ",
+      "fake_endings": [
+        "win national spelling bee championship",
+        "attend college tuition-free"
+      ],
+      "fake_headline": "Teen in Wheelchair Designs Adaptive Swing Set So Every Kid at Her Park Can Play",
+      "city": "Miami-Dade County",
+      "source_domain": "nbcmiami.com",
+      "author": "Ari Odzer",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_047",
+      "title": "FULL CIRCLE: The boy who wanted to help is now making a difference",
+      "summary": "As a broke high school senior, Daniel Jones tried to buy clothes for a classmate in need. His vice principal stopped him: \"I'll do it now, and you'll do it later.\" Eight years later, Jones is a school resource officer buying shoes for kids \u2014 working alongside that same vice principal, now a principal.",
+      "extended_summary": "Daniel Jones walked into his vice principal's office as a high school senior with a plan: he was going to buy clothes for a classmate who didn't have much. Jordan Osborn stopped him. \"I'll do it now, and you're going to do it later,\" he said. Jones, one of seven kids who'd worked odd jobs since age 12, never forgot it. Today he's a 25-year-old sheriff's deputy and school resource officer in Klamath County, buying shoes for kids across three schools. And one of the principals he works alongside? Osborn, who teared up recalling him: \"the single most impactful student I've ever had in 17 years.\"",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [
+        "Spiritual"
+      ],
+      "source_url": "https://klamathalerts.com/2026/12/11/full-circle-the-boy-who-wanted-to-help-is-now-making-a-difference/",
+      "source_name": "Klamath Alerts",
+      "published_ts": 1797040730000,
+      "image_url": "https://i0.wp.com/klamathalerts.com/wp-content/uploads/2026/12/3067e39f-8a02-4346-8114-ae36dc64bc2a.jpeg?fit=1200%2C943&ssl=1",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 7,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "limelight": 5,
+        "impact_innovation": 1,
+        "young_achievers": 5
+      },
+      "emoji_clue": "\ud83d\udc66\u2764\ufe0f\ud83d\udd04\ud83c\udf1f",
+      "headline_split": "FULL CIRCLE: The boy who wanted to help ",
+      "fake_endings": [
+        "has now raised a million dollars",
+        "just graduated from medical school"
+      ],
+      "fake_headline": "Girl Who Collected Coats for Classmates Now Runs City's Largest Shelter",
+      "city": "Klamath Falls",
+      "source_domain": "klamathalerts.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_053",
+      "title": "Hockaday Student Brings Alamo Remembrance to Ireland",
+      "summary": "A Texas student's Alamo Letter Society is placing plaques across the state and just unveiled its first international one in Dublin, Ireland. Slone McNutt's project honors the Irish-born defenders of the Alamo.",
+      "extended_summary": "Slone McNutt was just a kid when a trip to the Alamo inspired her to launch the Alamo Letter Society, a nonprofit placing plaques of William B. Travis' \"Victory or Death\" letter in all 254 Texas courthouses. Now a junior at The Hockaday School, McNutt has overseen 44 dedications. But her vision has expanded beyond Texas. The Society's first international plaque was recently unveiled at St. Patrick's Cathedral in Dublin, honoring the Irish-born and Irish-descended defenders who fought at the Alamo. \"The ceremony was deeply moving for everyone,\" she said. McNutt's project is connecting history and heritage across an ocean.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
       "tones": [],
-      "source_url": "https://indianamericancommunitynews.com/2026/12/03/indian-american-teen-bridges-the-gap-in-stem-education-across-the-globe/",
-      "source_name": "Indian-American Community News",
-      "published_ts": 1796371901000,
-      "image_url": "https://indianamericancommunitynews.com/wp-content/uploads/2026/12/920965479_3755880564571070_3347052845076214383_n.jpg",
+      "source_url": "https://www.peoplenewspapers.com/schools/2026/12/hockaday-student-brings-alamo-remembrance-to-ireland/",
+      "source_name": "parkcitiespeople.com",
+      "published_ts": 1796841000000,
+      "image_url": "https://www.peoplenewspapers.com/wp-content/uploads/2026/12/Alamo-Letter-Society-State-of-Texas-Delegation-to-Ireland_courtesy-of-the-McNutt-Family_WEB.webp",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
       "headline_pull": 3,
-      "read_time_min": 5,
+      "read_time_min": 1,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
         "limelight",
-        "young_achievers",
-        "impact_innovation"
+        "young_achievers"
       ],
       "section_scores": {
-        "limelight": 5,
+        "ai_entrepreneurship": 1,
         "young_achievers": 5,
-        "ai_entrepreneurship": 2,
-        "impact_innovation": 4
+        "limelight": 5,
+        "impact_innovation": 2
       },
-      "emoji_clue": "\ud83e\uddea\ud83c\udf0d\ud83c\udf93\ud83d\udc69\u200d\ud83d\udd2c",
-      "headline_split": "Indian-American Teen Bridges the Gap in ",
+      "emoji_clue": "\ud83c\udff0\ud83c\uddee\ud83c\uddea\ud83d\udcdc\ud83c\udf93",
+      "headline_split": "Hockaday Student Brings Alamo Remembrance",
       "fake_endings": [
-        "competitive chess between rival middle schools",
-        "affordable prom dresses for rural high schools"
+        "to a Texas history museum in Dublin",
+        "to a packed auditorium of Irish schoolchildren"
       ],
-      "fake_headline": "16-Year-Old Inventor Builds Solar-Powered Water Filter That Now Serves Three Villages",
-      "source_domain": "indianamericancommunitynews.com",
+      "fake_headline": "Dallas Eighth-Grader Ships Handmade Bluebonnet Seeds to a School Garden in County Cork",
+      "city": "Dallas",
+      "source_domain": "peoplenewspapers.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261206_080714__story_057",
-      "title": "Sticking to passion",
-      "summary": "Kaitee Witke bought a vending machine off Facebook Marketplace on a whim \u2014 then filled it with stickers she taught herself to make. Now the college sophomore runs WitCo. machines in two Wisconsin coffee shops while balancing school and work.",
-      "extended_summary": "Kaitee Witke booked her first event before she'd even officially started her business \u2014 and that was the push she needed. The nontraditional student spent two years figuring out she wanted to own a business, then three more actually going for it. The idea wasn't stickers at first: inspired by a friend, she impulsively bought a vending machine on Facebook Marketplace. She'd never made stickers before, but she learned \u2014 and now WitCo. machines sit in two Wisconsin coffee shops, The SweetSpot Cafe in Whitewater and The Langholf in Fort Atkinson. All while she juggles classes and work as a sophomore.",
+      "id": "batch_20261214_011502__story_056",
+      "title": "Local ventriloquist Rylie Leighann Smith, 11, to open for Darci Lynne",
+      "summary": "11-year-old ventriloquist Rylie Leighann Smith taught herself the craft in just three weeks and now she's opening for AGT winner Darci Lynne. Her whirlwind journey from a childhood dream to the big stage is just beginning.",
+      "extended_summary": "Rylie Leighann Smith has wanted to entertain since she was 3 years old. After receiving her first puppet last Christmas, she taught herself ventriloquism \u2014 including singing \u2014 in just three weeks to prepare for a local talent show. She won the youth division. Now 11, Rylie is set to open for \"America's Got Talent\" winner Darci Lynne during a Christmas tour performance in Ironton, Ohio. It's a whirlwind journey for the young performer, who has already opened three of Darci Lynne's theater shows. For Rylie, these opportunities are memorable steps in a performing journey that began with a childhood dream.",
       "category": "Transformation",
       "categories": [
         "Transformation"
@@ -150,104 +194,58 @@
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://royalpurplenews.com/54064/campus/sticking-to-passion/",
-      "source_name": "Royal Purple",
-      "published_ts": 1796036515000,
-      "image_url": "https://royalpurplenews.com/wp-content/uploads/2026/11/Stickerimage1.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
+      "source_url": "https://www.recordherald.com/2026/12/10/local-ventriloquist-rylie-leighann-smith-11-to-open-for-darci-lynne/",
+      "source_name": "Record Herald",
+      "published_ts": 1796935440000,
+      "image_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA5EAAAQsAQMAAAAy74rZAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAI9JREFUGBntwTEBAAAAwiD7p14Gf2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACnAOP/AAFvHeHeAAAAAElFTkSuQmCC",
+      "display_mode": "text",
+      "display_reason": "no usable image",
+      "image_confidence": "low",
       "visual_affinity": 4,
-      "headline_pull": 3,
-      "read_time_min": 1,
+      "headline_pull": 4,
+      "read_time_min": 2,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
         "young_achievers"
       ],
       "section_scores": {
+        "young_achievers": 5,
         "ai_entrepreneurship": 1,
         "impact_innovation": 1,
-        "young_achievers": 5,
         "limelight": 2
       },
-      "emoji_clue": "\ud83c\udfaf\ud83d\udcaa\ud83e\ude79\ud83c\udf1f",
-      "headline_split": "Sticking to ",
+      "emoji_clue": "\ud83c\udfad\ud83e\uddf8\ud83c\udfa4\ud83c\udf1f",
+      "headline_split": "Local ventriloquist Rylie Leighann Smith, 11, to open",
       "fake_endings": [
-        "a diet of only peanut butter for an entire year",
-        "the same haircut since 1998 pays off"
+        "the National Puppetry Festival in Atlanta",
+        "a sold-out charity gala for children's hospitals"
       ],
-      "fake_headline": "Woman Who Practiced Violin in a Closet for 20 Years Joins City Symphony at 62",
-      "city": "Walworth County",
-      "source_domain": "royalpurplenews.com",
-      "author": "Kassie Baggett",
+      "fake_headline": "Local Magician Theo Ramirez, 9, to Headline the County Fair's Opening Night",
+      "city": "Bloomingburg",
+      "source_domain": "recordherald.com",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261206_080714__story_059",
-      "title": "\u201cPortPals\u201d to help sooth children with cancer",
-      "summary": "Nursing student Braden Cotton created PortPals \u2014 stuffed animals with a mock mediport on their chests \u2014 so kids with cancer can practice and get comfortable with the real thing. The idea came from watching his fianc\u00e9e go through lymphoma treatment.",
-      "extended_summary": "Each PortPal has a quarter-sized mediport stitched to its chest and a toy Huber needle that attaches and detaches \u2014 so a child with cancer can practice the exact procedure a nurse will perform on them. Braden Cotton, a nursing student at St. Mary's Medical Center for Education, built them after watching his now-fianc\u00e9e Alex Armstrong go through five months of lymphoma treatment at Hoops Family Children's Hospital, then a relapse and a stem cell transplant. Ports sit under the skin and require a needle through it for chemo and other treatments \u2014 frightening and unfamiliar for kids. PortPals turn that into something they can hold, practice on, and understand.",
-      "category": "Discovery",
+      "id": "batch_20261214_011502__story_057",
+      "title": "Milwaukee organizer provides prom dresses, food and crisis support to those in need",
+      "summary": "After experiencing homelessness eight or nine times, Jakayla Bridges now provides prom dresses, food, and crisis support to others in Milwaukee. She's turning her past hardship into a lifeline for her community.",
+      "extended_summary": "Jakayla Bridges knows what it means to have nowhere to go. She experienced homelessness before she was old enough to understand it, moving between relatives' houses and sleeping on floors. Now 27, she estimates she's been unhoused eight or nine times. But instead of letting that define her, Bridges has become a community organizer, youth advocate, poet, and entrepreneur. She provides prom dresses, food, and crisis support to those in need in Milwaukee. \"Community is a necessity,\" she says. Her work is a direct response to the instability she faced, turning her past hardship into a lifeline for others.",
+      "category": "Transformation",
       "categories": [
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://marshallparthenon.com/42790/news/portpals-to-help-sooth-children-with-cancer/",
-      "source_name": "The Parthenon",
-      "published_ts": 1796320812000,
-      "image_url": "https://marshallparthenon.com/wp-content/uploads/2026/12/PortPal-Photo-Courtesy-of-Braden-Cotton.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 5,
-      "headline_pull": 3,
-      "read_time_min": 1,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "young_achievers",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "young_achievers": 5,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83e\uddf8\ud83c\udfe5\ud83d\udcbb\ud83c\udf97\ufe0f",
-      "headline_split": "\u201cPortPals\u201d to help sooth children ",
-      "fake_endings": [
-        "who are afraid of the hospital cafeteria food",
-        "during their first trip to the dentist"
-      ],
-      "fake_headline": "Volunteers Knit Tiny Caps for NICU Babies So Parents Can Take Them Home as Keepsakes",
-      "city": "Cabell County",
-      "source_domain": "marshallparthenon.com",
-      "author": "Ava Hymes",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261206_080714__story_065",
-      "title": "Highland Park Bass Team Casts for Conservation Success",
-      "summary": "Fresh off an undefeated season and their first state championship, Highland Park's high school bass fishing team is putting just as much energy into protecting the waters they fish. The anglers installed gravel spawning beds across local ponds and creeks so younger kids can catch bigger fish for years to come.",
-      "extended_summary": "Highland Park High School's bass fishing team just went undefeated and won its first Texas state championship \u2014 and then spent Halloween installing gravel spawning beds in the ponds where they learned to fish. The beds, four to six inches of pea gravel in shallow water, restore nesting habitat that heavy dredging equipment had stripped away. Two went into Exall Lake, one into Curtis Park Pond, with a fourth already done through a team member's Eagle Scout project and a fifth planned. Team captain Miller Rosamond grew up casting at Lakeside and knows the water's never had a strong big-fish population. \"This project is just to increase the number of bass,\" he said, \"and allow for younger anglers to catch bigger fish.\"",
-      "category": "Sports",
-      "categories": [
-        "Sports",
         "Transformation"
       ],
       "tones": [],
-      "source_url": "https://www.peoplenewspapers.com/schools/2026/12/highland-park-bass-team-casts-for-conservation-success/",
-      "source_name": "People Newspapers",
-      "published_ts": 1796409000000,
-      "image_url": "https://www.peoplenewspapers.com/wp-content/uploads/2026/11/Bass-Team-13.webp",
+      "source_url": "https://wisconsinwatch.org/2026/12/milwaukee-community-organizer-helping-others-housing-instability-struggles-prom-dresses-food/",
+      "source_name": "Wisconsin Watch",
+      "published_ts": 1796839200000,
+      "image_url": "https://i0.wp.com/wisconsinwatch.org/wp-content/uploads/2026/12/G84A7223-scaled-1.webp?fit=1200%2C960&quality=100&ssl=1",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 4,
+      "visual_affinity": 3,
       "headline_pull": 3,
-      "read_time_min": 2,
+      "read_time_min": 15,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
@@ -256,42 +254,82 @@
       ],
       "section_scores": {
         "ai_entrepreneurship": 1,
-        "young_achievers": 4,
-        "impact_innovation": 3,
-        "limelight": 5
+        "young_achievers": 5,
+        "limelight": 5,
+        "impact_innovation": 2
       },
-      "emoji_clue": "\ud83c\udfa3\ud83d\udc1f\ud83c\udf0a\u267b\ufe0f",
-      "headline_split": "Highland Park Bass Team Casts for ",
+      "emoji_clue": "\ud83d\udc57\ud83c\udf72\ud83e\udd1d\ud83d\udc97",
+      "headline_split": "Milwaukee organizer provides prom dresses, food and",
       "fake_endings": [
-        "the biggest fish fry in county history",
-        "a new world record in catch-and-release"
+        "free haircuts to every senior at three high schools",
+        "a horse-drawn carriage ride for the whole graduating class"
       ],
-      "fake_headline": "Local Scout Troop Builds 50 Birdhouses to Restore Wetland Habitat After Storm",
-      "city": "Dallas",
-      "source_domain": "peoplenewspapers.com",
+      "fake_headline": "Chicago Volunteer Collects Winter Coats, School Supplies and Bus Passes for New Arrivals",
+      "source_domain": "wisconsinwatch.org",
+      "author": "PrincessSafiya Byers",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261206_080714__story_075",
-      "title": "Student-Built Satellite Deployed From Space Station by Cal Poly Pomona Team",
-      "summary": "A satellite built by Cal Poly Pomona students is now orbiting Earth after deploying from the International Space Station. The CubeSat will relay amateur radio, measure space radiation, and test tech for other universities \u2014 part of an effort to make space research accessible to schools without their own launch programs.",
-      "extended_summary": "A satellite the size of a shoebox, built by Cal Poly Pomona undergrads, is now in orbit after deploying from the International Space Station \u2014 and third-year aerospace student Matt Chang says the whole thing went 'very smooth and very quick.' The CubeSat will relay amateur-radio communications, measure radiation exposure, and test radio technology for the University of Hawaii. It's the sixth launch from the student-run Bronco Space Lab, which leads a national collaboration called PROVES \u2014 an open-source satellite platform that lets universities without spacecraft infrastructure design, test and fly their own missions. NASA selected the Pleiades Five collaboration through its 2024 CubeSat Launch Initiative.",
-      "category": "Discovery",
+      "id": "batch_20261214_011502__story_058",
+      "title": "Oxford Survivor Becomes Teacher, Writes Kids Book, and Comes Back Home to Help Others",
+      "summary": "After surviving the Oxford High School shooting, Emma Trush wasn't sure she could pursue her dream of teaching. Now she's a special education teacher in the same district, helping students heal and thrive.",
+      "extended_summary": "Five years ago, Emma Trush was a senior at Oxford High School when a gunman opened fire, killing four classmates and splitting her life into Before and After. \"Everything felt gray,\" she says. She had planned to become a special education teacher, but the trauma made her doubt she could go through with it. Struggling with PTSD, she couldn't imagine returning to Oxford. Today, however, Trush is a first-year special education teacher in the district. She fought her way back to a profession she loves, won a prestigious award for her undergraduate capstone project, and even wrote a children's book. Her return is a powerful story of resilience and reclaiming her light.",
+      "category": "Transformation",
       "categories": [
-        "Discovery"
+        "Transformation"
       ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://zapinin.com/cal-poly-pomona-student-built-satellite-deployed/",
-      "source_name": "Zapinin",
-      "published_ts": 1796338553000,
-      "image_url": "https://zapinin.com/api/og/en/cal-poly-pomona-student-built-satellite-deployed?v=mx7uvm5b",
+      "tones": [],
+      "source_url": "https://oaklandcounty115.com/2026/12/07/oxford-survivor-becomes-teacher-writes-kids-book-and-comes-back-home-to-help-others/",
+      "source_name": "Oakland County Times",
+      "published_ts": 1796644385000,
+      "image_url": "https://oaklandcounty115.com/wp-content/uploads/2026/12/dec_oxford-shooting-survivor-teacher-retunrs.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
-      "visual_affinity": 4,
+      "visual_affinity": 3,
       "headline_pull": 4,
+      "read_time_min": 13,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 5,
+        "impact_innovation": 2,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83c\udf93\ud83d\udcda\ud83c\udfe1\ud83d\udc9b",
+      "headline_split": "Oxford Survivor Becomes Teacher, Writes Kids Book, and Comes Back Home",
+      "fake_endings": [
+        "to run for mayor of her hometown",
+        "to open a free tutoring center in her old neighborhood"
+      ],
+      "fake_headline": "Cancer Survivor Becomes Nurse, Publishes a Memoir, and Returns to Her Rural Clinic",
+      "source_domain": "oaklandcounty115.com",
+      "author": "Crystal Proxmire",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_059",
+      "title": "Park Street School student uses LEGO to build community",
+      "summary": "After spending a summer in the hospital, 11-year-old Oliver Huffman turned his boredom into a mission. He spearheaded a LEGO drive at his school and delivered over 80 sets to sick kids at Boston Children's.",
+      "extended_summary": "Eleven-year-old Oliver Huffman spent long days at Boston Children's Hospital this summer undergoing multiple surgeries. He got pretty bored. But whenever a friend brought him a LEGO set, \"it would put a huge smile on my face for days!\" So when he returned to school, Oliver spearheaded a LEGO Drive, hoping to collect 50 sets for other kids in the hospital. His classmates and teachers rallied, and on November 19th, Oliver and a few friends returned to Boston Children's \u2014 not as patients, but as donors, hand-delivering more than 80 brand-new LEGO sets. His project turned his own hospital boredom into smiles for others.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://charlestownbridge.com/2026/12/11/park-street-school-student-uses-lego-to-build-community/",
+      "source_name": "charlestownbridge.com",
+      "published_ts": 1796983200000,
+      "image_url": "https://charlestownbridge.com/wp-content/uploads/2020/04/cropped-header.png",
+      "display_mode": "text",
+      "display_reason": "no usable image",
+      "image_confidence": "low",
+      "visual_affinity": 4,
+      "headline_pull": 3,
       "read_time_min": 3,
       "image_position": "center",
       "image_scale": 1.0,
@@ -299,20 +337,277 @@
         "young_achievers"
       ],
       "section_scores": {
+        "limelight": 5,
         "ai_entrepreneurship": 1,
-        "limelight": 2,
-        "impact_innovation": 5,
+        "young_achievers": 5,
+        "impact_innovation": 2
+      },
+      "emoji_clue": "\ud83e\uddf1\ud83c\udfd8\ufe0f\ud83e\udd1d\ud83c\udf08",
+      "headline_split": "Park Street School student uses LEGO to build",
+      "fake_endings": [
+        "a life-size replica of the school library",
+        "a working robot that sorts recycling for the cafeteria"
+      ],
+      "fake_headline": "Maple Grove Student Uses Cardboard to Craft a Miniature Model of Her Whole Town",
+      "city": "Boston",
+      "source_domain": "charlestownbridge.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_060",
+      "title": "Positive people in Pinecrest : Anya Jerome",
+      "summary": "High schooler Anya Jerome started a project to provide menstrual products and education to girls and women in Haiti. Her Care, Her Cycle has already distributed months' worth of supplies to 120 people.",
+      "extended_summary": "Anya Jerome's Silver Knight project, Her Care, Her Cycle, began with a simple idea: make menstrual products and education accessible to girls and women in Haiti. With a team of four friends, she set up collection boxes at several Miami high schools, ultimately gathering 242 boxes of products and raising about $5,000. They distributed three to five months' worth of supplies to around 120 mothers and daughters in Haiti. But Jerome didn't stop there \u2014 she also organized an educational Zoom session in Haitian Creole with a Haitian doctor, allowing women to ask questions. \"Something small at the beginning can grow when people genuinely care about the same goal,\" she says. Her project connects students in Miami with families in Haiti, driven by her own family ties to the country.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://communitynewspapers.com/pinecrest-tribune/positive-people-in-pinecrest-anya-jerome/",
+      "source_name": "Miami\u2019s Community News",
+      "published_ts": 1797090983000,
+      "image_url": "https://communitynewspapers.com/wp-content/uploads/2026/12/anya-jerome-featured-m.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 3,
+      "headline_pull": 3,
+      "read_time_min": 4,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "limelight": 5,
+        "young_achievers": 5,
+        "impact_innovation": 3
+      },
+      "emoji_clue": "\ud83c\udf33\ud83c\udf1e\ud83d\ude4b\u200d\u2640\ufe0f\ud83d\udc9a",
+      "headline_split": "Positive people in Pinecrest :",
+      "fake_endings": [
+        "Marisol Vega, the crossing guard everyone waves to",
+        "the retired couple who planted 300 trees downtown"
+      ],
+      "fake_headline": "Good Neighbors in Glenwood: Marcus Bell",
+      "city": "Aventura",
+      "source_domain": "communitynewspapers.com",
+      "author": "Linda Rodriguez Bernfeld",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_061",
+      "title": "\u2018Where Does That Village Go?\u2019: Springville Mom Builds Support Group for Grieving Utah Mothers",
+      "summary": "After losing her toddler son Carlin to a rare heart condition, Springville mom Ashlee Bills turned her grief into action by building a support group for Utah mothers who've lost children. She's creating the village she once relied on, now for moms navigating the unimaginable.",
+      "extended_summary": "Ashlee Bills knows exactly what it's like to have a village rally around her\u2014and exactly how empty it feels when that village disappears. After her 5-year-old son Carlin died in December 2023 following a lifelong battle with pulmonary vein stenosis, Bills found herself asking the question no parent should have to: where does the village go when your child is gone? Her answer was to build a new one. She's now creating a support group for grieving Utah mothers, turning her own loss into a lifeline for others facing the same devastating road.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://servedaily.com/our-neighbors/where-does-that-village-go-springville-mom-builds-support-group-for-grieving-utah-mothers/",
+      "source_name": "Serve Daily",
+      "published_ts": 1797109250000,
+      "image_url": "https://servedaily.com/wp-content/uploads/2026/12/ashlee-bills-springville-the-village-after-loss-utah.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 4,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 5,
+        "impact_innovation": 2,
+        "limelight": 5
+      },
+      "emoji_clue": "\ud83d\udc69\u200d\ud83d\udc67\ud83d\udc94\ud83c\udf37\ud83c\udfd4\ufe0f",
+      "headline_split": "\u2018Where Does That Village Go?\u2019: Springville Mom Builds Support Group for ",
+      "fake_endings": [
+        "Local Farmers Battling Drought",
+        "Teenagers Learning to Drive"
+      ],
+      "fake_headline": "Retired Teacher in Boise Starts Weekly 'Grief Walks' That Now Draw 200 Strangers Every Sunday",
+      "city": "Springville",
+      "source_domain": "servedaily.com",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_071",
+      "title": "Meet the 8-Year-Old Portland Boy Helping Shelter Dogs, One Christmas Ornament at a Time",
+      "summary": "Eight-year-old Benny Centaricki has turned his love for dogs into a full-blown business, Benny's Ornament Dogzz. He crafts and sells Christmas ornaments, donating all the proceeds to help shelter dogs get the medical and behavioral care they need to find forever homes.",
+      "extended_summary": "Benny Centaricki is only eight, but he's already a seasoned entrepreneur on a mission. Through his business, Benny's Ornament Dogzz, he creates and sells Christmas ornaments, and every dollar goes to the 15/10 Foundation, a nonprofit that helps shelter dogs with medical or behavioral challenges get adopted. He's raised thousands of dollars, sold out his entire inventory this year, and even collaborated with the Portland Pickles. This young Portlander proves you're never too small to make a big difference for animals in need.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.kink.fm/meet-the-8-year-old-portland-boy-helping-shelter-dogs-one-christmas-ornament-at-a-time/",
+      "source_name": "101.9 KINK",
+      "published_ts": 1797015414000,
+      "image_url": "https://picsum.photos/seed/pre_0228/800/600",
+      "display_mode": "text",
+      "display_reason": "no usable image",
+      "image_confidence": "none",
+      "visual_affinity": 4,
+      "headline_pull": 5,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "young_achievers"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 2,
         "young_achievers": 4
       },
-      "emoji_clue": "\ud83d\udef0\ufe0f\ud83c\udf93\ud83d\ude80\ud83c\udf0c",
-      "headline_split": "Student-Built Satellite Deployed From Space Station by ",
+      "emoji_clue": "\ud83c\udf84\ud83d\udc15\ud83e\uddd2\ud83c\udf81",
+      "headline_split": "Meet the 8-Year-Old Portland Boy Helping Shelter Dogs, ",
       "fake_endings": [
-        "NASA Astronauts During a Routine Spacewalk",
-        "A Team of High Schoolers in Rural Texas"
+        "One Lemonade Stand at a Time",
+        "By Reading Them Bedtime Stories Every Night"
       ],
-      "fake_headline": "University of Maine Students Send Weather Balloon to Edge of Space With GoPro",
-      "city": "Perris",
-      "source_domain": "zapinin.com",
+      "fake_headline": "10-Year-Old Nashville Girl Knits 300 Tiny Sweaters for Rescued Greyhounds",
+      "city": "Multnomah County",
+      "source_domain": "kink.fm",
+      "author": "Mitch Elliott",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_076",
+      "title": "UGA organization brings Dudley mural back to life",
+      "summary": "A faded mural in Dudley, Georgia, has been brought back to life by a group of University of Georgia art students. The restored mural, which depicts historic places from the town, now brightens the side of the John Chappell Building and has the community buzzing.",
+      "extended_summary": "The mural on the John Chappell Building in Dudley had faded over two decades, but thanks to three UGA art students, it now pops with color once again. Katie Brannen, Emma Johnson, and Mary Boyett, part of the Color the World Bright group, restored the 2002 artwork that showcases historic local landmarks. 'Man it looks good now,' said Dudley Mayor Jason Locke. 'It stands out.' The best part? It didn't cost the city a dime. The students have restored or created over 150 murals across Georgia, using research and careful paint matching to revive faded treasures. Their work is a gift to the community, free of charge.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://courierheraldtoday.com/uga-organization-brings-dudley-mural-back-to-life/",
+      "source_name": "The Courier Herald",
+      "published_ts": 1797044805000,
+      "image_url": "https://d1ek1nscbn7wy9.cloudfront.net/wp-content/uploads/2026/12/11170408/Dudley-mural_7601-copy-1024x801.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 5,
+      "headline_pull": 4,
+      "read_time_min": 4,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "ai_entrepreneurship": 1,
+        "young_achievers": 4,
+        "impact_innovation": 2
+      },
+      "emoji_clue": "\ud83c\udfa8\ud83e\uddf1\ud83d\udc36\ud83d\uddbc\ufe0f",
+      "headline_split": "UGA organization brings Dudley ",
+      "fake_endings": [
+        "the campus mascot back for a reunion",
+        "a brand-new skate park downtown"
+      ],
+      "fake_headline": "Local Students Restore 1970s Mural of Civil Rights Leader at Athens Library",
+      "city": "Dublin",
+      "source_domain": "courierheraldtoday.com",
+      "author": "Payton Towns III",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_077",
+      "title": "Young Jackson athletes shred in ski film all about female freeriders",
+      "summary": "A new ski film, 'Not a Chick Flick,' features young female freeriders from Jackson Hole, showcasing their skills and empowering the next generation. The film, produced by Girls Into Freeride, aims to break down barriers and create opportunities for girls in the sport.",
+      "extended_summary": "A group of young Jackson Hole skiers are shredding stereotypes in a new film, 'Not a Chick Flick.' The movie follows local pros Madison Rose Ostergren and Veronica Paulsen as they hit the slopes with seven teenage girls, including 15-year-old executive producer Caroline Brokaw. 'When you're skiing with girls, everyone is just pushing themselves in their own way and it doesn't feel like so much pressure,' Brokaw says. The film, part of the Girls Into Freeride initiative, aims to empower young female skiers by increasing visibility and opportunity. It's a celebration of girl power on the mountain, and a push for a more inclusive future in freeride skiing.",
+      "category": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "tones": [],
+      "source_url": "https://buckrail.com/young-jackson-athletes-shred-in-ski-film-all-about-female-freeriders/",
+      "source_name": "Buckrail - Jackson Hole, news",
+      "published_ts": 1797040800000,
+      "image_url": "https://i0.wp.com/buckrail.com/wp-content/uploads/2026/12/Copy-of-webby-1-2.jpg?fit=1920%2C1080&ssl=1",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 5,
+      "headline_pull": 4,
+      "read_time_min": 2,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "limelight": 5,
+        "impact_innovation": 2,
+        "young_achievers": 4
+      },
+      "emoji_clue": "\ud83c\udfbf\ud83d\udc69\u200d\ud83e\uddb0\u26f7\ufe0f\ud83c\udfac",
+      "headline_split": "Young Jackson athletes shred in ski film all about ",
+      "fake_endings": [
+        "the joy of hot cocoa breaks",
+        "learning to fall gracefully"
+      ],
+      "fake_headline": "Teen Snowboarders From Wyoming Star in Documentary Celebrating Adaptive Winter Sports",
+      "source_domain": "buckrail.com",
+      "author": "Monica Stout",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_078",
+      "title": "\u2018Being Heumann\u2019 and the significance of disabled actors playing disabled characters",
+      "summary": "The new film 'Being Heumann' features one of the largest ensembles of actors with disabilities in Hollywood history, marking a significant step toward authentic casting. The movie tells the story of the protests that led to the passing of Section 504 of the Rehabilitation Act.",
+      "extended_summary": "When Charlie Rush-Reese, a blind musical theatre major, saw the casting call for 'Being Heumann,' he recognized a rare opportunity: a chance to play a blind character as a blind actor. The Apple Studios film, directed by Si\u00e2n Heder, boasts one of the largest ensembles of actors with disabilities in Hollywood history. 'It's rare to see movies like this with authentic casting,' Rush-Reese says. 'It was really inspiring and cool to see so many people like me who are disabled on my first big professional project ever.' The film, about the protests that led to Section 504 of the Rehabilitation Act, is a milestone for disability representation in Hollywood.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://columbiachronicle.com/arts-culture/being-heumann-and-the-significance-of-disabled-actors-playing-disabled-characters/",
+      "source_name": "The Columbia Chronicle",
+      "published_ts": 1797050652000,
+      "image_url": "https://columbiachronicle.com/wp-content/uploads/2026/12/APPROVED_Campus_BeingHuemannScreening_ZH2.jpg",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 3,
+      "headline_pull": 4,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 4,
+        "impact_innovation": 2,
+        "limelight": 4
+      },
+      "emoji_clue": "\ud83c\udfad\u267f\ud83d\udcd6\ud83c\udf1f",
+      "headline_split": "\u2018Being Heumann\u2019 and the significance of ",
+      "fake_endings": [
+        "casting famous actors in every role",
+        "performing without any rehearsal at all"
+      ],
+      "fake_headline": "New Play Starring Deaf Actors Sells Out Three Weeks in Chicago",
+      "city": "Cook County",
+      "source_domain": "columbiachronicle.com",
+      "author": "Jubilee Becker-Hall",
       "attribution_checked": true
     }
   ]

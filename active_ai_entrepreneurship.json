@@ -1,13 +1,13 @@
 {
-  "batch_id": "batch_20261206_034906",
-  "created_at": "2026-12-06T03:49:06.316893",
-  "story_count": 1,
+  "batch_id": "batch_20261213_211312",
+  "created_at": "2026-12-13T21:13:12.041562",
+  "story_count": 2,
   "stories": [
     {
-      "id": "batch_20261206_080714__story_090",
-      "title": "This Miami founder helped track people online. Now he\u2019s building healthcare AI that doesn\u2019t.",
-      "summary": "Richard Braman spent his early career building online tracking tools \u2014 now he's trying to undo that work with MetaCare, a free AI health platform built so patients control their own medical data. No accounts, no identity required, just answers to sensitive health questions.",
-      "extended_summary": "Richard Braman spent the late '90s figuring out how to track people online \u2014 methods he says are still in use today. \"I feel like I kind of committed some wrongs against humanity,\" he told Refresh Miami. \"Now this is somewhat of an attempt to right those wrongs.\" That attempt is MetaCare, a free AI-powered health platform built around one idea: patients should control their own medical information. It grew out of a National Academy of Medicine and CDC hackathon challenge to build an AI for answering questions about STIs \u2014 and Braman realized people asking sensitive medical questions wouldn't want to create an account or reveal their identity. So he built a chatbot that requires neither, now expanded into tools for tracking medications, nutrition, sleep, and records from Epic, Medicare, and the VA.",
+      "id": "batch_20261214_011502__story_062",
+      "title": "A Place Online for Human Connection",
+      "summary": "Vaughn Micciche built a social media app called Wepinion to help people crowdsource life decisions\u2014without writing a single line of code. Using AI to do the programming, he launched the platform and raised $500K, proving you don't need to be a coder to build the next big thing.",
+      "extended_summary": "From a steel Quonset hut in Pittsfield, Vaughn Micciche is building something that could change how the world makes decisions\u2014and he did it without writing a single line of code. His app, Wepinion, lets people crowdsource opinions on everything from what to eat for dinner to major life choices. Instead of hiring a team of programmers, Micciche issued 30,000 instructions to AI tools to bring his vision to life. The platform launched this year and just closed a $500,000 funding round, proving that the barrier to entry for tech innovation is lower than ever.",
       "category": "Discovery",
       "categories": [
         "Discovery"
@@ -15,36 +15,81 @@
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://refreshmiami.com/news/this-miami-founder-helped-track-people-online-now-hes-building-healthcare-ai-that-doesnt/",
-      "source_name": "Refresh Miami",
-      "published_ts": 1796065200000,
-      "image_url": "https://refreshmiami.com/wp-content/uploads/2026/11/01-Richard-Braman-headshot.jpg",
+      "source_url": "https://www.ourherald.com/articles/building-a-place-for-human-connection/",
+      "source_name": "The White River Valley Herald",
+      "published_ts": 1796918400000,
+      "image_url": "https://www.ourherald.com/wp-content/uploads/images/2026-12-10/4p1.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 3,
+      "headline_pull": 3,
+      "read_time_min": 9,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
         "ai_entrepreneurship"
       ],
       "section_scores": {
-        "young_achievers": 2,
         "ai_entrepreneurship": 5,
-        "impact_innovation": 3,
-        "limelight": 1
+        "young_achievers": 4,
+        "impact_innovation": 2,
+        "limelight": 4
       },
-      "emoji_clue": "\ud83e\ude7a\ud83e\udd16\ud83d\udd12\ud83d\udca1",
-      "headline_split": "This Miami founder helped track people online. Now he\u2019s building ",
+      "emoji_clue": "\ud83d\udcbb\ud83e\udd1d\ud83c\udf0d\ud83d\udcac",
+      "headline_split": "A Place Online for ",
       "fake_endings": [
-        "a social network for retired teachers",
-        "an app to connect neighbors with volunteers"
+        "Finding Your Next Favorite Recipe",
+        "Learning to Play the Banjo"
       ],
-      "fake_headline": "This former ad executive sold everything to launch a nonprofit teaching kids to code",
-      "source_domain": "refreshmiami.com",
-      "author": "Riley Kaminer",
+      "fake_headline": "After Losing Her Hearing, a Nashville Songwriter Launches a Sign-Language Choir That Sells Out Its First Show",
+      "city": "Randolph",
+      "source_domain": "ourherald.com",
+      "author": "Tim Calabro",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261214_011502__story_095",
+      "title": "Now we will all build",
+      "summary": "Planet Detroit founder Nina Ignaczak used AI-assisted coding to turn a four-hour newsletter task into 30 minutes \u2014 and now she's building tools that help readers take action on the news. She's part of a wave of small-newsroom 'builders' reshaping journalism from the ground up.",
+      "extended_summary": "It started with a single number on her website \u2014 Detroit's current air quality rating. From there, Planet Detroit founder Nina Ignaczak taught herself AI-assisted coding and built a tool that cut her newsletter production from four hours to thirty minutes. Now she's expanding her Civic Action Toolbox, which shows readers how to write lawmakers or attend public meetings, so other newsrooms can use it too. As publisher, editor, and the only technical person on her five-person staff, Ignaczak represents a new kind of journalist \u2014 one who doesn't need an IT department to build something her community needs.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation",
+        "Discovery"
+      ],
+      "tones": [],
+      "source_url": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
+      "source_name": "Nieman Lab",
+      "published_ts": 1796948313000,
+      "image_url": "https://www.niemanlab.org/images/Burt-summit-mugshot-1536x1205.jpeg",
+      "display_mode": "text",
+      "display_reason": "headline needs summary support",
+      "image_confidence": "high",
+      "visual_affinity": 2,
+      "headline_pull": 2,
+      "read_time_min": 4,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "ai_entrepreneurship",
+        "impact_innovation"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 5,
+        "impact_innovation": 4,
+        "young_achievers": 2,
+        "limelight": 2
+      },
+      "emoji_clue": "\ud83c\udfd7\ufe0f\ud83e\udd1d\ud83c\udf31\ud83c\udfd8\ufe0f",
+      "headline_split": "Now we will all ",
+      "fake_endings": [
+        "come together to help our neighbors",
+        "celebrate the start of a new season"
+      ],
+      "fake_headline": "Neighbors in Ohio Plant 500 Trees to Create a Community Orchard for Future Generations",
+      "source_domain": "niemanlab.org",
+      "author": "Burt Herman",
       "attribution_checked": true
     }
   ]
