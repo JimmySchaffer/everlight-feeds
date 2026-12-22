@@ -1,95 +1,52 @@
 {
-  "batch_id": "batch_20261213_211312",
-  "created_at": "2026-12-13T21:13:12.041562",
-  "story_count": 2,
+  "batch_id": "batch_20261222_110929",
+  "created_at": "2026-12-22T11:09:29.309402",
+  "story_count": 1,
   "stories": [
     {
-      "id": "batch_20261214_011502__story_062",
-      "title": "A Place Online for Human Connection",
-      "summary": "Vaughn Micciche built a social media app called Wepinion to help people crowdsource life decisions\u2014without writing a single line of code. Using AI to do the programming, he launched the platform and raised $500K, proving you don't need to be a coder to build the next big thing.",
-      "extended_summary": "From a steel Quonset hut in Pittsfield, Vaughn Micciche is building something that could change how the world makes decisions\u2014and he did it without writing a single line of code. His app, Wepinion, lets people crowdsource opinions on everything from what to eat for dinner to major life choices. Instead of hiring a team of programmers, Micciche issued 30,000 instructions to AI tools to bring his vision to life. The platform launched this year and just closed a $500,000 funding round, proving that the barrier to entry for tech innovation is lower than ever.",
+      "id": "batch_20261222_012348__story_051",
+      "title": "Grambling State students built an AI assistant to help navigate college \u2014 then won $10k at the Nexus Technology Cup",
+      "summary": "Four Grambling State computer science students built Aeero, an AI assistant that helps college students study, find internships, and stay on top of deadlines. It already has 700+ users across 50 schools \u2014 and it just won them $10,000 at the Nexus Technology Cup.",
+      "extended_summary": "One in three college students has thought about dropping out, and 85% already use AI \u2014 so four Grambling State students built the tool they wished existed. Aeero connects to a student's Google Drive and Canvas to help them study, land internships, and keep up with deadlines, and it already has more than 700 users across 50 schools. That real-world traction is what blew the judges away at the Nexus Technology Cup in Baton Rouge, where David Nintang, Favour Umejesi, Epaphras Akinola, and Foster Oppong took home the $10,000 first-place prize. As one judge put it: this wasn't just a prototype \u2014 it was a product with real users and real data.",
       "category": "Discovery",
       "categories": [
-        "Discovery"
+        "Discovery",
+        "Transformation"
       ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://www.ourherald.com/articles/building-a-place-for-human-connection/",
-      "source_name": "The White River Valley Herald",
-      "published_ts": 1796918400000,
-      "image_url": "https://www.ourherald.com/wp-content/uploads/images/2026-12-10/4p1.jpg",
+      "tones": [],
+      "source_url": "https://technical.ly/workforce/grambling-and-ulm-students-top-nexus-technology-cup/",
+      "source_name": "Technical.ly",
+      "published_ts": 1797869700000,
+      "image_url": "https://technically-wpengine.s3.us-east-1.amazonaws.com/technically/wp-content/uploads/2026/12/nexus-tech-cup-college-aeero-check-scaled.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 9,
+      "headline_pull": 4,
+      "read_time_min": 7,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "ai_entrepreneurship"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 5,
-        "young_achievers": 4,
-        "impact_innovation": 2,
-        "limelight": 4
-      },
-      "emoji_clue": "\ud83d\udcbb\ud83e\udd1d\ud83c\udf0d\ud83d\udcac",
-      "headline_split": "A Place Online for ",
-      "fake_endings": [
-        "Finding Your Next Favorite Recipe",
-        "Learning to Play the Banjo"
-      ],
-      "fake_headline": "After Losing Her Hearing, a Nashville Songwriter Launches a Sign-Language Choir That Sells Out Its First Show",
-      "city": "Randolph",
-      "source_domain": "ourherald.com",
-      "author": "Tim Calabro",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261214_011502__story_095",
-      "title": "Now we will all build",
-      "summary": "Planet Detroit founder Nina Ignaczak used AI-assisted coding to turn a four-hour newsletter task into 30 minutes \u2014 and now she's building tools that help readers take action on the news. She's part of a wave of small-newsroom 'builders' reshaping journalism from the ground up.",
-      "extended_summary": "It started with a single number on her website \u2014 Detroit's current air quality rating. From there, Planet Detroit founder Nina Ignaczak taught herself AI-assisted coding and built a tool that cut her newsletter production from four hours to thirty minutes. Now she's expanding her Civic Action Toolbox, which shows readers how to write lawmakers or attend public meetings, so other newsrooms can use it too. As publisher, editor, and the only technical person on her five-person staff, Ignaczak represents a new kind of journalist \u2014 one who doesn't need an IT department to build something her community needs.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation",
-        "Discovery"
-      ],
-      "tones": [],
-      "source_url": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
-      "source_name": "Nieman Lab",
-      "published_ts": 1796948313000,
-      "image_url": "https://www.niemanlab.org/images/Burt-summit-mugshot-1536x1205.jpeg",
-      "display_mode": "text",
-      "display_reason": "headline needs summary support",
-      "image_confidence": "high",
-      "visual_affinity": 2,
-      "headline_pull": 2,
-      "read_time_min": 4,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
+        "limelight",
+        "young_achievers",
         "ai_entrepreneurship",
         "impact_innovation"
       ],
       "section_scores": {
+        "young_achievers": 5,
         "ai_entrepreneurship": 5,
-        "impact_innovation": 4,
-        "young_achievers": 2,
-        "limelight": 2
+        "limelight": 5,
+        "impact_innovation": 4
       },
-      "emoji_clue": "\ud83c\udfd7\ufe0f\ud83e\udd1d\ud83c\udf31\ud83c\udfd8\ufe0f",
-      "headline_split": "Now we will all ",
+      "emoji_clue": "\ud83c\udf93\ud83e\udd16\ud83c\udfc6\ud83d\udcb5",
+      "headline_split": "Grambling State students built an AI assistant to help navigate college \u2014 then won ",
       "fake_endings": [
-        "come together to help our neighbors",
-        "celebrate the start of a new season"
+        "a national hackathon with their app",
+        "a $25,000 grant for their startup"
       ],
-      "fake_headline": "Neighbors in Ohio Plant 500 Trees to Create a Community Orchard for Future Generations",
-      "source_domain": "niemanlab.org",
-      "author": "Burt Herman",
+      "fake_headline": "High School Robotics Team Builds Prosthetic Hand for Classmate, Wins State Science Fair",
+      "source_domain": "technical.ly",
+      "author": "Jorja Ethridge",
       "attribution_checked": true
     }
   ]
