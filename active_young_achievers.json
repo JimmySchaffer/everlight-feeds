@@ -1,157 +1,68 @@
 {
-  "batch_id": "batch_20261222_110929",
-  "created_at": "2026-12-22T11:09:29.266032",
-  "story_count": 7,
+  "batch_id": "batch_20261230_224955",
+  "created_at": "2026-12-30T22:49:55.288573",
+  "story_count": 8,
   "stories": [
     {
-      "id": "batch_20261222_012348__story_015",
-      "title": "After years of work, Pittsfield high schoolers hold open house for Habitat for Humanity-built home",
-      "summary": "Taconic High School students in Pittsfield spent nearly two years building a house from the ground up for Central Berkshire Habitat for Humanity \u2014 and this week they held the open house. 'We built this house. It's going to be here forever,' said junior Zameal Martinez. Some students thought carpentry class meant birdhouses. Now they've built a home.",
-      "extended_summary": "Two years ago it was just wood and a foundation. This week, Taconic High School students stood in front of 37 Curtis Terrace in Pittsfield and held an open house for a home they built from the ground up for Central Berkshire Habitat for Humanity. 'There's a lot of built-up emotions,' junior Zameal Martinez told WAMC. 'We built this house. It's going to be here forever.' Classmate Jesse Mercier never imagined carpentry class would take him offsite \u2014 he figured they'd be building birdhouses. Instead, the Career and Technical Education students learned real skills and handed a family a front door.",
-      "category": "Transformation",
-      "categories": [
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://www.wamc.org/news/2026-12-18/after-years-of-work-pittsfield-high-schoolers-hold-open-house-for-habitat-for-humanity-built-home",
-      "source_name": "WAMC",
-      "published_ts": 1797633041000,
-      "image_url": "https://npr.brightspotcdn.com/dims4/default/9e0c4eb/2147483647/strip/true/crop/4000x2100+0+553/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Ff4%2F6019a32947a58e139a5b0818eb82%2F1000109724.jpg",
-      "display_mode": "image",
-      "display_reason": "medium image but highly visual story",
-      "image_confidence": "medium",
-      "visual_affinity": 4,
-      "headline_pull": 4,
-      "read_time_min": 5,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "ai_entrepreneurship": 1,
-        "limelight": 5,
-        "young_achievers": 5,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83d\udd28\ud83c\udfe0\ud83c\udf93\ud83d\udc77",
-      "headline_split": "After years of work, Pittsfield high schoolers hold open house for ",
-      "fake_endings": [
-        "a new community garden they built from scratch",
-        "a renovated library wing they designed themselves"
-      ],
-      "fake_headline": "Students in Maine Build Tiny Homes for Homeless Veterans as Part of Shop Class",
-      "city": "Albany County",
-      "source_domain": "wamc.org",
-      "author": "Josh Landes",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261222_012348__story_051",
-      "title": "Grambling State students built an AI assistant to help navigate college \u2014 then won $10k at the Nexus Technology Cup",
-      "summary": "Four Grambling State computer science students built Aeero, an AI assistant that helps college students study, find internships, and stay on top of deadlines. It already has 700+ users across 50 schools \u2014 and it just won them $10,000 at the Nexus Technology Cup.",
-      "extended_summary": "One in three college students has thought about dropping out, and 85% already use AI \u2014 so four Grambling State students built the tool they wished existed. Aeero connects to a student's Google Drive and Canvas to help them study, land internships, and keep up with deadlines, and it already has more than 700 users across 50 schools. That real-world traction is what blew the judges away at the Nexus Technology Cup in Baton Rouge, where David Nintang, Favour Umejesi, Epaphras Akinola, and Foster Oppong took home the $10,000 first-place prize. As one judge put it: this wasn't just a prototype \u2014 it was a product with real users and real data.",
-      "category": "Discovery",
-      "categories": [
-        "Discovery",
-        "Transformation"
-      ],
-      "tones": [],
-      "source_url": "https://technical.ly/workforce/grambling-and-ulm-students-top-nexus-technology-cup/",
-      "source_name": "Technical.ly",
-      "published_ts": 1797869700000,
-      "image_url": "https://technically-wpengine.s3.us-east-1.amazonaws.com/technically/wp-content/uploads/2026/12/nexus-tech-cup-college-aeero-check-scaled.jpg",
-      "display_mode": "image",
-      "display_reason": "strong image and headline",
-      "image_confidence": "high",
-      "visual_affinity": 3,
-      "headline_pull": 4,
-      "read_time_min": 7,
-      "image_position": "center",
-      "image_scale": 1.0,
-      "sections": [
-        "limelight",
-        "young_achievers",
-        "ai_entrepreneurship",
-        "impact_innovation"
-      ],
-      "section_scores": {
-        "young_achievers": 5,
-        "ai_entrepreneurship": 5,
-        "limelight": 5,
-        "impact_innovation": 4
-      },
-      "emoji_clue": "\ud83c\udf93\ud83e\udd16\ud83c\udfc6\ud83d\udcb5",
-      "headline_split": "Grambling State students built an AI assistant to help navigate college \u2014 then won ",
-      "fake_endings": [
-        "a national hackathon with their app",
-        "a $25,000 grant for their startup"
-      ],
-      "fake_headline": "High School Robotics Team Builds Prosthetic Hand for Classmate, Wins State Science Fair",
-      "source_domain": "technical.ly",
-      "author": "Jorja Ethridge",
-      "attribution_checked": true
-    },
-    {
-      "id": "batch_20261222_012348__story_052",
-      "title": "How to Turn Eco-Anxiety Into Eco-Action With Sage Lenier",
-      "summary": "At 19, Sage Lenier designed UC Berkeley's largest student-led class ever \u2014 a course on climate solutions instead of doom. Now she's taking that curriculum global through her nonprofit, helping Gen Z turn eco-anxiety into action.",
-      "extended_summary": "Sage Lenier was 19 when she designed UC Berkeley's \"Solutions for a Sustainable & Just Future\" course \u2014 and it became the largest student-led class in the school's history. Her radical idea? Shift climate education away from doomsday narratives and toward systemic change, circular economies, and practical solutions. Now she's scaling that mission worldwide through her youth-led nonprofit, Sustainable & Just Future, bringing accessible, solutions-oriented curricula to schools everywhere. Her work earned her recognition as one of TIME Magazine's Next Generation Leaders. In this conversation, she makes the case that positive thinking can be radical \u2014 and that Gen Z's climate anxiety is fuel waiting to be turned into action.",
+      "id": "batch_20261231_014810__story_006",
+      "title": "A Maryland teenager helped schools tackle food waste",
+      "summary": "At 12, Kareena Gupta decided she wanted to help the environment but had no idea how. She landed on cafeteria food waste, pitched a composting program to her middle school administration, and won. Years later, her work with nonprofit Compostology has helped 18 other schools in her county do the same.",
+      "extended_summary": "Kareena Gupta was 12 when she decided she wanted to help the planet \u2014 and had no clue where to start. So she picked something every middle schooler knows: cafeteria food waste. She researched composting companies, worked out the logistics, and pitched her administration with a slideshow. It took a while, but they approved it. Then she kept going, joining youth nonprofit Compostology, which has since helped 18 other schools in Montgomery County launch composting programs. Now she advises other young people who want to cut food waste, sharing resources so nobody has to reinvent the wheel.",
       "category": "Transformation",
       "categories": [
         "Transformation",
         "Discovery"
       ],
-      "tones": [
-        "Spiritual"
-      ],
-      "source_url": "https://bluedotliving.com/how-to-turn-eco-anxiety-into-eco-action-with-sage-lenier/",
-      "source_name": "Bluedot Living",
-      "published_ts": 1797303290000,
-      "image_url": "https://bluedotliving.com/wp-content/uploads/2026/12/sage-lenier-imagine-if.png",
+      "tones": [],
+      "source_url": "https://yaleclimateconnections.org/2026/12/a-maryland-teenager-helped-schools-tackle-food-waste/",
+      "source_name": "Yale Climate Connections",
+      "published_ts": 1798131540000,
+      "image_url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/122426_compost_1600.jpg?fit=1600%2C900&ssl=1",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 3,
-      "headline_pull": 3,
-      "read_time_min": 35,
+      "headline_pull": 4,
+      "read_time_min": 1,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "young_achievers"
+        "limelight",
+        "young_achievers",
+        "impact_innovation"
       ],
       "section_scores": {
+        "limelight": 5,
         "ai_entrepreneurship": 1,
         "young_achievers": 5,
-        "impact_innovation": 4,
-        "limelight": 2
+        "impact_innovation": 5
       },
-      "emoji_clue": "\ud83c\udf0d\ud83d\ude30\u27a1\ufe0f\ud83c\udf31\ud83d\udcaa",
-      "headline_split": "How to Turn Eco-Anxiety Into ",
+      "emoji_clue": "\ud83e\uddd1\u200d\ud83c\udf93\ud83c\udf4e\u267b\ufe0f\ud83c\udfeb",
+      "headline_split": "A Maryland teenager helped schools tackle ",
       "fake_endings": [
-        "Climate Hope With Simple Daily Habits",
-        "Positive Change With Community Projects"
+        "bullying with a peer mentoring program",
+        "screen time with a new recess initiative"
       ],
-      "fake_headline": "How to Turn Financial Stress Into Savings With Budget Coach Maya Chen",
-      "source_domain": "bluedotliving.com",
+      "fake_headline": "A California student launched a recycling program that now serves 20 schools",
+      "source_domain": "yaleclimateconnections.org",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261222_012348__story_054",
-      "title": "Rapper comehelpglo once needed ACCESS, now he\u2019s returning the favor",
-      "summary": "Rapper comehelpglo was 15 when ACCESS Ashland helped his family get back on their feet. Now he's throwing a holiday fundraiser for the same organization \u2014 and donations topped $10,000 within the first hour.",
-      "extended_summary": "Within the first hour of his holiday fundraiser, donations surpassed $10,000 \u2014 and rapper comehelpglo promised to match it, then match again. It's his way of saying thank you to ACCESS Ashland, the shelter services organization that helped his family when he was 15. Back then, he and his single mom were struggling financially; ACCESS moved them into an apartment and helped them get back on their feet. \"At that time, we were desperate, so I'm forever grateful for this place,\" he said. Now the breakout rapper is collecting cleaning supplies, hygiene products, and toys for families in the same situation he once was \u2014 and giving back everything he can.",
+      "id": "batch_20261231_014810__story_051",
+      "title": "An Ambler student launched his own real-world mystery game at famous historical sites. He says business is growing",
+      "summary": "Elliott Myers, a 16-year-old from Ambler, turned a family trip idea into Escape the Park \u2014 a real-world scavenger hunt played in your phone's browser at historic sites like Valley Forge and Gettysburg. With 30+ bookings and growing, the teen has built an actual business out of a 'cool idea.'",
+      "extended_summary": "Halfway through a family trip in Vermont, 16-year-old Elliott Myers had a thought: this could work at Valley Forge. That afternoon he started brainstorming, and by late March he'd launched Escape the Park \u2014 a self-guided outdoor mystery game played in your phone's browser at historic parks, no app or guide needed. 'Think escape room, but outdoors,' he says. The first booking sold in July; 30 more have followed, and December's surprising turnout proved it's a year-round thing. Now live in Valley Forge, Gettysburg, Old City Philly, DC, and Salem, it's a real business built from a single afternoon of brainstorming.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
-      "tones": [],
-      "source_url": "https://www.ashlandsource.com/2026/12/20/rapper-comehelpglo-once-needed-access-now-hes-returning-the-favor/",
-      "source_name": "Ashland Source",
-      "published_ts": 1797778800000,
-      "image_url": "https://www.ashlandsource.com/wp-content/uploads/2026/12/IMG_8838-scaled.jpg",
+      "tones": [
+        "Surprise"
+      ],
+      "source_url": "https://aroundambler.com/a-germantown-academy-student-launched-his-own-real-world-mystery-game-at-famous-historical-sites-he-says-business-is-booming/",
+      "source_name": "Around Ambler",
+      "published_ts": 1798143417000,
+      "image_url": "https://aroundambler.com/wp-content/uploads/2026/12/myers.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
@@ -164,39 +75,128 @@
         "young_achievers"
       ],
       "section_scores": {
-        "limelight": 5,
+        "young_achievers": 5,
         "ai_entrepreneurship": 1,
         "impact_innovation": 2,
-        "young_achievers": 5
+        "limelight": 2
       },
-      "emoji_clue": "\ud83c\udfa4\ud83d\ude4f\ud83d\udd04\u2764\ufe0f",
-      "headline_split": "Rapper comehelpglo once needed ACCESS, now he\u2019s ",
+      "emoji_clue": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\uddfa\ufe0f\ud83c\udfdb\ufe0f\ud83d\udcc8",
+      "headline_split": "An Ambler student launched his own real-world mystery game at famous historical sites. He says ",
       "fake_endings": [
-        "giving back to his community",
-        "helping others get access"
+        "the game has already been picked up by a national museum network",
+        "he plans to expand to international landmarks next summer"
       ],
-      "fake_headline": "Country Singer Lila Mae Once Relied on Food Banks, Now She\u2019s Funding a New Pantry",
-      "source_domain": "ashlandsource.com",
-      "author": "Abby Hiday",
+      "fake_headline": "Teen Baker Sells 10,000 Loaves From Her Grandma's Secret Sourdough Recipe",
+      "source_domain": "aroundambler.com",
+      "author": "Ryan Genova",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261222_012348__story_055",
-      "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
-      "summary": "After beating a rare cancer at 12, Jude Baker was offered a Make-A-Wish. He used it to feed and supply more than 300 people experiencing homelessness in his Georgia town \u2014 and wouldn't eat until everyone in line had been served.",
-      "extended_summary": "Jude Baker could have wished for anything. Instead, the 14-year-old from Summerville, Georgia \u2014 who beat Ewing sarcoma at 12 \u2014 used his Make-A-Wish to feed and supply more than 300 people experiencing homelessness. During his many hospital trips, he'd noticed people on the streets, and it stuck with him. So backpacks were packed, sleeping bags collected, and hot meals prepared for anyone who needed one. Baker had one rule that day: he wouldn't eat until everyone in line had been served. \"Jude came up with this on his own,\" said a Make-A-Wish coordinator. \"He never had a backup wish.\" This fall, Make-A-Wish America named him a recipient of its national award for his selflessness.",
+      "id": "batch_20261231_014810__story_052",
+      "title": "Author who visited all 856 Minnesota communities returning for library tour",
+      "summary": "Seth Varner spent 2025 visiting all 856 incorporated communities in Minnesota, turning a pandemic-era 'something-out-of-nothing summer' into a book and a 13-stop library tour. What started as a way to get out of the house became a statewide adventure.",
+      "extended_summary": "At 20, stuck at home during pandemic restrictions, Seth Varner decided it was 'time to make a something-out-of-nothing summer' \u2014 so he set out to visit every incorporated community in Nebraska. That project drew 25,000 followers and TV coverage, and it snowballed into something bigger: in 2025 he traveled to all 856 incorporated communities in Minnesota. The result is 'Wandermore in Minnesota,' published in November, and now a five-day, 13-stop library tour across southwest Minnesota in January, full of photographs, local history, and roadside attractions. What began as a way to get out of the house became a statewide love letter.",
       "category": "Transformation",
       "categories": [
         "Transformation",
-        "Rescue"
+        "Discovery"
       ],
       "tones": [
         "Surprise"
       ],
-      "source_url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
-      "source_name": "Good News Network",
-      "published_ts": 1797383957000,
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jude-Baker-courtesy-of-Lacey-Gireath-Kevin-Godfrey-GoFundMe-.webp",
+      "source_url": "https://www.dglobe.com/news/local/author-who-visited-all-856-minnesota-communities-returning-for-library-tour",
+      "source_name": "Worthington Globe",
+      "published_ts": 1798664400000,
+      "image_url": "https://cdn.forumcomm.com/dims4/default/364c54e/2147483647/strip/true/crop/1440x1080+0+0/resize/1421x1066!/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2F64%2F91%2F4fdf32d241f48b8963970f9097ca%2Fseth-and-eliese-with-wandermore-books.jpg",
+      "display_mode": "text",
+      "display_reason": "medium image not worth the space",
+      "image_confidence": "medium",
+      "visual_affinity": 3,
+      "headline_pull": 4,
+      "read_time_min": 1,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "ai_entrepreneurship": 1,
+        "young_achievers": 5,
+        "impact_innovation": 1,
+        "limelight": 3
+      },
+      "emoji_clue": "\ud83d\udcda\ud83d\ude97\ud83d\uddfa\ufe0f\ud83c\udfeb",
+      "headline_split": "Author who visited all 856 Minnesota communities ",
+      "fake_endings": [
+        "is writing a memoir about the state's smallest towns",
+        "has been named Minnesota's official literary ambassador"
+      ],
+      "fake_headline": "Retired Mail Carrier Walks Every Street in His Hometown to Raise Money for Library",
+      "city": "Worthington",
+      "source_domain": "dglobe.com",
+      "author": "Mikayla Pozorski",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261231_014810__story_053",
+      "title": "California hobbyist 3D-prints a fancy sports car from scratch",
+      "summary": "Kevin Kuehn, a 27-year-old biomedical engineer in San Jose, spent two years designing and 3D-printing an electric sports car from scratch \u2014 600+ parts, a Mazda Miata skeleton, a Nissan Leaf motor, and somehow fully road legal. It looks like something out of a comic book.",
+      "extended_summary": "More than 600 parts, printed at home on a 3D printer any hobbyist can buy online, and somehow the result is road legal and fully insured. Kevin Kuehn, a 27-year-old biomedical engineer in San Jose, spent two years designing and building an electric sports car from scratch around the skeleton of a Mazda Miata, powered by a Nissan Leaf motor. It weighs under 2,000 pounds, accelerates like a motorcycle, and looks like something out of a comic book. Kuehn got his first 3D printer in middle school and has been building increasingly ambitious things ever since \u2014 including his own CNC milling machine in high school. 'It's really not a practical car,' he admits.",
+      "category": "Discovery",
+      "categories": [
+        "Discovery",
+        "Transformation"
+      ],
+      "tones": [
+        "Surprise"
+      ],
+      "source_url": "https://www.popsci.com/technology/3d-print-street-legal-sports-car-california/",
+      "source_name": "Popular Science",
+      "published_ts": 1798578180000,
+      "image_url": "https://www.popsci.com/wp-content/uploads/2026/12/3D-printed-car-LEAD.png?quality=85&w=1200",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 5,
+      "headline_pull": 4,
+      "read_time_min": 8,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "young_achievers"
+      ],
+      "section_scores": {
+        "limelight": 1,
+        "ai_entrepreneurship": 1,
+        "young_achievers": 5,
+        "impact_innovation": 1
+      },
+      "emoji_clue": "\ud83d\udda8\ufe0f\ud83c\udfce\ufe0f\ud83d\udd27\ud83d\ude32",
+      "headline_split": "California hobbyist 3D-prints ",
+      "fake_endings": [
+        "a full-scale replica of a vintage airplane for his backyard",
+        "a working robot butler that serves him breakfast every morning"
+      ],
+      "fake_headline": "Ohio Grandfather Builds Working Ferris Wheel in His Backyard for Grandkids",
+      "source_domain": "popsci.com",
+      "author": "Mack DeGeurin",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261231_014810__story_054",
+      "title": "Confident and brave: A limb difference has made no difference in Ryder Kisak\u2019s rise to karate glory",
+      "summary": "Ryder Kisak, 8, was born without his arm \u2014 and just became a Pennsylvania state karate champion in the 12-and-under division. His dad has been developing prosthetics for him in their garage, and Ryder keeps competing at the highest level for his age.",
+      "extended_summary": "Ryder Kisak was born without his arm, and by 8 he's a Pennsylvania state karate champion. He started at 2 with Nursery Ninjas, took a break for asthma, and came back at 4 hooked on karate. Last November he won the 12-and-under division, earning the most points in the state through the Pennsylvania Karate Rating Association. 'He's highly motivated, and he wants to be like everybody else,' says his dad, Dean, who stays by his side at every event and has been developing prosthetics for Ryder in their garage with help from Shriners Children's. His mom, Amanda, puts it simply: they looked for something that wouldn't be extra challenging, and ended up in something that is \u2014 and he's thriving anyway.",
+      "category": "Sports",
+      "categories": [
+        "Sports",
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.pghcitypaper.com/arts-entertainment-2/sports/ryder-kisak-state-karate-champion-despite-disability/",
+      "source_name": "Pittsburgh City Paper",
+      "published_ts": 1798642800000,
+      "image_url": "https://media.pghcitypaper.com/rag/2026/12/17103522-9a2c/121726_RyderWebFINAL-1.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
@@ -209,111 +209,147 @@
         "young_achievers"
       ],
       "section_scores": {
-        "young_achievers": 5,
-        "limelight": 5,
         "ai_entrepreneurship": 1,
-        "impact_innovation": 2
+        "young_achievers": 5,
+        "impact_innovation": 1,
+        "limelight": 3
       },
-      "emoji_clue": "\ud83c\udf97\ufe0f\ud83c\udfe0\ud83c\udf81\ud83d\udcab",
-      "headline_split": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, ",
+      "emoji_clue": "\ud83e\udd4b\ud83e\uddbe\ud83c\udfc6\ud83d\udc66",
+      "headline_split": "Confident and brave: A limb difference has made ",
       "fake_endings": [
-        "Sparking a Wave of Donations",
-        "Encouraging Friends to Volunteer"
+        "him a role model for young athletes across the state",
+        "his coaches rethink how they train every student"
       ],
-      "fake_headline": "Young Heart Transplant Recipient Donates Birthday Gifts to Children\u2019s Hospital",
-      "source_domain": "goodnewsnetwork.org",
-      "author": "Daniel Kuhn",
+      "fake_headline": "Teen With Down Syndrome Becomes First Certified Lifeguard at Her Local Pool",
+      "city": "East Pittsburgh",
+      "source_domain": "pghcitypaper.com",
+      "author": "Mars Johnson",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261222_012348__story_058",
-      "title": "Morgan State Awards Pre-Admission To 10-Year-Old Donator",
-      "summary": "Xavier Leonard started donating 20% of his allowance to Morgan State University at age 8. Now 10, he's the school's youngest donor \u2014 and the president just showed up at his house with a pre-admission letter, nearly a decade early.",
-      "extended_summary": "Xavier Leonard is 10 years old, and he already has a letter of pre-admission to Morgan State University \u2014 nearly a decade before he'd actually enroll. The Baltimore fifth grader started donating about 20% of his allowance to the school at age 8, after attending its STEM summer camp inspired him. That generosity made him the university's youngest donor, and earlier this month, President David K. Wilson and Vice President Kara Turner surprised him at home with the letter and university merch. Xavier even donated a $100 check from his savings to the school's \"All Paws In\" campaign. He credits his mom and late grandfather for teaching him the importance of kindness and education.",
-      "category": "Transformation",
+      "id": "batch_20261231_014810__story_034",
+      "title": "Father and son\u2019s video game about a flightless pigeon takes flight",
+      "summary": "Nine-year-old Logan Saunders sketched out a video game about a flightless pigeon on a quest to rescue his kidnapped parents \u2014 then he and his dad actually built it. \"Pigeon's Mission\" is now on the App Store and Steam, with a Kickstarter that raised over $23,000.",
+      "extended_summary": "Archie the pigeon can't fly \u2014 but he's got special powers, a villain called Crazy Guy to defeat, and parents to rescue. The game is the brainchild of 9-year-old Logan Saunders, who came up with the idea three years ago and drew every character and level himself. His dad John, who runs an indie studio, helped bring it to life. \"I wanted people to be able to enjoy it and have fun with my ideas,\" Logan says. A Kickstarter raised over $23,000 from 250+ backers, and the finished game has no ads and no in-app purchases.",
+      "category": "Discovery",
       "categories": [
+        "Discovery",
         "Transformation"
       ],
       "tones": [
-        "Surprise",
         "Humor"
       ],
-      "source_url": "https://rnbcincy.com/1599563/morgan-state-pre-admission-10-year-old-donate-allowance-xavier/",
-      "source_name": "100.3",
-      "published_ts": 1797561900000,
-      "image_url": "https://blackamericaweb.com/wp-content/uploads/sites/10/2026/12/17975425273927.jpg?quality=80&strip=all&w=724&crop=0,0,100,483px",
+      "source_url": "https://refreshmiami.com/news/father-and-sons-video-game-about-a-flightless-pigeon-takes-flight/",
+      "source_name": "Refresh Miami",
+      "published_ts": 1798500600000,
+      "image_url": "https://refreshmiami.com/wp-content/uploads/2026/12/new-pigeons.jpg",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 4,
-      "headline_pull": 5,
-      "read_time_min": 3,
+      "headline_pull": 4,
+      "read_time_min": 4,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
         "young_achievers"
       ],
       "section_scores": {
-        "limelight": 5,
         "ai_entrepreneurship": 1,
+        "young_achievers": 5,
         "impact_innovation": 1,
-        "young_achievers": 4
+        "limelight": 5
       },
-      "emoji_clue": "\ud83c\udf93\ud83d\udc66\ud83d\udc9d\ud83d\udcdc",
-      "headline_split": "Morgan State Awards Pre-Admission To ",
-      "fake_endings": [
-        "Young Philanthropist Who Raised $5,000",
-        "Local Elementary Student"
-      ],
-      "fake_headline": "Howard University Grants Full Scholarship to 12-Year-Old Author",
-      "city": "Hamilton County",
-      "source_domain": "rnbcincy.com",
-      "author": "Old School 100.3",
+      "emoji_clue": "\ud83c\udfae\ud83d\udc26\ud83d\udeab\ud83d\udd4a\ufe0f",
+      "fake_headline": "Mother-Daughter Duo's Board Game About a Lost Sock Sells 50,000 Copies in First Month",
+      "source_domain": "refreshmiami.com",
+      "author": "Caitlin Granfield",
       "attribution_checked": true
     },
     {
-      "id": "batch_20261222_012348__story_060",
-      "title": "When Princeton students ditched their iPhones for a month",
-      "summary": "After a solar eclipse brought everyone at Princeton onto the same lawn, two students wondered why that feeling was so rare. Their fix: 30 students ditched their iPhones for flip phones for a month \u2014 and rediscovered the community right in front of them.",
-      "extended_summary": "It started with a solar eclipse. In April 2024, everyone at Princeton \u2014 students and professors alike \u2014 gathered on Cannon Green to watch the moon pass over the sun, and for one moment, nobody was on their phone. Kyler Zhou and Nicholas Manetas wondered why that feeling of shared presence was so rare. Their solution: flip phones. They found a company called \"dumb\" offering devices for $20 plus a small monthly fee, and 30 Princeton students signed up to trade their iPhones for a month. \"When you're on your smartphone, you're so immersed in this parasocial world of the internet, and you don't appreciate the community you have outside of your phone,\" Zhou said. The experiment ended with 30 students ordering flip phones of their own.",
+      "id": "batch_20261231_014810__story_043",
+      "title": "GENESEE COUNTY/Tee Time for Toys delivers toys to Golisano Children\u2019s Hospital",
+      "summary": "Teigan Desautels started fundraising at age 9 after watching a YouTube video. Now 13, she's just made her fifth annual Christmas delivery to Golisano Children's Hospital in Buffalo \u2014 this year bringing $2,754 worth of toys, raised through her Tee Time for Toys golf tournament. The other half of the $6,000 she raised went to the Salvation Army Toy Drive back home.",
+      "extended_summary": "Teigan Desautels was nine years old when a YouTube video about someone donating to kids with cancer sparked an idea: she could do that too. Five years later, the Batavia Middle School eighth grader has turned that impulse into an annual tradition. This Christmas, she delivered $2,754 worth of toys to Golisano Children's Hospital in Buffalo \u2014 funded by her Tee Time for Toys golf tournament, which raised $6,000 this summer. The other half went to the Salvation Army Toy Drive in Batavia. \"It makes me feel really good about myself, and I like helping the kids in the hospital actually feel Christmas spirit,\" she says. Not bad for a project that started with a kid and a screen.",
       "category": "Transformation",
       "categories": [
         "Transformation"
       ],
-      "tones": [
-        "Surprise"
-      ],
-      "source_url": "https://www.dailyprincetonian.com/article/2026/12/princeton-features-profiles-students-month-offline-with-flip-phone",
-      "source_name": "The Princetonian",
-      "published_ts": 1797848897000,
-      "image_url": "https://snworksceo.imgix.net/pri/03414a4c-9725-4892-8952-58677d978333.sized-1000x1000.png?w=800&h=600",
+      "tones": [],
+      "source_url": "https://videonewsservice.net/index.php/2026/12/29/genesee-county-tee-time-for-toys-delivers-toys-to-golisano-childrens-hospital/",
+      "source_name": "Video News Service",
+      "published_ts": 1798600759000,
+      "image_url": "https://i0.wp.com/videonewsservice.net/wp-content/uploads/2026/12/Business-Suite_creation_1652270123316284.jpg?fit=1200%2C900&ssl=1",
       "display_mode": "image",
       "display_reason": "strong image and headline",
       "image_confidence": "high",
       "visual_affinity": 4,
-      "headline_pull": 5,
-      "read_time_min": 11,
+      "headline_pull": 3,
+      "read_time_min": 4,
       "image_position": "center",
       "image_scale": 1.0,
       "sections": [
-        "young_achievers",
-        "impact_innovation"
+        "limelight",
+        "young_achievers"
       ],
       "section_scores": {
+        "limelight": 5,
+        "young_achievers": 5,
         "ai_entrepreneurship": 1,
-        "impact_innovation": 4,
-        "limelight": 4,
-        "young_achievers": 4
+        "impact_innovation": 2
       },
-      "emoji_clue": "\ud83d\udcf1\ud83d\udeab\ud83c\udf93\ud83d\udcf5",
-      "headline_split": "When Princeton students ditched their iPhones for ",
+      "emoji_clue": "\u26f3\ud83e\uddf8\ud83c\udfe5\ud83c\udf81",
+      "headline_split": "GENESEE COUNTY/Tee Time for Toys delivers ",
       "fake_endings": [
-        "a semester",
-        "a week"
+        "a check for $50,000 to the hospital",
+        "free golf carts to sick children"
       ],
-      "fake_headline": "When Stanford students swapped laptops for notebooks for a quarter",
-      "city": "Mercer County",
-      "source_domain": "dailyprincetonian.com",
+      "fake_headline": "Local Bowling League Raises $15,000 for Children\u2019s Miracle Network",
+      "city": "Batavia",
+      "source_domain": "videonewsservice.net",
+      "attribution_checked": true
+    },
+    {
+      "id": "batch_20261231_014810__story_049",
+      "title": "Help local teens tackle period poverty, one kit at a time",
+      "summary": "When Natalie Zhang got her period in math class and found no products in the school restroom, it sparked something bigger. She co-founded The Red Poppy Initiative, a student-led group that has raised over $12,000 and donated roughly 40,000 menstrual products nationwide. On Jan. 6, volunteers in Bellevue will assemble 400+ period kits for local shelters.",
+      "extended_summary": "Natalie Zhang got her period in freshman math class and discovered there wasn't a single product in the school restroom \u2014 a moment that turned into a movement. She co-founded The Red Poppy Initiative in 2024, and the student-led group now spans teens in seven states and two other countries. They've raised more than $12,000 and donated some 40,000 menstrual products nationwide. On January 6, volunteers will gather at Interlake High School in Bellevue to assemble over 400 period kits for women's shelters and shelters serving people experiencing homelessness across greater Seattle. It's a fight against \"period poverty\" led entirely by teens who decided the gap was theirs to close.",
+      "category": "Transformation",
+      "categories": [
+        "Transformation"
+      ],
+      "tones": [],
+      "source_url": "https://www.seattleschild.com/the-red-poppy-iniative/",
+      "source_name": "Seattle's Child",
+      "published_ts": 1798502715000,
+      "image_url": "https://seattleschild-com-images.s3.amazonaws.com/wp-content/uploads/2026/12/Period-kits-The-Poppy-Initiative-1024x669.png",
+      "display_mode": "image",
+      "display_reason": "strong image and headline",
+      "image_confidence": "high",
+      "visual_affinity": 4,
+      "headline_pull": 3,
+      "read_time_min": 5,
+      "image_position": "center",
+      "image_scale": 1.0,
+      "sections": [
+        "limelight",
+        "young_achievers"
+      ],
+      "section_scores": {
+        "limelight": 5,
+        "young_achievers": 5,
+        "ai_entrepreneurship": 1,
+        "impact_innovation": 3
+      },
+      "emoji_clue": "\ud83e\ude78\ud83d\udce6\ud83d\udc67\ud83e\udd1d",
+      "headline_split": "Help local teens tackle period poverty, ",
+      "fake_endings": [
+        "by donating old backpacks",
+        "with a charity bake sale"
+      ],
+      "fake_headline": "Students Collect 2,000 Books for Underprivileged Kids in Book Desert",
+      "source_domain": "seattleschild.com",
+      "author": "Cheryl Murfin",
       "attribution_checked": true
     }
   ]
